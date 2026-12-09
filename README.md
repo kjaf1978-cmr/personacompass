@@ -1,4 +1,4 @@
-# PersonaCompass v1.2.0
+# PersonaCompass v2.0.0
 
 Offline personality profiling and development app (single-page PWA).
 
@@ -12,6 +12,19 @@ English, Français, Deutsch, 中文, Español, Italiano, Kiswahili, العربي
 - **7 motivation colours** after Clare W. Graves (Purple, Red, Blue, Orange, Green, Yellow, Turquoise)
 - **16-motive profile** after Reiss, **career interests (RIASEC)** after Holland
 - **Full battery + synthesis**, communication-culture profile (Hall / Meyer), scenario training, gamified growth path with trend feedback, per-person history log, backup/restore
+
+## New in v2.0
+- **Big Five aspects** deep dive (10 sub-traits, DeYoung et al. 2007) with error bands
+- **Answer-quality check** (too fast, same answer, contradictions) and **change since last test** with noise thresholds
+- **Profile type** on the colour wheel (8 types × 14 chapters: strengths, blind spots, communication do's & don'ts, under pressure, value to team, how to manage me, leadership, careers…)
+- **16 types expanded** with cognitive functions (dominant → inferior)
+- **Leadership profile** (Goleman's 6 styles, situational leadership, how to lead each colour / value system) + 8 leadership scenarios
+- **360° feedback** via invitation and response codes or files — works offline, no server
+- **Team maps** from share codes: team wheel, balance, gaps, watch-outs, meeting tips, pair advice
+- **WOOP goals**, strengths plan, GROW coaching questions, weekly reflection, calendar reminders (.ics), next-best-step
+- **Downloadable printable report** (HTML → print to PDF)
+
+New v2 texts are in English; other languages show them in English until translated.
 
 ## Install on an Android phone
 1. Enable GitHub Pages: repo **Settings → Pages → Source: Deploy from a branch → `main` / root**.
