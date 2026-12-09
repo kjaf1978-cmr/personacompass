@@ -24,7 +24,7 @@ English, Français, Deutsch, 中文, Español, Italiano, Kiswahili, العربي
 - **WOOP goals**, strengths plan, GROW coaching questions, weekly reflection, calendar reminders (.ics), next-best-step
 - **Downloadable printable report** (HTML → print to PDF)
 
-New v2 texts are in English; other languages show them in English until translated.
+All v2 content (profile chapters, leadership, team, 360° feedback, WOOP, reflection, facets) is fully translated into all 9 languages (v2.1.0).
 
 ## Install on an Android phone
 1. Enable GitHub Pages: repo **Settings → Pages → Source: Deploy from a branch → `main` / root**.
