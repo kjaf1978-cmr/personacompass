@@ -1,6 +1,9 @@
-# PersonaCompass v1.1.0
+# PersonaCompass v1.2.0
 
 Offline personality profiling and development app (single-page PWA).
+
+## Languages
+English, Français, Deutsch, 中文, Español, Italiano, Kiswahili, العربية (right-to-left), Русский. The phone language is detected and proposed on first start; change it any time under **Me → Language**.
 
 ## Modules
 - **Big Five (OCEAN)** – IPIP 50-item Big-Five Factor Markers (public domain)
