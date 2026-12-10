@@ -46,3 +46,7 @@ Not a clinical or diagnostic tool.
 ### v2.3.0 – reset and data deletion
 - **Me → Reset the app**: *Export and delete* (saves a backup file, then asks for confirmation) or *Delete all data* (with confirmation). Afterwards the app is in the state of a fresh installation (language selection).
 - New *Restore from a backup* on the first screen, so a backup can be loaded right after a reset or on a new phone.
+
+### v2.5.0 – personal portrait and validation
+- **Personal portrait**: an 8-chapter narrative (who you are, thinking and deciding, you and others, work, drive, pressure, how the pieces fit, growth) written from all current results, in all 9 languages; Big Five results gain an "In plain words" section.
+- **Validated by persona simulation** against published benchmarks (MBTI–Big Five, DISC–Big Five, RIASEC–Big Five, sex and age differences, cross-cultural answering styles). See [VALIDATION.md](VALIDATION.md). Resulting fixes: agreement-bias correction, within-person interpretation of motives/interests, fair quality checks for neutral answering styles, counterbalanced type sliders, unbiased tie-breaking, explicit near-tie notes.

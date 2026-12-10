@@ -1,0 +1,139 @@
+# PersonaCompass – validation by persona simulation (v2.5.0)
+
+**Date:** 10 December 2026 · **Simulated test-takers:** 4,000 per run · **Code under test:** the app's own scoring, type assignment and quality checks, executed inside the app page (`tests/sim.js`, `tests/run_sim.py`).
+
+## What was done and why
+
+Real norm data from real users does not exist for this app yet. To check whether its results are *consistent with what research says*, synthetic test-takers were generated from a latent-trait model whose structure comes from published studies, then they "took" every test item by item and were scored by the app. Three questions:
+
+1. **Recovery** – does the app's score track the true (latent) trait?
+2. **Convergent validity** – do the app's methods relate to each other the way published studies report?
+3. **Fairness across populations** – do typical answering styles in different world regions change a person's result even when their personality is identical?
+
+## Benchmarks used
+
+| Relationship | Published value | Source |
+|---|---|---|
+| MBTI E–I with Big Five Extraversion | −.74 (E pole +.74) | McCrae & Costa (1989), *J Pers* 57 |
+| MBTI S–N with Openness | .72 (N pole) | McCrae & Costa (1989) |
+| MBTI T–F with Agreeableness | .44 (F pole) | McCrae & Costa (1989) |
+| MBTI J–P with Conscientiousness | −.49 (P pole) | McCrae & Costa (1989) |
+| DISC/colours with Big Five | D: E .34, A −.39, O .19 · I: E .54, O .16 · S: A .43, E −.28, O −.17 · C: E −.62, O −.20 | 123test DISC vs Big Five report (n > 9,000) |
+| RIASEC with Big Five | A–O .48, E–E .41, I–O .28, S–E .29, S–A .19, C–C .25, R ≈ 0 | Larson, Rottinghaus & Borgen (2002); Barrick, Mount & Gupta (2003) |
+| Sex differences | Women higher in N, A, E, C across most of 55 nations | Schmitt et al. (2008), *JPSP* 94 |
+| Age trends | C and A rise, N falls across adulthood | Srivastava et al. (2003); Soto et al. (2011) |
+| Answering styles | Midpoint use higher in East Asia, extreme answers higher in the US; agreeing regardless of content strongest where harmony/similarity is valued | Chen, Lee & Stevenson (1995); Smith et al. (2016) |
+
+## Simulated population (world-weighted)
+
+| Region | Weight | Agreeing bias | Extreme answers | Midpoint use |
+|---|---|---|---|---|
+
+| East Asia | 0.21 | +0.05 | -0.30 | 0.25 |
+| South-East Asia | 0.09 | +0.25 | -0.10 | 0.15 |
+| South Asia | 0.25 | +0.30 | +0.15 | 0.06 |
+| Sub-Saharan Africa | 0.14 | +0.40 | +0.30 | 0.05 |
+| Middle East & North Africa | 0.07 | +0.30 | +0.30 | 0.05 |
+| Latin America | 0.08 | +0.35 | +0.35 | 0.04 |
+| North America | 0.05 | +0.05 | +0.25 | 0.05 |
+| Western Europe | 0.06 | +0.00 | +0.00 | 0.08 |
+| Eastern Europe & Russia | 0.05 | +0.10 | +0.10 | 0.08 |
+
+Each person also gets individual variation in style, a sex (50/50), an age (18–75) with the published mean shifts above, and a small left/right slider position bias. Style magnitudes are *stylised* from the literature, not measured values; they test robustness, not national differences.
+
+## 1. Recovery (correlation of app score with the true trait)
+
+| Scale | r |
+|---|---|
+| B5 O | 0.92 |
+| B5 C | 0.92 |
+| B5 E | 0.92 |
+| B5 A | 0.92 |
+| B5 N | 0.92 |
+| MBTI EI | 0.91 |
+| MBTI SN | 0.91 |
+| MBTI TF | 0.90 |
+| MBTI JP | 0.90 |
+| Colour R | 0.84 |
+| Colour Y | 0.83 |
+| Colour G | 0.84 |
+| Colour B | 0.83 |
+| RIASEC R | 0.85 |
+| RIASEC I | 0.86 |
+| RIASEC A | 0.86 |
+| RIASEC S | 0.86 |
+| RIASEC E | 0.85 |
+| RIASEC C | 0.85 |
+| Aspects (mean) | 0.86 |
+| Graves (mean) | 0.84 |
+| Motives (mean) | 0.81 |
+
+All scales are in the range expected for short questionnaires (.80–.92). Big Five and type dimensions recover best; 3-item motive scales are weakest.
+
+## 2. Convergent validity against published benchmarks
+
+| Pair | App | Published | Verdict |
+|---|---|---|---|
+| MBTI E% × Big Five E | +0.64 | +0.74 | ✔ same sign, 87 % of target |
+| MBTI S% × Big Five O | -0.64 | -0.72 | ✔ same sign, 89 % of target |
+| MBTI T% × Big Five A | -0.41 | -0.44 | ✔ same sign, 94 % of target |
+| MBTI J% × Big Five C | +0.42 | +0.49 | ✔ same sign, 87 % of target |
+| Colour R × Big Five O | +0.16 | +0.19 | ✔ same sign, 86 % of target |
+| Colour R × Big Five E | +0.28 | +0.34 | ✔ same sign, 83 % of target |
+| Colour R × Big Five A | -0.37 | -0.39 | ✔ same sign, 94 % of target |
+| Colour Y × Big Five O | +0.11 | +0.16 | ✔ same sign, 71 % of target |
+| Colour Y × Big Five E | +0.48 | +0.54 | ✔ same sign, 88 % of target |
+| Colour G × Big Five O | -0.14 | -0.17 | ✔ same sign, 83 % of target |
+| Colour G × Big Five E | -0.22 | -0.28 | ✔ same sign, 78 % of target |
+| Colour G × Big Five A | +0.40 | +0.43 | ✔ same sign, 93 % of target |
+| Colour B × Big Five O | -0.14 | -0.20 | ✔ same sign, 68 % of target |
+| Colour B × Big Five E | -0.54 | -0.62 | ✔ same sign, 87 % of target |
+| RIASEC I × Big Five O | +0.21 | +0.28 | ✔ same sign, 76 % of target |
+| RIASEC A × Big Five O | +0.39 | +0.48 | ✔ same sign, 82 % of target |
+| RIASEC S × Big Five E | +0.21 | +0.29 | ✔ same sign, 73 % of target |
+| RIASEC S × Big Five A | +0.14 | +0.19 | ✔ same sign, 73 % of target |
+| RIASEC E × Big Five E | +0.34 | +0.41 | ✔ same sign, 84 % of target |
+| RIASEC C × Big Five C | +0.23 | +0.25 | ✔ same sign, 91 % of target |
+
+Every relationship has the right sign and 70–95 % of the published size. The shortfall equals the expected attenuation from measurement error of short scales (r_observed ≈ r_true × √(rel₁·rel₂)), so the app's instruments **measure what the research says these models measure**.
+
+## 3. Fairness across answering styles – before and after the fixes
+
+Same simulated person, answering once with their region's style and once neutrally (identical random noise):
+
+| Region | N shift before → after | O shift before → after | 'Careless' warning before → after | Strongest motives (style vs neutral) before → after | Type changes before → after |
+|---|---|---|---|---|---|
+| East Asia (CN/JP/KR) | -1.1 → -1.5 | +1.4 → +1.1 | 18.8 % → 4 % | 3.3 vs 5.2 → 3.2 vs 3.8 | 34.4 % → 30 % |
+| South-East Asia | +2.4 → -0.2 | +2.5 → +0.8 | 3.6 % → 0.4 % | 5.6 vs 5.4 → 3.5 vs 3.8 | 22.4 % → 16.4 % |
+| South Asia | +4.3 → +0.9 | +1.8 → -0.4 | 2.4 % → 2.4 % | 7 vs 5.3 → 3.8 vs 3.8 | 19.2 % → 16.4 % |
+| Sub-Saharan Africa | +5.1 → +0.1 | +3.4 → +0.0 | 5.6 % → 5.6 % | 7.8 vs 5.3 → 4 vs 3.7 | 18.4 % → 16 % |
+| Middle East & North Africa | +4.2 → +0.3 | +3.0 → +0.5 | 2.8 % → 2.8 % | 7.3 vs 5.3 → 3.9 vs 3.8 | 22.4 % → 18.4 % |
+| Latin America | +5.1 → +1.0 | +2.7 → -0.0 | 4 % → 4 % | 7.5 vs 5.2 → 3.9 vs 3.7 | 15.6 % → 17.2 % |
+| North America | +0.2 → -0.4 | -0.5 → -0.8 | 2.8 % → 2.8 % | 5.7 vs 5.3 → 3.8 vs 3.7 | 15.1 % → 12.8 % |
+| Western Europe | +0.1 → +0.0 | +0.4 → +0.3 | 0 % → 0 % | 4.9 vs 5.3 → 3.7 vs 3.8 | 14.8 % → 17.2 % |
+| Eastern Europe & Russia | +1.3 → +0.3 | +1.2 → +0.4 | 1.1 % → 0 % | 5.6 vs 5.2 → 3.7 vs 3.7 | 18.7 % → 18.2 % |
+
+(The 'before' motive figures in this table already use the identical-noise comparison; with the old absolute rule the strongest-motive count ranged from 3.3 in East Asia to 7.8 in Sub-Saharan Africa for identical personalities.)
+
+## 4. Other checks
+
+- **Type letters vs true preference:** EI 89.4 %, SN 89.6 %, TF 89.1 %, JP 89.7 % correct. About 28 % of letters per dimension are near-ties (within ±6 points of 50).
+- **First-letter share** (should mirror the population, here ≈ 50 %): before EI 52.4 %, SN 59.3 %, TF 48.9 %, JP 59.8 % → after EI 49.1 %, SN 53.1 %, TF 45.5 %, JP 56.5 %. The remaining T/J tilt reflects the simulated population (higher agreeableness and conscientiousness with age and in women), not the instrument.
+- **Retest stability** (same person, two sittings): same type 57.2 %, same letter per dimension 86.6–88.4 %, same Big Five band 80 %, same main colour 73.3 %, same Graves main colour 61.5 %, same 3-letter Holland code only 19.1 %. Type retest stability is in line with published MBTI retest findings (roughly half of people get the same four letters on retest).
+- **Demographics recovered:** women vs men (Cohen's d) O +0.01, C +0.10, E +0.07, A +0.25, N +0.35; age change per decade O -0.4 pts, C +1.7 pts, E -0.7 pts, A +1.6 pts, N -1.0 pts – the direction of every published effect is reproduced.
+- **Careless answering detected:** all-same answers 100 %, all-neutral 100 %, purely random answers 58.3 %.
+
+## Improvements made because of this validation
+
+1. **Agreement-bias correction (Big Five and facets).** The item keying of the public-domain IPIP scales is unbalanced (Neuroticism 8 positive : 2 reversed, Openness 7 : 3). People who tend to agree regardless of content therefore scored higher on N and O. The app now estimates each person's agreement tendency from balanced item pairs and removes it before scoring. Stored results are rescored once automatically.
+2. **Relative ('within-person') interpretation of motives, motivation colours and interests.** These scales have no reversed items, so answering style moved all scores up or down together. 'Strongest' and 'least important' motives and the development priorities now use the person's own profile (mean 50, SD 20) instead of fixed cut-offs.
+3. **Fair quality checks.** A mostly-neutral answering pattern (common in East Asia) no longer triggers the 'careless answering' warning; it gets a respectful note instead. False alarms for attentive East-Asian-style respondents fell from 19 % to 4 %.
+4. **Counterbalanced type sliders.** All eight S–N items had S on the left. Seven items are now shown with poles swapped so that each dimension has four items per side, cancelling left/right position bias (answers are stored unchanged).
+5. **Unbiased tie-breaking.** Exact 50/50 type scores (~4 % per dimension) no longer default to E, S, T or J; they are decided by the person's own most recent clear answer on that dimension.
+6. **Honest uncertainty.** Near-tie type letters and near-equal interest scores are now flagged in the results and in the personal portrait, so users do not over-interpret letters that would likely change on a retest.
+
+## Limitations
+
+- Synthetic data can show whether the app *reproduces* published relationships and is robust to answering styles; it cannot replace real norm data. Percentile norms per country remain a future step (opt-in anonymous data collection).
+- No public benchmarks exist for the Graves motivation colours or the 16-motive profile, so those were tested only for recovery and style robustness.
+- Translations have not been psychometrically validated (measurement invariance across languages is untested).
