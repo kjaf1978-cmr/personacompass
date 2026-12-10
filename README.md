@@ -26,6 +26,14 @@ English, Français, Deutsch, 中文, Español, Italiano, Kiswahili, العربي
 
 All v2 content (profile chapters, leadership, team, 360° feedback, WOOP, reflection, facets) is fully translated into all 9 languages (v2.1.0).
 
+### v2.2.0 – usability
+- **Quick profile** (Big Five + Four Colours, ≈ 12 min) as the recommended start; the app then suggests the missing methods.
+- Communication-culture questionnaire: one question per screen with large answer buttons.
+- Overall report: summary first, jump bar, collapsible sections (≈ 2 screens instead of 10).
+- Android share sheet for invitation, feedback and profile codes, the report and the backup file.
+- 48 px tap targets, navigation icons, readable badges, screen-reader labels for charts and progress bars.
+- Backup reminder on the home screen (after 3 days with results, then every 30 days) and a one-tap backup file.
+
 ## Install on an Android phone
 1. Enable GitHub Pages: repo **Settings → Pages → Source: Deploy from a branch → `main` / root**.
 2. Open `https://kjaf1978-cmr.github.io/<repo-name>/` in Chrome on the phone.
