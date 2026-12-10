@@ -42,3 +42,7 @@ All v2 content (profile chapters, leadership, team, 360° feedback, WOOP, reflec
 All data stays in the phone's browser storage. Use **Me → Backup** to copy it out.
 
 Not a clinical or diagnostic tool.
+
+### v2.3.0 – reset and data deletion
+- **Me → Reset the app**: *Export and delete* (saves a backup file, then asks for confirmation) or *Delete all data* (with confirmation). Afterwards the app is in the state of a fresh installation (language selection).
+- New *Restore from a backup* on the first screen, so a backup can be loaded right after a reset or on a new phone.

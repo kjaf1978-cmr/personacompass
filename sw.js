@@ -1,4 +1,4 @@
-const C='personacompass-v2.2.0';
+const C='personacompass-v2.3.0';
 const F=['./','./index.html','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png','./icon-maskable-512.png','./i18n/en.js','./i18n/en2.js','./i18n/fr.js','./i18n/fr2.js','./i18n/de.js','./i18n/de2.js','./i18n/zh.js','./i18n/zh2.js','./i18n/es.js','./i18n/es2.js','./i18n/it.js','./i18n/it2.js','./i18n/sw.js','./i18n/sw2.js','./i18n/ar.js','./i18n/ar2.js','./i18n/ru.js','./i18n/ru2.js'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(F)));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))));self.clients.claim()});

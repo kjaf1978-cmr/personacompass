@@ -80,4 +80,7 @@ X.scnL=[{t:'委派一项关键任务',s:'团队必须交付一份重要的客户
 
 /* v2.2 */Object.assign(X.ui,{"navLabel": "主导航", "quickTitle": "快速画像", "quickTxt": "大五人格和四色测评，约 12 分钟：足以生成你的第一份报告、画像类型和领导力画像。其他四种方法可以以后再补充。", "quickBtn": "开始快速画像（约 12 分钟）", "nx_quick": "先从 12 分钟的快速画像开始。", "nx_deepen": "深化你的画像：还缺少 {n} 种方法。", "stepOf": "第 {i} 题，共 {n} 题", "repJump": "跳转到章节", "repOpenAll": "全部展开", "repCloseAll": "全部收起", "repType": "画像类型", "repEnergy": "能量：什么给你能量，什么消耗能量", "share": "分享…", "shareReport": "分享报告", "badgesMore": "还有 {n} 枚徽章可获得", "bkRemT": "备份你的数据", "bkRemX": "所有数据只保存在这部手机上。如果手机丢失或浏览器数据被清除，你的结果将会丢失。现在就保存一个备份文件（上次备份：{d}）。", "bkNever": "从未", "bkNow": "立即备份", "bkLater": "一周后提醒我", "bkFile": "保存备份文件", "bkSaved": "备份已保存", "bkLast": "上次备份：{d}"});
 X.ui.batTxt=X.ui.batTxt.replace('35','35–45');X.ui.noTests=X.ui.noTests.replace('35','35–45');
+
+/* v2.3 */Object.assign(X.ui,{"resetT": "重置应用", "resetX": "从本设备删除所有用户、测评结果、目标、反馈、团队和设置（用户：{n}，测评结果：{r}）。之后应用会像全新安装一样重新开始。提示：请先导出，以后可在“我的 → 备份与恢复”中恢复。", "resetExport": "导出并删除", "resetDel": "删除全部数据", "resetConfirmT": "确定删除全部内容？", "resetConfirmX": "这将从本设备永久删除所有用户、测评结果、目标、反思、反馈、团队和设置（用户：{n}，测评结果：{r}）。此操作无法撤销。", "resetExportedX": "备份文件已创建。请确认已保存（例如在“下载”中），然后确认删除。", "resetYes": "是的，全部删除", "resetAborted": "已取消导出——未删除任何内容"});
+Object.assign(X.ui,{"restoreT": "从备份恢复", "restoreX": "以前用过 PersonaCompass？加载你的备份文件，即可从上次停下的地方继续。"});
 })();
