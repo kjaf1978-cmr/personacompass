@@ -1,7 +1,7 @@
 window.I18N=window.I18N||{};I18N.sw={
 meta:{name:'Kiswahili',dir:'ltr',locale:'sw-KE'},
 ui:{
-nav_home:'Mwanzo',nav_tests:'Majaribio',nav_growth:'Ukuaji',nav_log:'Kumbukumbu',nav_me:'Mimi',
+nav_home:'Mwanzo',nav_tests:'Majaribio',nav_growth:'Ukuaji',nav_log:'Historia',nav_me:'Mimi',
 langTitle:'Chagua lugha yako',langIntro:'Programu yote — maswali, matokeo na ushauri — itaonyeshwa kwa lugha hii. Unaweza kuibadilisha baadaye chini ya «Mimi».',langDetected:'Imependekezwa kutoka mipangilio ya simu',langContinue:'Endelea kwa {x}',
 setupEdit:'Hariri wasifu',setupWelcome:'Karibu PersonaCompass',setupIntro:'Kabla ya majaribio, tueleze kidogo kukuhusu. Hii inaongoza maelezo ya muktadha na ushauri — haibadilishi kamwe jinsi majibu yako yanavyopimwa. Kila kitu kinabaki kwenye kifaa hiki.',
 fName:'Jina au jina la utani',fGender:'Jinsia',fAge:'Umri kwa miaka',fEth:'Asili ya kikabila / kitamaduni (si lazima)',fEthx:'Ongeza maelezo kwa maneno yako (si lazima)',fEthxPh:'kwa mfano: Mkameruni, Mbamileke, ninaishi Ujerumani',

@@ -50,3 +50,11 @@ Not a clinical or diagnostic tool.
 ### v2.5.0 – personal portrait and validation
 - **Personal portrait**: an 8-chapter narrative (who you are, thinking and deciding, you and others, work, drive, pressure, how the pieces fit, growth) written from all current results, in all 9 languages; Big Five results gain an "In plain words" section.
 - **Validated by persona simulation** against published benchmarks (MBTI–Big Five, DISC–Big Five, RIASEC–Big Five, sex and age differences, cross-cultural answering styles). See [VALIDATION.md](VALIDATION.md). Resulting fixes: agreement-bias correction, within-person interpretation of motives/interests, fair quality checks for neutral answering styles, counterbalanced type sliders, unbiased tie-breaking, explicit near-tie notes.
+
+### v2.6.0 – teams, careers, readability
+- **Shared team space without a server**: share a team file (code or file); members and co-facilitators import it and see the same team map. Re-share after changes; imports merge by member.
+- **Team report** (download or share): members, team wheel, colour balance, strengths, gaps, meeting rules, opposite-colour pairs and the workshop plan.
+- **Facilitator guide**: a 90-minute workshop plan generated from the team's profiles (preparation, 7 timed steps, debrief questions).
+- **Career matches**: 63 occupations with O*NET-style Holland codes, ranked by congruence with the person's interest profile; shown on the interest result, in the report and in the portrait.
+- **Readability**: minimum text size 14 px; personal portrait collapsed by default on phones; navigation labels fit 360 px screens in all languages.
+- Persona test and rescoring scripts: `tests/personas.py`, `tests/rescore.py`.
