@@ -1,9 +1,9 @@
-# PersonaCompass v2.0.0
+# PersonaCompass v2.7.0
 
 Offline personality profiling and development app (single-page PWA).
 
 ## Languages
-English, Français, Deutsch, 中文, Español, Italiano, Kiswahili, العربية (right-to-left), Русский. The phone language is detected and proposed on first start; change it any time under **Me → Language**.
+English, Français, Deutsch, 中文, Español, Italiano, Português (Brasil), Bahasa Indonesia, Kiswahili, العربية (right-to-left), Русский, हिन्दी (12 languages). The phone language is detected and proposed on first start; change it any time under **Me → Language**.
 
 ## Modules
 - **Big Five (OCEAN)** – IPIP 50-item Big-Five Factor Markers (public domain)
@@ -58,3 +58,9 @@ Not a clinical or diagnostic tool.
 - **Career matches**: 63 occupations with O*NET-style Holland codes, ranked by congruence with the person's interest profile; shown on the interest result, in the report and in the portrait.
 - **Readability**: minimum text size 14 px; personal portrait collapsed by default on phones; navigation labels fit 360 px screens in all languages.
 - Persona test and rescoring scripts: `tests/personas.py`, `tests/rescore.py`.
+
+### v2.7.0 – Portuguese, Indonesian, Hindi
+- Full translations into **Brazilian Portuguese** (v2.6.1), **Indonesian** (v2.6.2) and **Hindi** (v2.7.0): interface, all six questionnaires, reports, personal portrait, scenarios, leadership, team report and facilitator guide, 63 occupations.
+- Local crisis lines in the safety note (Brazil: CVV 188; Indonesia: Sejiwa 119 ext. 8; India: Tele-MANAS 14416).
+- Phones set to these languages pick them automatically on first start.
+- As with the other translations, the questionnaires were translated for this app and not separately validated; compare results within one language.
