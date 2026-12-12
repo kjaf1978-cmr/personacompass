@@ -137,3 +137,35 @@ Same simulated person, answering once with their region's style and once neutral
 - Synthetic data can show whether the app *reproduces* published relationships and is robust to answering styles; it cannot replace real norm data. Percentile norms per country remain a future step (opt-in anonymous data collection).
 - No public benchmarks exist for the Graves motivation colours or the 16-motive profile, so those were tested only for recovery and style robustness.
 - Translations have not been psychometrically validated (measurement invariance across languages is untested).
+
+## v2.8.0 – accuracy review (realistic-population simulation, `tests/sim2.js`)
+
+The first validation (above) assumed that every questionnaire item averages a neutral 3. Real populations do not answer like that. In the 50-item IPIP Big Five, the average person answers 3.87 on Agreeableness and 3.91 on Openness (Open-Source Psychometrics Project, n = 18,062). The new simulation reproduces these published item means, standard deviations and reliabilities. It compares the app with simulated external tests:
+- a norm-referenced Big Five app (an independent sitting of the same questionnaire, scored as percentiles);
+- a Big Five-based type app in the style of 16Personalities;
+- a longer MBTI-style type instrument;
+- a 25-frame ranked colour instrument in the style of Insights.
+
+| Check (3,000 simulated people) | v2.7 | v2.8 |
+|---|---|---|
+| Big Five: low/average/high same as a norm-based app | 54.0 % | 67.8 % (69.4 % with the aspects test) |
+| Big Five: share labelled "high" on Openness / Agreeableness | 66.7 % / 63.7 % | 30.8 % / 29.3 % (≈ ⅓ as intended) |
+| Big Five accuracy vs true trait (realistic answers) | – | r = .86 → .88 with the aspects test |
+| Main colour correct (vs true preference) | 81.7 % | 84.4 % (20 word groups), 85.1 % with Big Five evidence |
+| Main colour the same on retest | 73.5 % | 76.0 % |
+| Motive scales: accuracy vs true motive | r = .81 | r = .84 (4 items per motive) |
+| Type letters vs 16Personalities-style app | 66.8 % | 69.6 % |
+| Type letters vs MBTI-style instrument | 85.1 % | 85.1 % (unchanged; Big Five only decides near-ties) |
+| Cross-method check: "consistent" / "mixed" | 25.7 % / 36.6 % | 47.3 % / 17.4 % |
+
+The ceiling for Big Five label agreement between two separate sittings of the same 50-item test is about 70 %, so 68–69 % is close to the maximum.
+
+**Changes made**
+1. **Norm-referenced Big Five.** Scores are percentiles against the published norms. Each score has a 68 % range derived from the scale's reliability. Aspect scores use their parent trait's norms (approximate: no published norms exist for the 4-item forms). 360° observer ratings are put on the same norms.
+2. **Pooling related answers.** With the aspects test, every trait uses 18 instead of 10 answers (Spearman–Brown α ≈ .85 → .91).
+3. **Type letters.** The 32 type questions decide. The Big Five adds evidence with regression weights derived from the published MBTI–Big Five correlations (E .25, O .25, A .10, C .11), which in practice flips only near-ties. The report also shows what a Big Five-based app would display.
+4. **Colour.** 20 instead of 12 word groups, plus a small Big Five adjustment of the colour order (weight 0.5, chosen in simulation).
+5. **Motives.** 4 instead of 3 statements per motive.
+6. **Cross-method check.** Every method is converted to a population percentile before comparing, and a combined estimate is shown. A fourth dimension was added (Openness / intuition).
+
+In the original simulation (`tests/sim.js`, neutral item means) Big Five Openness and Agreeableness show lower Pearson recovery after the change. This is a floor effect of that unrealistic set-up: almost everyone falls below the real population mean there. Rank order is unchanged, because a percentile is a monotonic function of the same score.

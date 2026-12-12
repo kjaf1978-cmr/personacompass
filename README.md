@@ -1,4 +1,4 @@
-# PersonaCompass v2.7.0
+# PersonaCompass v2.8.0
 
 Offline personality profiling and development app (single-page PWA).
 
@@ -64,3 +64,11 @@ Not a clinical or diagnostic tool.
 - Local crisis lines in the safety note (Brazil: CVV 188; Indonesia: Sejiwa 119 ext. 8; India: Tele-MANAS 14416).
 - Phones set to these languages pick them automatically on first start.
 - As with the other translations, the questionnaires were translated for this app and not separately validated; compare results within one language.
+
+### v2.8.0 – accuracy, charts, Word/PDF export
+- **Big Five as percentiles** against published norms (≈18,000 people), with a likely-range band. The old 0–100 scale labelled two thirds of average people "high" on Openness and Agreeableness.
+- **More precise scores:** the aspects test refines the Big Five (18 answers per trait), the colour test has 20 word groups, motives have 4 statements each, and borderline type letters use Big Five evidence. Results are shown next to what a Big Five-based app such as 16Personalities would display.
+- **Cross-method check** on one common scale, with a combined estimate, plus a new Openness / intuition dimension.
+- **Personal portrait:** a nutshell summary, lead-ins for each chapter, percentiles in the text, decision and communication style, ideal environment and team contribution, and 8 coloured charts with explanations.
+- **Export:** Word (.docx, editable, with all charts) and PDF (print → Save as PDF), both built offline. The report is about 18 pages.
+- See VALIDATION.md, section v2.8.0, for the simulation results.
