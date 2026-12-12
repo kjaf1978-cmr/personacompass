@@ -241,3 +241,26 @@ Limitation: the simulation treats the new items like the existing ones. Item dif
 - **Values (TwIVI):** Sandy, Gosling, Schwartz & Koelkebeck (2016); 20 items, two per value, scoring key Conformity 1/11, Tradition 2/12, Benevolence 3/13, Universalism 4/14, Self-Direction 5/15, Stimulation 6/16, Hedonism 7/17, Achievement 8/18, Power 9/19, Security 10/20; scores centred on the person's mean.
 - **Type follow-up:** 20 pairs from the OEJTS development item pool (Jorgenson 2014), only pairs with unambiguous direction loading on one dimension. Selection limit of 6 per letter kept (8–10 would add only 2–3 points of certainty for 3–5 more questions).
 - **Motive follow-up (16mrs):** 42 items, Table S5 of Dörendahl et al. (2021). N = 4,000 simulation: 8.3 follow-ups on average; certain strong-motive statements 14.9 % (before 9.6 %), 99.85 % correct. Limitation: the simulation assumes the 16mrs items measure the same motives as the app's base items; real-world correlations between the two should be checked with collected answers.
+
+## v2.18.0 – motive follow-up on the 16mrs base; cross-method check re-evaluated (`tests/sim3.js`, options `mv2`, `agree`)
+
+**Motives.** After the 50-item base test (v2.17), borderline motives (relative score ≥ 60, below 99 % certainty) receive up to 4 of the earlier self-written statements each (agree scale 1–5), at most 24. N = 1,500:
+
+| | Base only | Base + follow-up |
+|---|---|---|
+| Strong motives stated as certain | 8.3 % | 15.0 % |
+| Accuracy of certain claims | 99.75 % | 99.8 % |
+| Average extra questions | – | 12.2 |
+
+**Cross-method check.** New simulation on the full procedure; the Order motive was simulated with r = .5 to Conscientiousness (assumption). "Error-free" = the same rule applied to the simulated true values.
+
+| N = 1,500 × 4 dimensions | Base tests only | With follow-ups |
+|---|---|---|
+| Verdicts: consistent / partly / mixed (app) | 46.3 / 36.4 / 17.3 % | 48.7 / 36.3 / 15.1 % |
+| Verdicts with error-free measurement | 50.6 / 35.2 / 14.2 % | same |
+| App verdict = error-free verdict | 59.1 % | 64.1 % |
+| "Mixed" although truly consistent | 17.5 % | 13.0 % |
+| Most probable verdict (new) = error-free | 60.7 % | 65.5 % |
+| Verdicts ≥ 75 % probable / their accuracy | 19.0 % / 85.3 % | 19.9 % / 87.9 % |
+
+Correlations between methods (app vs error-free): E–E/I .69 vs .76, O–N .60 vs .70, A–F .37 vs .43, C–J .37 vs .46. The methods measure related but different things, so the overall rate of mixed results cannot be removed by better measurement. The probability model treats each method's score as accuracy × true value + noise. The accuracy values are measured in the simulation on base tests only (Big Five .83–.92, type letters .94, colour .72–.81, Order motive .83), so the stated probabilities are conservative. The combined estimate correlates .93–.96 with the combined true value (best single method .79–.88), so the report presents it as the most reliable value.

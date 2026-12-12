@@ -7,6 +7,6 @@ with sync_playwright() as p:
     pg.goto('file:///home/claude/repo/index.html');pg.wait_for_timeout(400)
     cfg=json.loads(sys.argv[2]) if len(sys.argv)>2 else {}
     pg.evaluate('c=>Object.assign(window.__PC.CFG,c)',cfg)
-    res=pg.evaluate(src,{'n':n,'seed':11,'adaptive':cfg.get('adaptive',True),'mv2':cfg.get('mv2',False)})
+    res=pg.evaluate(src,{'n':n,'seed':11,'adaptive':cfg.get('adaptive',True),'mv2':cfg.get('mv2',False),'agree':cfg.get('agree',False)})
     if errs:print('ERR',errs)
 print(json.dumps(res,indent=1))
