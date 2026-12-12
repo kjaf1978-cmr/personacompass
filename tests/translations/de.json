@@ -1,0 +1,434 @@
+{
+"ui": {
+"grxQ0": "Was ist dir wichtiger?",
+"grxQ1": "Was beschreibt dich besser?",
+"grxQ2": "Was gibt dir mehr Energie?",
+"grxQ3": "Was stört dich mehr?",
+"likelyX": "wahrscheinlich {x}",
+"rixQ0": "Was würdest du lieber tun?",
+"rixQ1": "Welche Art von Arbeit spricht dich mehr an?",
+"leanTo": "{a} oder {b}, eher {a}",
+"letSum": "{a} sicher · {b} wahrscheinlich · {c} offen",
+"riaCert2": "Wie sicher jeder Buchstabe zu deinen drei stärksten gehört: {x}.",
+"hedgeLikely": "Diese Eigenschaft ist wahrscheinlich {r} ({p} % Wahrscheinlichkeit). Lies das Folgende mit diesem Vorbehalt:",
+"typeMost2": "Wahrscheinlichster Typ: {t} ({p} % für alle vier Buchstaben zusammen). Jeder angezeigte Buchstabe ist zu mindestens 75 % wahrscheinlich; ein als x angezeigter Buchstabe liegt unter 75 %.",
+"typeTend2": "Dieser Typ ist wahrscheinlich, aber nicht sicher ({p} % für alle vier Buchstaben zusammen). Lies die Typbeschreibungen deshalb als Tendenz.",
+"certNote2": "Ergebnisse, die zu mindestens 99 % sicher sind, werden als Tatsache angegeben. Ergebnisse mit 75–99 % Sicherheit sind als „wahrscheinlich“ markiert. Unter 75 % werden der Bereich oder die Alternativen gezeigt. In Tests mit Tausenden simulierter Personen lagen „sichere“ Ergebnisse in über 99 % der Fälle richtig und „wahrscheinliche“ etwa 8 von 10 Mal.",
+"tierSum": "{a} sicher (99 % oder mehr), {b} wahrscheinlich (75–99 %), {c} noch offen (unter 75 %).",
+"prioObj": "du hast es als eines deiner Ziele gewählt.",
+"valTop": "Was dir am wichtigsten ist: {x}.",
+"valHow": "Jeder Balken zeigt, wie wichtig dir ein Wert im Vergleich zu deinem eigenen Durchschnitt über alle zehn Werte ist: nach rechts = wichtiger als dein Durchschnitt, nach links = weniger wichtig. Die Werte werden innerhalb deines eigenen Profils verglichen, nicht mit anderen Menschen.",
+"valLow": "Weniger wichtig sind dir {x}:",
+"valMore": "Insgesamt ist dir {a} wichtiger als {b}.",
+"valBal": "Insgesamt sind dir {a} und {b} etwa gleich wichtig.",
+"dimOC": "Offenheit für Wandel (Unabhängigkeit, Neues)",
+"dimCN": "Bewahrung (Sicherheit, Tradition, Konformität)",
+"dimSTr": "Sorge um andere und die Welt",
+"dimSEn": "persönlicher Erfolg und Einfluss",
+"valCert": "Jeder Wert wird mit zwei Beschreibungen gemessen. Werte, die nah beieinander liegen (innerhalb von etwa einem halben Punkt), solltest du deshalb als ungefähr gleich wichtig lesen.",
+"valVsGr": "Werte und Motivationsfarben betrachten ähnliche Themen aus verschiedenen Blickwinkeln. Der Wertefragebogen ist der wissenschaftlich validierte; wo die beiden voneinander abweichen, nimm beide als Information und nicht als Widerspruch.",
+"sumVal": "Werte: {x} sind dir am wichtigsten.",
+"motHow2": "x",
+"consCert": "Sicher ({p} %): {m}",
+"consLik": "Wahrscheinlich ({p} %): {m}",
+"consOpen": "Nicht sicher entscheidbar: Die Methoden weichen ungefähr so stark voneinander ab wie normale Messfehler. Wahrscheinlichkeiten: stimmig {a} %, teilweise stimmig {b} %, gemischt {c} %. Die kombinierte Schätzung oben ist der verlässlichste Wert für diese Dimension."
+},
+"solo": {
+"intro": "Dieser Bericht beruht auf einer Methode, dem {m}. {w} Eine Methode zeigt einen Blickwinkel auf dich; jede weitere Methode fügt einen neuen hinzu, und der Bericht vergleicht sie dann. Ein guter nächster Schritt ist der {n}: {y}",
+"what": {
+"big5": "Er misst die fünf großen Persönlichkeitsmerkmale, mit denen Psychologen weltweit Persönlichkeit beschreiben, und vergleicht dich mit etwa 18.000 anderen Menschen.",
+"mbti": "Er beschreibt deine Präferenzen in vier Bereichen (woher du Energie bekommst, wie du Informationen aufnimmst, wie du entscheidest und wie du dein Leben organisierst) und fasst sie zu einem von 16 Typen zusammen.",
+"colour": "Er zeigt, welchen von vier Verhaltensstilen du bei der Arbeit und mit anderen Menschen am meisten nutzt und wie andere dich wahrscheinlich erleben.",
+"graves": "Er zeigt, welche von sieben Wertesystemen dir am wichtigsten sind: was du für wichtig hältst und welche Umgebung das Beste in dir hervorbringt.",
+"motive": "Er zeigt, welche von 16 Grundbedürfnissen dir am meisten und am wenigsten wichtig sind, verglichen mit deinem eigenen Durchschnitt. Diese Bedürfnisse erklären, was dich zufrieden macht und was dich frustriert.",
+"riasec": "Er zeigt, welche von sechs großen Arten von Arbeit dich am meisten ansprechen. Interessen sagen voraus, wie zufrieden du in einem Beruf wahrscheinlich bist, nicht wie gut du darin bist."
+},
+"why": {
+"big5": "es ist das am besten erforschte Persönlichkeitsmodell und verankert alle anderen Ergebnisse.",
+"colour": "er zeigt, wie sich deine Eigenschaften im alltäglichen Verhalten mit anderen Menschen zeigen."
+},
+"b5Intro": "Jede Eigenschaft ist ein Kontinuum, keine Kategorie: Die meisten Menschen liegen irgendwo in der Mitte, und beide Enden haben Stärken und Kosten. Das Perzentil sagt dir, wie viele von 100 Menschen sich weniger stark so beschreiben als du.",
+"likelyTag": "(wahrscheinlich)",
+"likelyW": "wahrscheinlich",
+"motIntro": "Dein Motivprofil vergleicht 16 Grundbedürfnisse miteinander. Ein starkes Bedürfnis ist eines, das du immer wieder zu befriedigen versuchst, oft ohne es zu merken; ein schwaches ist etwas, worauf du leicht verzichten kannst. Beide Enden zählen: Sie erklären, warum dir manche Situationen Energie geben und andere dich zermürben.",
+"motTop": "Dein stärkstes Bedürfnis ist {n}. Was dir hier Energie gibt: {e}. Was dich am meisten frustriert: {f}.",
+"motMore": "Ebenfalls deutlich wichtig sind dir {x}.",
+"motNone": "Noch keines deiner Bedürfnisse sticht mit echter Sicherheit heraus; deine Antworten sind recht gleichmäßig. Die stärksten Tendenzen sind {x}.",
+"motLow": "Am anderen Ende sind dir {x} weniger wichtig als deine übrigen Bedürfnisse. Im Alltag heißt das oft: {y}.",
+"motUse": "Nutze das, wenn du Aufgaben, Rollen oder Projekte wählst: Suche Situationen, die {a} bieten, und sei vorsichtig bei Situationen, die viel {b} mit sich bringen. Wenn du dich ohne erkennbaren Grund ausgelaugt fühlst, prüfe, ob eines deiner starken Bedürfnisse zu kurz gekommen ist.",
+"grIntro": "Die Motivationsfarben, beruhend auf der Arbeit von Clare Graves, beschreiben Wertesysteme: was du für wichtig hältst und welche Umgebung das Beste in dir hervorbringt. Die meisten Menschen verbinden zwei oder drei Farben, und keine Farbe ist besser als eine andere.",
+"grLead": "Deine führende Farbe ist {n} ({t}). {c} Energie gibt dir {e}; Energie raubt dir {r}.",
+"grTie": "Zwei Farben liegen in deinen Antworten fast gleichauf: {a} ({ta}), steht für {ca}, und {b} ({tb}), steht für {cb}. Beide prägen, was du für wichtig hältst.",
+"grTieQ": "Die Vergleichsfragen auf der Ergebnisseite der Motivationsfarben können zeigen, welche führt.",
+"grSec": "{n} ({t}) fügt eine weitere Ebene hinzu: {c}",
+"grMot": "Was dich am meisten motiviert: Wer das Beste in dir hervorbringen will, sollte {x}",
+"grMotAlt": "Weil {n} fast genauso stark ist, hilft es auch, {x}",
+"grLow": "{n} ({t}) spielt für dich die kleinste Rolle: {c} Das allein wird dich kaum motivieren.",
+"grOthers": "Andere Menschen können von ganz anderen Farben angetrieben sein. Wenn du andere führst oder mit ihnen arbeitest, zeigt der Abschnitt „Andere motivieren“, wie du jede erreichst.",
+"riaIntro": "Dein Interessenprofil folgt Hollands RIASEC-Modell, das Arbeit in sechs große Arten einteilt. Menschen sind meist am zufriedensten und bleiben am längsten in einer Arbeit, die zu ihren stärksten Interessen passt.",
+"riaTop": "Dein stärkstes Interesse ist {a}: {aa}. Dicht dahinter liegen {b} ({ba}) und {c} ({ca}).",
+"riaClose": "Einige dieser Werte liegen nah beieinander, ihre Reihenfolge ist also nicht festgelegt; betrachte deine stärksten Interessen als ungefähr gleich stark.",
+"riaAdj": "{a} und {b} liegen auf Hollands Sechseck nebeneinander und lassen sich deshalb leicht in einem Beruf verbinden.",
+"riaMid": "{a} und {b} sind verwandt, aber verschieden; suche deshalb Rollen, die eine Mischung aus beidem bieten.",
+"riaOpp": "{a} und {b} liegen auf Hollands Sechseck einander gegenüber. Wenige Berufe erfüllen beides; du kannst sie in einer ungewöhnlichen Rolle verbinden oder eines davon außerhalb der Arbeit ausleben.",
+"riaFields": "Typische Bereiche für dein führendes Interesse: {x}.",
+"riaLow": "Am wenigsten spricht dich die Arbeit „{n}“ an: {a}.",
+"riaAdvice": "Wenn du Optionen vergleichst, schau auf die täglichen Tätigkeiten eines Berufs statt auf seine Bezeichnung, und prüfe Ausbildungswege und den Arbeitsmarkt dort, wo du lebst.",
+"mbStr": "Typische Stärken dieses Typs: {x}.",
+"mbBlind": "Mögliche blinde Flecken: {x}.",
+"mbTeam": "Im Team: {x}",
+"mbWork": "Bei der Arbeit: {x}",
+"mbLead": "Als Führungskraft: {x}",
+"mbCareers": "Bereiche, die Menschen dieses Typs oft mögen: {x}",
+"mbGrow": "Entwicklungstipps für diesen Typ: {x}",
+"colSec": "Deine zweite Farbe, {n}, fügt diesem Stil eine zweite Seite hinzu: {c}.",
+"colTr": "Typische Auslöser für deinen Stil: {x}.",
+"colStretch": "Deine Entwicklungsaufgabe: {x}"
+},
+"tests": {
+"rix": {
+"name": "Berufsinteressen – Vergleichsfragen",
+"instr": "Jede Frage vergleicht zwei Arten von Arbeit. Bewege dich zu der, die dich mehr anspricht; die Mitte bedeutet beide gleich. Verglichen werden nur Interessen, die noch nah beieinander liegen, und die Fragen enden, sobald dein führendes Interesse feststeht."
+},
+"grx": {
+"name": "Motivationsfarben – Vergleichsfragen",
+"instr": "Jede Frage vergleicht zwei Motivationen. Bewege dich zu der, die besser zu dir passt; die Mitte bedeutet beide gleich. Verglichen werden nur Farben, die noch nah beieinander liegen, und die Fragen enden, sobald deine führende Farbe feststeht."
+},
+"rio": {
+"name": "Berufsinteressen – zusätzliche Tätigkeiten",
+"instr": "Gib an, wie gern oder ungern du jede Tätigkeit ausüben würdest. Denk dabei nicht an deine Ausbildung oder daran, wie viel du verdienen würdest. Gefragt werden nur Interessenbereiche, die noch nah beieinander liegen, und die Fragen enden, sobald dein führendes Interesse feststeht."
+},
+"values": {
+"name": "Werte (10 Grundwerte)",
+"what": "Zehn grundlegende menschliche Werte (Schwartz): was dir im Leben wichtig ist, etwa Sicherheit, Leistung, Sorge um andere oder Unabhängigkeit. 20 kurze Beschreibungen von Menschen; du gibst an, wie sehr dir jede ähnelt.",
+"instr": "Unten stehen kurze Beschreibungen von Menschen. Lies jede und überlege, wie sehr diese Person dir ähnelt oder nicht ähnelt.",
+"src": "Twenty Item Values Inventory (TwIVI; Sandy, Gosling, Schwartz & Koelkebeck, 2016, Journal of Personality Assessment), für jeden Zweck frei nutzbar; beruht auf Schwartz’ Portrait Values Questionnaire. Deutsche Übersetzung für diese App (nicht validiert)."
+},
+"mox": {
+"name": "x",
+"instr": "x"
+},
+"moxO": {
+"instr": "Gib bitte an, wie sehr du jeder Aussage zustimmst. Gefragt werden nur Motive, die nach dem Haupttest noch auf der Kippe stehen (bis zu 4 Aussagen je Motiv); die Fragen enden, sobald deine stärksten Motive feststehen. Diese Zusatzaussagen sind die früheren, selbst formulierten Aussagen der App (nicht validiert); sie erhöhen die Genauigkeit zusätzlich zum validierten Test."
+}
+},
+"srcAdd": {
+"big5": " Zusatzfragen: weitere Items des IPIP-NEO-120 (Johnson 2014), gemeinfrei; deutsche Übersetzung für diese App (nicht validiert).",
+"riasec": " Zusatzfragen: die 60 Arbeitstätigkeiten des O*NET Interest Profiler Short Form, Lizenz CC BY-ND 4.0 (Quelle: O*NET Career Exploration Tools, U.S. Department of Labor, Employment and Training Administration, USDOL/ETA); deutsche Übersetzung für diese App, nicht validiert und nicht von USDOL/ETA genehmigt. O*NET® ist eine Marke von USDOL/ETA.",
+"mbti": " Zusatzfragen: weitere Itempaare aus dem Entwicklungs-Itempool des OEJTS (Jorgenson 2014, CC BY-NC-SA 4.0), für diese App übersetzt."
+},
+"motiveSrc": "x",
+"b5x": [
+"finde leicht Freunde.",
+"bin hervorragend in dem, was ich tue.",
+"vertraue anderen.",
+"habe vor vielen Dingen Angst.",
+"genieße wilde Höhenflüge der Fantasie.",
+"meide Kontakt mit anderen.",
+"hinterlasse Unordnung in meinem Zimmer.",
+"misstraue Menschen.",
+"bin nicht leicht verärgert.",
+"mag keine Gedichte.",
+"übernehme die Führung.",
+"erledige Aufgaben reibungslos.",
+"vertraue dem, was Menschen sagen.",
+"werde leicht wütend.",
+"träume gern vor mich hin.",
+"warte, bis andere vorangehen.",
+"breche Regeln.",
+"benutze andere für meine Zwecke.",
+"fühle mich wohl mit mir selbst.",
+"gehe nicht gern in Kunstmuseen.",
+"versuche, andere zu führen.",
+"weiß, wie man Dinge erledigt.",
+"helfe sehr gern anderen.",
+"verliere die Beherrschung.",
+"verliere mich gern in Gedanken.",
+"lasse es gern ruhig angehen.",
+"breche meine Versprechen.",
+"betrüge, um voranzukommen.",
+"fühle mich von schwierigen sozialen Situationen nicht gestört.",
+"bemerke meine emotionalen Reaktionen selten.",
+"übernehme die Kontrolle.",
+"halte meine Versprechen.",
+"sorge mich um andere.",
+"mag mich selbst nicht.",
+"sehe Schönheit in Dingen, die andere vielleicht nicht bemerken.",
+"bin immer beschäftigt.",
+"stecke wenig Zeit und Mühe in meine Arbeit.",
+"behindere die Pläne anderer.",
+"übertreibe es selten.",
+"verstehe Menschen nicht, die emotional werden.",
+"bin ständig unterwegs.",
+"sage die Wahrheit.",
+"habe Mitgefühl mit Obdachlosen.",
+"bin oft niedergeschlagen.",
+"erlebe meine Gefühle intensiv.",
+"unternehme viel in meiner Freizeit.",
+"verschwende meine Zeit.",
+"bin gleichgültig gegenüber den Gefühlen anderer.",
+"widerstehe Versuchungen leicht.",
+"mag keine Veränderungen.",
+"liebe Aufregung.",
+"tue mehr, als von mir erwartet wird.",
+"habe Mitgefühl mit denen, denen es schlechter geht als mir.",
+"habe Angst, Aufmerksamkeit auf mich zu ziehen.",
+"ziehe Abwechslung der Routine vor.",
+"suche das Abenteuer.",
+"habe Schwierigkeiten, mit Aufgaben anzufangen.",
+"nehme mir keine Zeit für andere.",
+"kann mein Verlangen kontrollieren.",
+"hänge an herkömmlichen Gewohnheiten.",
+"bin gern leichtsinnig.",
+"setze meine Pläne um.",
+"liebe einen guten Streit.",
+"fühle mich nur bei Freunden wohl.",
+"meide philosophische Diskussionen.",
+"benehme mich wild und verrückt.",
+"stürze mich in Dinge, ohne nachzudenken.",
+"schreie Leute an.",
+"gerate in Exzesse.",
+"strahle Freude aus.",
+"treffe vorschnelle Entscheidungen.",
+"glaube, dass ich besser bin als andere.",
+"werde von Ereignissen überwältigt.",
+"habe viel Spaß.",
+"stürze mich überstürzt in Dinge.",
+"halte viel von mir.",
+"habe das Gefühl, mit den Dingen nicht zurechtzukommen.",
+"liebe das Leben.",
+"habe eine hohe Meinung von mir.",
+"sehe die positive Seite des Lebens.",
+"prahle mit meinen Vorzügen.",
+"versuche, nicht an Bedürftige zu denken."
+],
+"rioI": [
+"Küchenschränke bauen",
+"Mit einem Lkw Pakete an Büros und Wohnungen ausliefern",
+"Ziegel mauern oder Fliesen legen",
+"Teile vor dem Versand auf Qualität prüfen",
+"Haushaltsgeräte reparieren",
+"Schlösser reparieren und einbauen",
+"Fische in einer Fischzucht aufziehen",
+"Maschinen einrichten und bedienen, um Produkte herzustellen",
+"Elektronische Bauteile zusammensetzen",
+"Waldbrände löschen",
+"Ein neues Medikament entwickeln",
+"Die Ursache eines Brandes untersuchen",
+"Wege erforschen, die Wasserverschmutzung zu verringern",
+"Eine Methode entwickeln, das Wetter besser vorherzusagen",
+"Chemische Experimente durchführen",
+"In einem Biologielabor arbeiten",
+"Die Bewegung der Planeten erforschen",
+"Einen Zuckerersatz erfinden",
+"Blutproben unter dem Mikroskop untersuchen",
+"Labortests durchführen, um Krankheiten zu erkennen",
+"Bücher oder Theaterstücke schreiben",
+"Bühnenbilder für Theaterstücke malen",
+"Ein Musikinstrument spielen",
+"Drehbücher für Filme oder Fernsehsendungen schreiben",
+"Musik komponieren oder arrangieren",
+"Jazz- oder Stepptanz aufführen",
+"Bilder zeichnen",
+"In einer Band singen",
+"Spezialeffekte für Filme gestalten",
+"Filme schneiden",
+"Einer Person ein Trainingsprogramm beibringen",
+"Kindern beibringen, wie man Sport treibt",
+"Menschen bei persönlichen oder emotionalen Problemen helfen",
+"Gehörlosen oder schwerhörigen Menschen Gebärdensprache beibringen",
+"Menschen bei der Berufswahl beraten",
+"Bei der Leitung einer Gruppentherapiesitzung helfen",
+"Rehabilitationstherapie durchführen",
+"Kinder in einer Kindertagesstätte betreuen",
+"Ehrenamtlich bei einer gemeinnützigen Organisation arbeiten",
+"Eine Klasse an einer weiterführenden Schule unterrichten",
+"Aktien und Anleihen kaufen und verkaufen",
+"Geschäftsverträge aushandeln",
+"Ein Einzelhandelsgeschäft leiten",
+"Einen Mandanten in einem Gerichtsverfahren vertreten",
+"Einen Friseur- oder Kosmetiksalon führen",
+"Eine neue Kleidungslinie vermarkten",
+"Eine Abteilung in einem großen Unternehmen leiten",
+"Waren in einem Kaufhaus verkaufen",
+"Ein eigenes Unternehmen gründen",
+"Ein Bekleidungsgeschäft leiten",
+"Mit einer Software eine Tabellenkalkulation erstellen",
+"Die Löhne von Angestellten berechnen",
+"Unterlagen oder Formulare Korrektur lesen",
+"Vorräte mit einem Handscanner inventarisieren",
+"Software auf den Computern eines großen Netzwerks installieren",
+"Mietzahlungen erfassen",
+"Einen Rechner bedienen",
+"Bestandslisten führen",
+"Versand- und Wareneingangslisten führen",
+"Post für eine Organisation frankieren, sortieren und verteilen"
+],
+"twivi": [
+"Diese Person findet, dass man Eltern und älteren Menschen immer Respekt zeigen sollte. Es ist ihr wichtig, gehorsam zu sein.",
+"Religiöser Glaube ist dieser Person wichtig. Sie bemüht sich sehr, das zu tun, was ihre Religion verlangt.",
+"Es ist dieser Person sehr wichtig, den Menschen um sie herum zu helfen. Sie möchte für deren Wohlergehen sorgen.",
+"Diese Person hält es für wichtig, dass jeder Mensch auf der Welt gleich behandelt wird. Sie glaubt, dass alle die gleichen Chancen im Leben haben sollten.",
+"Diese Person hält es für wichtig, sich für Dinge zu interessieren. Sie ist gern neugierig und versucht, alle möglichen Dinge zu verstehen.",
+"Diese Person geht gern Risiken ein. Sie ist immer auf der Suche nach Abenteuern.",
+"Diese Person nutzt jede Gelegenheit, Spaß zu haben. Es ist ihr wichtig, Dinge zu tun, die ihr Freude machen.",
+"Im Leben voranzukommen ist dieser Person wichtig. Sie strebt danach, besser zu sein als andere.",
+"Diese Person möchte immer diejenige sein, die die Entscheidungen trifft. Sie ist gern die Anführerin oder der Anführer.",
+"Es ist dieser Person wichtig, dass alles ordentlich und sauber ist. Unordnung mag sie überhaupt nicht.",
+"Es ist dieser Person wichtig, sich immer korrekt zu verhalten. Sie möchte nichts tun, was andere für falsch halten würden.",
+"Diese Person findet es am besten, Dinge auf traditionelle Weise zu tun. Es ist ihr wichtig, die Bräuche zu pflegen, die sie gelernt hat.",
+"Es ist dieser Person wichtig, auf die Bedürfnisse anderer einzugehen. Sie versucht, die Menschen zu unterstützen, die sie kennt.",
+"Diese Person glaubt, dass alle Menschen der Welt in Harmonie leben sollten. Frieden zwischen allen Gruppen der Welt zu fördern ist ihr wichtig.",
+"Neue Ideen zu entwickeln und kreativ zu sein ist dieser Person wichtig. Sie macht Dinge gern auf ihre eigene, originelle Art.",
+"Diese Person hält es für wichtig, im Leben viele verschiedene Dinge zu tun. Sie sucht immer nach Neuem, das sie ausprobieren kann.",
+"Diese Person möchte das Leben wirklich genießen. Eine gute Zeit zu haben ist ihr sehr wichtig.",
+"Sehr erfolgreich zu sein ist dieser Person wichtig. Sie beeindruckt gern andere.",
+"Es ist dieser Person wichtig, das Sagen zu haben und anderen zu sagen, was sie tun sollen. Sie möchte, dass die Leute tun, was sie sagt.",
+"Eine stabile Regierung ist dieser Person wichtig. Ihr liegt daran, dass die gesellschaftliche Ordnung geschützt wird."
+],
+"vali": {
+"CO": [
+"Konformität",
+"Handlungen zurückhalten, die andere verärgern oder verletzen oder gegen soziale Erwartungen verstoßen könnten."
+],
+"TR": [
+"Tradition",
+"Respekt vor und Bindung an die Bräuche und Vorstellungen deiner Kultur oder Religion."
+],
+"BE": [
+"Wohlwollen",
+"Sorge um das Wohlergehen der Menschen, die dir nahestehen."
+],
+"UN": [
+"Universalismus",
+"Verständnis, Toleranz und Schutz für das Wohl aller Menschen und der Natur."
+],
+"SD": [
+"Selbstbestimmung",
+"Unabhängiges Denken und Handeln: wählen, gestalten, erkunden."
+],
+"ST": [
+"Stimulation",
+"Aufregung, Neues und Herausforderung im Leben."
+],
+"HE": [
+"Hedonismus",
+"Vergnügen und Lebensgenuss."
+],
+"AC": [
+"Leistung",
+"Persönlicher Erfolg durch gezeigte Kompetenz."
+],
+"PO": [
+"Macht",
+"Status, Kontrolle und Einfluss über Menschen und Ressourcen."
+],
+"SE": [
+"Sicherheit",
+"Sicherheit, Harmonie und Stabilität der Gesellschaft, der Beziehungen und der eigenen Person."
+]
+},
+"scales": {
+"pvq": [
+"Überhaupt nicht wie ich",
+"Nicht wie ich",
+"Ein wenig wie ich",
+"Etwas wie ich",
+"Wie ich",
+"Sehr wie ich"
+],
+"mrs": [
+"0",
+"1",
+"2",
+"3",
+"4",
+"5"
+]
+},
+"mbxI": [
+[
+"Offen",
+"Zurückhaltend"
+],
+[
+"Begeistert",
+"Ernst"
+],
+[
+"Wirble durch den Raum",
+"Bleibe ruhig"
+],
+[
+"Freundlich",
+"Distanziert"
+],
+[
+"Interessiere mich für Tatsachen",
+"Interessiere mich für Möglichkeiten"
+],
+[
+"Praktisch",
+"Verträumt"
+],
+[
+"Wörtlich",
+"Poetisch"
+],
+[
+"Realistisch",
+"Fantasievoll"
+],
+[
+"Würde sagen: „Das sind die Dinge, die ich gebaut habe“",
+"Würde sagen: „Das sind die Dinge, die ich entworfen habe“"
+],
+[
+"Normal",
+"Alternativ"
+],
+[
+"Folge der Vernunft",
+"Folge dem Instinkt"
+],
+[
+"Achte darauf, ob etwas wahr oder falsch ist",
+"Achte darauf, ob etwas gut oder schlecht ist"
+],
+[
+"Wissenschaftlich",
+"Künstlerisch"
+],
+[
+"Nüchtern",
+"Sentimental"
+],
+[
+"Suche Klarheit",
+"Suche Harmonie"
+],
+[
+"Geplant",
+"Spontan"
+],
+[
+"Halte mich an den Plan",
+"Passe den Plan unterwegs an"
+],
+[
+"Entscheide",
+"Rate"
+],
+[
+"Brauche Gewissheit",
+"Brauche Flexibilität"
+],
+[
+"Prüfe meine Arbeit doppelt",
+"Hoffe auf das Beste"
+]
+],
+"mrsI": [
+"x"
+]
+}

@@ -1,0 +1,475 @@
+{
+ "ui": {
+  "grxQ0": "Which matters more to you?",
+  "grxQ1": "Which describes you better?",
+  "grxQ2": "Which gives you more energy?",
+  "grxQ3": "Which bothers you more?",
+  "likelyX": "likely {x}",
+  "rixQ0": "Which would you rather do?",
+  "rixQ1": "Which kind of work appeals to you more?",
+  "leanTo": "{a} or {b}, leaning {a}",
+  "letSum": "{a} certain · {b} likely · {c} open",
+  "riaCert2": "How sure each letter belongs in your top three: {x}.",
+  "hedgeLikely": "This trait is likely {r} ({p} % probability), so read the following with that in mind:",
+  "typeMost2": "Most likely type: {t} ({p} % for all four letters together). Each letter shown is at least 75 % likely; a letter shown as x is below 75 %.",
+  "typeTend2": "This type is likely but not certain ({p} % for all four letters together), so read the type descriptions as a tendency.",
+  "certNote2": "Results that are at least 99 % certain are stated as facts. Results that are 75–99 % certain are marked \"likely\". Below 75 %, the range or the alternatives are shown. In tests with thousands of simulated people, \"certain\" results were right more than 99 % of the time and \"likely\" results about 8 times in 10.",
+  "tierSum": "{a} certain (99 % or more), {b} likely (75–99 %), {c} still open (below 75 %).",
+  "prioObj": "you chose it as one of your objectives.",
+  "valTop": "What matters most to you: {x}.",
+  "valHow": "Each bar shows how important a value is to you compared with your own average across all ten values: to the right = more important to you than your average, to the left = less important. Values are compared within your own profile, not with other people.",
+  "valLow": "Less important to you are {x}:",
+  "valMore": "Overall, {a} matters more to you than {b}.",
+  "valBal": "Overall, {a} and {b} are about equally important to you.",
+  "dimOC": "openness to change (independence, novelty)",
+  "dimCN": "conservation (security, tradition, conformity)",
+  "dimSTr": "caring for others and the world",
+  "dimSEn": "personal success and influence",
+  "valCert": "Each value is measured with two statements, so values that are close together (within about half a point) should be read as roughly equally important.",
+  "valVsGr": "Values and the motivation colours look at similar themes from different angles. The values questionnaire is the scientifically validated one; where the two differ, treat both as information rather than as a contradiction.",
+  "sumVal": "Values: {x} matter most to you.",
+  "motHow2": "Bars grow right from the middle (50) for stronger desires and left for weaker ones. How calculated: three statements per desire from the validated 16 Motives Research Scales (16mrs), rated 0–5 and converted to 0–100; Competition and Beauty & romance use four of the app’s own statements (not validated). 67+ = high, 33 or below = low; both ends shape what satisfies and frustrates you.",
+  "consCert": "Certain ({p} %): {m}",
+  "consLik": "Likely ({p} %): {m}",
+  "consOpen": "Not decidable with certainty: the methods differ by about as much as normal measurement error. Chances: consistent {a} %, partly consistent {b} %, mixed {c} %. The combined estimate above is the most reliable value for this dimension."
+ },
+ "solo": {
+  "intro": "This report is based on one method, the {m}. {w} One method gives one angle on you; each further method adds a new one, and the report then compares them. A good next step is the {n}: {y}",
+  "what": {
+   "big5": "It measures the five broad traits that psychologists use worldwide to describe personality, and compares you with about 18,000 other people.",
+   "mbti": "It describes your preferences in four areas (where you get energy, how you take in information, how you decide and how you organise your life) and combines them into one of 16 types.",
+   "colour": "It shows which of four behavioural styles you use most at work and with other people, and how others are likely to experience you.",
+   "graves": "It shows which of seven value systems matter most to you: what you consider important and which kind of environment brings out your best.",
+   "motive": "It shows which of 16 basic desires matter most and least to you, compared with your own average. These desires explain what satisfies you and what frustrates you.",
+   "riasec": "It shows which of six broad kinds of work appeal to you most. Interests predict how satisfied you are likely to be in a job, not how good you are at it."
+  },
+  "why": {
+   "big5": "it is the best-researched personality model and anchors all other results.",
+   "colour": "it shows how your traits show up in everyday behaviour with other people."
+  },
+  "b5Intro": "Each trait is a continuum, not a category: most people are somewhere in the middle, and both ends have strengths and costs. The percentile tells you how many people out of 100 describe themselves less strongly than you.",
+  "likelyTag": "(likely)",
+  "likelyW": "likely",
+  "motIntro": "Your motive profile compares 16 basic desires with each other. A strong desire is a need you try to satisfy again and again, often without noticing; a weak one is something you can easily do without. Both ends matter: they explain why some situations energise you and others wear you down.",
+  "motTop": "Your strongest desire is {n}. What gives you energy here: {e}. What frustrates you most: {f}.",
+  "motMore": "Also clearly important to you are {x}.",
+  "motNone": "None of your desires stands out with real certainty yet; your answers are fairly even. The strongest tendencies are {x}.",
+  "motLow": "At the other end, {x} matter less to you than your other desires. In everyday life this tends to mean: {y}.",
+  "motUse": "Use this when you choose tasks, roles or projects: look for situations that offer {a}, and be careful with situations that bring a lot of {b}. When you feel drained without an obvious reason, check whether one of your strong desires has been neglected.",
+  "grIntro": "The motivation colours, based on the work of Clare Graves, describe value systems: what you consider important and which environment brings out your best. Most people combine two or three colours, and no colour is better than another.",
+  "grLead": "Your leading colour is {n} ({t}). {c} You are energised by {e}, and drained by {r}.",
+  "grTie": "Two colours are almost level in your answers: {a} ({ta}), which stands for {ca}, and {b} ({tb}), which stands for {cb}. Both shape what you consider important.",
+  "grTieQ": "The comparison questions on the motivation-colour result page can show which one leads.",
+  "grSec": "{n} ({t}) adds a further layer: {c}",
+  "grMot": "What motivates you most: people who want to bring out your best should {x}",
+  "grMotAlt": "Because {n} is almost as strong, it also helps to {x}",
+  "grLow": "{n} ({t}) plays the smallest role for you: {c} This is unlikely to motivate you on its own.",
+  "grOthers": "Other people may be driven by quite different colours. When you lead or work with others, the section \"Motivating others\" shows how to reach each one.",
+  "riaIntro": "Your interest profile follows Holland’s RIASEC model, which groups work into six broad kinds. People tend to be most satisfied, and to stay longest, in work that matches their strongest interests.",
+  "riaTop": "Your strongest interest is {a}: {aa}. Close behind are {b} ({ba}) and {c} ({ca}).",
+  "riaClose": "Some of these scores are close together, so their order is not fixed; treat your top interests as roughly equally strong.",
+  "riaAdj": "{a} and {b} sit next to each other on Holland’s hexagon, so they combine easily in one job.",
+  "riaMid": "{a} and {b} are related but distinct, so look for roles that offer a mix of both.",
+  "riaOpp": "{a} and {b} are opposites on Holland’s hexagon. Few jobs satisfy both, so you may combine them in an unusual role or satisfy one of them outside work.",
+  "riaFields": "Typical fields for your leading interest: {x}.",
+  "riaLow": "Least appealing to you is {n} work: {a}.",
+  "riaAdvice": "When you compare options, look at the daily activities of a job rather than its title, and check training paths and the job market where you live.",
+  "mbStr": "Typical strengths of this type: {x}.",
+  "mbBlind": "Possible blind spots: {x}.",
+  "mbTeam": "In a team, this type {x}",
+  "mbWork": "At work, this type {x}",
+  "mbLead": "As a leader, this type tends to be {x}",
+  "mbCareers": "Fields that people of this type often enjoy: {x}",
+  "mbGrow": "Growth tips for this type: {x}",
+  "colSec": "Your second colour, {n}, adds a second side to this style: {c}.",
+  "colTr": "Typical triggers for your style: {x}.",
+  "colStretch": "Your stretch: {x}"
+ },
+ "tests": {
+  "rix": {
+   "name": "Career interests – comparison questions",
+   "instr": "Each question compares two kinds of work. Move towards the one that appeals to you more; the middle means both equally. Only interests that are still close are compared, and the questions stop as soon as your leading interest is clear."
+  },
+  "grx": {
+   "name": "Motivation colours – comparison questions",
+   "instr": "Each question compares two motivations. Move towards the one that fits you better; the middle means both equally. Only colours that are still close are compared, and the questions stop as soon as your leading colour is clear."
+  },
+  "rio": {
+   "name": "Career interests – follow-up activities",
+   "instr": "Rate how much you would like or dislike doing each work activity. Do not think about your education, training or how much money you would make. Only the interest areas that are still close are asked, and the questions stop as soon as your leading interest is clear."
+  },
+  "values": {
+   "name": "Values (10 basic values)",
+   "what": "Ten basic human values (Schwartz): what you consider important in life, such as security, achievement, caring for others or independence. 20 short descriptions of people; you rate how much each one is like you.",
+   "instr": "Below are short descriptions of people. Read each one and think about how much that person is or is not like you.",
+   "src": "Twenty Item Values Inventory (TwIVI; Sandy, Gosling, Schwartz & Koelkebeck, 2016, Journal of Personality Assessment), free to use for any purpose; based on Schwartz’s Portrait Values Questionnaire."
+  },
+  "mox": {
+   "name": "Motives – follow-up questions",
+   "instr": "Please indicate how much each statement applies to you, from 0 (does not apply at all) to 5 (applies completely). Only motives that are still borderline are asked, and the questions stop as soon as your strongest motives are clear."
+  },
+  "moxO": {
+   "instr": "Please indicate how much you agree with each statement. Only motives that are still borderline after the main test are asked (up to 4 statements each), and the questions stop as soon as your strongest motives are clear. These follow-up statements are the app's earlier, self-written ones (not validated); they add precision on top of the validated test."
+  }
+ },
+ "srcAdd": {
+  "big5": " Follow-up questions: further items of the IPIP-NEO-120 (Johnson 2014), public domain.",
+  "riasec": " Follow-up questions: the 60 work activities of the O*NET Interest Profiler Short Form, used verbatim under the CC BY-ND 4.0 licence (credit: O*NET Career Exploration Tools, U.S. Department of Labor, Employment and Training Administration, USDOL/ETA). O*NET® is a trademark of USDOL/ETA.",
+  "mbti": " Follow-up questions: further item pairs from the OEJTS development item pool (Jorgenson 2014, CC BY-NC-SA 4.0)."
+ },
+ "motiveSrc": "16 Motives Research Scales (16mrs; Dörendahl, Greiff & Niepel, 2021, Frontiers in Psychology, CC BY 4.0) for 14 desires, English translation by the authors (validated in German, the English version is not yet validated); Competition and Beauty & romance use original statements written for this app (not validated). Modelled on Reiss (2000, 2004); not the Reiss Motivation Profile® instrument.",
+ "b5x": [
+  "Make friends easily.",
+  "Excel in what I do.",
+  "Trust others.",
+  "Am afraid of many things.",
+  "Enjoy wild flights of fantasy.",
+  "Avoid contacts with others.",
+  "Leave a mess in my room.",
+  "Distrust people.",
+  "Am not easily annoyed.",
+  "Do not like poetry.",
+  "Take charge.",
+  "Handle tasks smoothly.",
+  "Trust what people say.",
+  "Get angry easily.",
+  "Love to daydream.",
+  "Wait for others to lead the way.",
+  "Break rules.",
+  "Use others for my own ends.",
+  "Feel comfortable with myself.",
+  "Do not enjoy going to art museums.",
+  "Try to lead others.",
+  "Know how to get things done.",
+  "Love to help others.",
+  "Lose my temper.",
+  "Like to get lost in thought.",
+  "Like to take it easy.",
+  "Break my promises.",
+  "Cheat to get ahead.",
+  "Am not bothered by difficult social situations.",
+  "Rarely notice my emotional reactions.",
+  "Take control of things.",
+  "Keep my promises.",
+  "Am concerned about others.",
+  "Dislike myself.",
+  "See beauty in things that others might not notice.",
+  "Am always busy.",
+  "Put little time and effort into my work.",
+  "Obstruct others' plans.",
+  "Rarely overindulge.",
+  "Don't understand people who get emotional.",
+  "Am always on the go.",
+  "Tell the truth.",
+  "Sympathize with the homeless.",
+  "Am often down in the dumps.",
+  "Experience my emotions intensely.",
+  "Do a lot in my spare time.",
+  "Waste my time.",
+  "Am indifferent to the feelings of others.",
+  "Easily resist temptations.",
+  "Dislike changes.",
+  "Love excitement.",
+  "Do more than what's expected of me.",
+  "Feel sympathy for those who are worse off than myself.",
+  "Am afraid to draw attention to myself.",
+  "Prefer variety to routine.",
+  "Seek adventure.",
+  "Have difficulty starting tasks.",
+  "Take no time for others.",
+  "Am able to control my cravings.",
+  "Am attached to conventional ways.",
+  "Enjoy being reckless.",
+  "Carry out my plans.",
+  "Love a good fight.",
+  "Only feel comfortable with friends.",
+  "Avoid philosophical discussions.",
+  "Act wild and crazy.",
+  "Jump into things without thinking.",
+  "Yell at people.",
+  "Go on binges.",
+  "Radiate joy.",
+  "Make rash decisions.",
+  "Believe that I am better than others.",
+  "Become overwhelmed by events.",
+  "Have a lot of fun.",
+  "Rush into things.",
+  "Think highly of myself.",
+  "Feel that I'm unable to deal with things.",
+  "Love life.",
+  "Have a high opinion of myself.",
+  "Look at the bright side of life.",
+  "Boast about my virtues.",
+  "Try not to think about the needy."
+ ],
+ "rioI": [
+  "Build kitchen cabinets",
+  "Drive a truck to deliver packages to offices and homes",
+  "Lay brick or tile",
+  "Test the quality of parts before shipment",
+  "Repair household appliances",
+  "Repair and install locks",
+  "Raise fish in a fish hatchery",
+  "Set up and operate machines to make products",
+  "Assemble electronic parts",
+  "Put out forest fires",
+  "Develop a new medicine",
+  "Investigate the cause of a fire",
+  "Study ways to reduce water pollution",
+  "Develop a way to better predict the weather",
+  "Conduct chemical experiments",
+  "Work in a biology lab",
+  "Study the movement of planets",
+  "Invent a replacement for sugar",
+  "Examine blood samples using a microscope",
+  "Do laboratory tests to identify diseases",
+  "Write books or plays",
+  "Paint sets for plays",
+  "Play a musical instrument",
+  "Write scripts for movies or television shows",
+  "Compose or arrange music",
+  "Perform jazz or tap dance",
+  "Draw pictures",
+  "Sing in a band",
+  "Create special effects for movies",
+  "Edit movies",
+  "Teach an individual an exercise routine",
+  "Teach children how to play sports",
+  "Help people with personal or emotional problems",
+  "Teach sign language to people who are deaf or hard of hearing",
+  "Give career guidance to people",
+  "Help conduct a group therapy session",
+  "Perform rehabilitation therapy",
+  "Take care of children at a day-care center",
+  "Do volunteer work at a non-profit organization",
+  "Teach a high-school class",
+  "Buy and sell stocks and bonds",
+  "Negotiate business contracts",
+  "Manage a retail store",
+  "Represent a client in a lawsuit",
+  "Operate a beauty salon or barber shop",
+  "Market a new line of clothing",
+  "Manage a department within a large company",
+  "Sell merchandise at a department store",
+  "Start your own business",
+  "Manage a clothing store",
+  "Develop a spreadsheet using computer software",
+  "Calculate the wages of employees",
+  "Proofread records or forms",
+  "Inventory supplies using a hand-held computer",
+  "Install software across computers on a large network",
+  "Record rent payments",
+  "Operate a calculator",
+  "Keep inventory records",
+  "Keep shipping and receiving records",
+  "Stamp, sort, and distribute mail for an organization"
+ ],
+ "twivi": [
+  "They believe they should always show respect to their parents and to older people. It is important to them to be obedient.",
+  "Religious belief is important to them. They try hard to do what their religion requires.",
+  "It's very important to them to help the people around them. They want to care for their well-being.",
+  "They think it is important that every person in the world be treated equally. They believe everyone should have equal opportunities in life.",
+  "They think it's important to be interested in things. They like to be curious and to try to understand all sorts of things.",
+  "They like to take risks. They are always looking for adventures.",
+  "They seek every chance they can to have fun. It is important to them to do things that give them pleasure.",
+  "Getting ahead in life is important to them. They strive to do better than others.",
+  "They always want to be the one who makes the decisions. They like to be the leader.",
+  "It is important to them that things be organized and clean. They really do not like things to be a mess.",
+  "It is important to them to always behave properly. They want to avoid doing anything people would say is wrong.",
+  "They think it is best to do things in traditional ways. It is important to them to keep up the customs they have learned.",
+  "It is important to them to respond to the needs of others. They try to support those they know.",
+  "They believe all the world's people should live in harmony. Promoting peace among all groups in the world is important to them.",
+  "Thinking up new ideas and being creative is important to them. They like to do things in their own original way.",
+  "They think it is important to do lots of different things in life. They always look for new things to try.",
+  "They really want to enjoy life. Having a good time is very important to them.",
+  "Being very successful is important to them. They like to impress other people.",
+  "It is important to them to be in charge and tell others what to do. They want people to do what they say.",
+  "Having a stable government is important to them. They are concerned that the social order be protected."
+ ],
+ "vali": {
+  "CO": [
+   "Conformity",
+   "Holding back actions that could upset or harm others or break social expectations."
+  ],
+  "TR": [
+   "Tradition",
+   "Respect for, and commitment to, the customs and ideas of your culture or religion."
+  ],
+  "BE": [
+   "Benevolence",
+   "Caring for the well-being of the people you are close to."
+  ],
+  "UN": [
+   "Universalism",
+   "Understanding, tolerance and protection for the welfare of all people and of nature."
+  ],
+  "SD": [
+   "Self-direction",
+   "Independent thought and action: choosing, creating, exploring."
+  ],
+  "ST": [
+   "Stimulation",
+   "Excitement, novelty and challenge in life."
+  ],
+  "HE": [
+   "Hedonism",
+   "Pleasure and enjoying life."
+  ],
+  "AC": [
+   "Achievement",
+   "Personal success through showing competence."
+  ],
+  "PO": [
+   "Power",
+   "Status, control and influence over people and resources."
+  ],
+  "SE": [
+   "Security",
+   "Safety, harmony and stability of society, of relationships and of yourself."
+  ]
+ },
+ "scales": {
+  "pvq": [
+   "Not like me at all",
+   "Not like me",
+   "A little like me",
+   "Somewhat like me",
+   "Like me",
+   "Very much like me"
+  ],
+  "mrs": [
+   "0 – does not apply at all",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5 – applies completely"
+  ]
+ },
+ "mbxI": [
+  [
+   "Open",
+   "Guarded"
+  ],
+  [
+   "Enthusiastic",
+   "Somber"
+  ],
+  [
+   "Bounce around the room",
+   "Remain calm"
+  ],
+  [
+   "Friendly",
+   "Distant"
+  ],
+  [
+   "Interested in realities",
+   "Interested in possibilities"
+  ],
+  [
+   "Practical",
+   "Dreamy"
+  ],
+  [
+   "Literal",
+   "Poetic"
+  ],
+  [
+   "Realistic",
+   "Imaginative"
+  ],
+  [
+   "Would say “these are the things I have made”",
+   "Would say “these are the things I have designed”"
+  ],
+  [
+   "Normal",
+   "Alternative"
+  ],
+  [
+   "Use reason",
+   "Use instinct"
+  ],
+  [
+   "Care whether something is true or false",
+   "Care whether something is good or bad"
+  ],
+  [
+   "Scientific",
+   "Artistic"
+  ],
+  [
+   "Grim",
+   "Sentimental"
+  ],
+  [
+   "Seek clarity",
+   "Seek harmony"
+  ],
+  [
+   "Scheduled",
+   "Spontaneous"
+  ],
+  [
+   "Stick to the plan",
+   "Adapt the plan on the fly"
+  ],
+  [
+   "Decide",
+   "Guess"
+  ],
+  [
+   "Need certainty",
+   "Need flexibility"
+  ],
+  [
+   "Double-check my work",
+   "Hope for the best"
+  ]
+ ],
+ "mrsI": [
+  "My family takes precedence over everything else in my life.",
+  "I think it's very important to save money.",
+  "I really enjoy thinking about how certain processes might be related.",
+  "Even when I am making food only for myself, I give it my all.",
+  "I would be very uncomfortable if I broke a deal.",
+  "I take every opportunity to make new contacts.",
+  "I find it terrible when people are disadvantaged.",
+  "I like to control my environment.",
+  "Order and cleanliness are very important to me.",
+  "Regular exercise is essential for me to feel comfortable in my everyday life.",
+  "Creating order and structure are among my favorite pastimes.",
+  "Feeling in control of my life is vital to me.",
+  "I constantly try not to make any mistakes.",
+  "I strive to acquire knowledge and make discoveries.",
+  "I need a high standing in society to be happy.",
+  "I try to avoid being wasteful.",
+  "My most important life goal is to act completely ethically.",
+  "I find it important to always be extremely careful in unfamiliar situations.",
+  "I really enjoy spending my time with other people.",
+  "I constantly try to avoid any possible risks.",
+  "I love my daily meals.",
+  "I need a harmonious family life to be happy.",
+  "I like it when others do what I say.",
+  "Before I do anything, I always wonder if others might refuse me.",
+  "I rejoice when I can be part of a community.",
+  "I think it's awful to be criticized by someone.",
+  "I avoid basing my decisions on other people.",
+  "My most important life goal is to live a calm and safe life.",
+  "I really enjoy wrapping my head around complex issues.",
+  "I often think about what I can do to make the world a little fairer.",
+  "Physical fitness is one of my highest life goals.",
+  "I enjoy it when others look up to me.",
+  "It is very important to me to stand up for others.",
+  "I love being the person in a group who makes the decisions.",
+  "I enjoy being physically exhausted and expending all my energy.",
+  "I think it's awful when people try to influence my actions.",
+  "It feels great that my family relies on me.",
+  "I try to improve my social position.",
+  "I try very hard to handle my resources sparingly.",
+  "It is very important to me to act dutifully.",
+  "Good food is very important to me.",
+  "I always put things back to where they belong."
+ ]
+}
