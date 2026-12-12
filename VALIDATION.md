@@ -236,3 +236,8 @@ Item selection for the Big Five follow-up was re-tuned because a larger pool exp
 | Motivation colours (≈ 20 comparisons) | 32.3 % | 99.6 % | 65.8 % | 89.2 % | 1.9 % |
 
 Limitation: the simulation treats the new items like the existing ones. Item difficulty differs between the O*NET activities and the app's own interest items, so real-world calibration should be checked with collected answers.
+
+## v2.15.0–v2.16.0 – further validated item sources
+- **Values (TwIVI):** Sandy, Gosling, Schwartz & Koelkebeck (2016); 20 items, two per value, scoring key Conformity 1/11, Tradition 2/12, Benevolence 3/13, Universalism 4/14, Self-Direction 5/15, Stimulation 6/16, Hedonism 7/17, Achievement 8/18, Power 9/19, Security 10/20; scores centred on the person's mean.
+- **Type follow-up:** 20 pairs from the OEJTS development item pool (Jorgenson 2014), only pairs with unambiguous direction loading on one dimension. Selection limit of 6 per letter kept (8–10 would add only 2–3 points of certainty for 3–5 more questions).
+- **Motive follow-up (16mrs):** 42 items, Table S5 of Dörendahl et al. (2021). N = 4,000 simulation: 8.3 follow-ups on average; certain strong-motive statements 14.9 % (before 9.6 %), 99.85 % correct. Limitation: the simulation assumes the 16mrs items measure the same motives as the app's base items; real-world correlations between the two should be checked with collected answers.
