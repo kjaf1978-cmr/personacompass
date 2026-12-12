@@ -1,69 +1,494 @@
 {
-"ui":{
-"grxQ0":"Kipi ni muhimu zaidi kwako?","grxQ1":"Kipi kinakueleza vizuri zaidi?","grxQ2":"Kipi kinakupa nguvu zaidi?","grxQ3":"Kipi kinakusumbua zaidi?",
-"likelyX":"huenda {x}","rixQ0":"Ungependelea kufanya kipi?","rixQ1":"Ni aina gani ya kazi inayokuvutia zaidi?","leanTo":"{a} au {b}, ukielekea {a}","letSum":"{a} uhakika · {b} huenda · {c} wazi","riaCert2":"Uhakika kwamba kila herufi iko kati ya tatu zako za juu: {x}.",
-"hedgeLikely":"Sifa hii huenda ni {r} (uwezekano {p} %), kwa hiyo soma yafuatayo ukizingatia hilo:",
-"typeMost2":"Aina inayowezekana zaidi: {t} ({p} % kwa herufi zote nne pamoja). Kila herufi inayoonyeshwa ina uwezekano wa angalau 75 %; herufi inayoonyeshwa kama x iko chini ya 75 %.",
-"typeTend2":"Aina hii inawezekana lakini si ya uhakika ({p} % kwa herufi zote nne pamoja), kwa hiyo soma maelezo ya aina kama mwelekeo.",
-"certNote2":"Matokeo yenye uhakika wa angalau 99 % yanaelezwa kama ukweli. Matokeo yenye uhakika wa 75–99 % yamewekwa alama «huenda». Chini ya 75 %, kiwango au njia mbadala huonyeshwa. Katika majaribio na maelfu ya watu walioigwa, matokeo ya «uhakika» yalikuwa sahihi katika zaidi ya 99 % ya visa na matokeo ya «huenda» takriban mara 8 kati ya 10.",
-"tierSum":"{a} uhakika (99 % au zaidi), {b} huenda (75–99 %), {c} bado wazi (chini ya 75 %).",
-"prioObj":"uliichagua kuwa mojawapo ya malengo yako.",
-"valTop":"Kilicho muhimu zaidi kwako: {x}.","valHow":"Kila upau unaonyesha jinsi thamani fulani ilivyo muhimu kwako ukilinganisha na wastani wako mwenyewe wa thamani zote kumi: kulia = muhimu zaidi kuliko wastani wako, kushoto = muhimu kidogo. Thamani zinalinganishwa ndani ya wasifu wako mwenyewe, si na watu wengine.","valLow":"Muhimu kidogo kwako ni {x}:","valMore":"Kwa jumla, {a} ni muhimu zaidi kwako kuliko {b}.","valBal":"Kwa jumla, {a} na {b} ni muhimu karibu kwa kiwango sawa kwako.",
-"dimOC":"uwazi kwa mabadiliko (uhuru, mambo mapya)","dimCN":"uhifadhi (usalama, mila, kufuata kanuni)","dimSTr":"kujali wengine na dunia","dimSEn":"mafanikio binafsi na ushawishi",
-"valCert":"Kila thamani hupimwa kwa maelezo mawili, kwa hiyo thamani zilizo karibu (ndani ya takriban nusu pointi) zinapaswa kusomwa kama muhimu karibu kwa kiwango sawa.",
-"valVsGr":"Thamani na rangi za motisha zinatazama mada zinazofanana kwa mitazamo tofauti. Dodoso la thamani ndilo lililothibitishwa kisayansi; pale mawili yanapotofautiana, yachukue yote kama taarifa na si kama mgongano.",
-"sumVal":"Thamani: {x} ni muhimu zaidi kwako.",
-"motHow2":"Mapau hukua kutoka katikati (50) kwenda kulia kwa matamanio yenye nguvu zaidi na kwenda kushoto kwa yaliyo dhaifu. Jinsi yanavyokokotolewa: kauli tatu kwa kila tamanio kutoka 16 Motives Research Scales (16mrs) zilizothibitishwa, zinazopimwa 0–5 na kubadilishwa kuwa 0–100; Ushindani na Uzuri & mapenzi hutumia kauli nne za programu hii yenyewe (hazijathibitishwa). 67 au zaidi = juu, 33 au chini = chini; ncha zote mbili huamua kinachokuridhisha na kinachokuvunja moyo.",
-"consCert":"Uhakika ({p} %): {m}","consLik":"Huenda ({p} %): {m}",
-"consOpen":"Haiwezi kuamuliwa kwa uhakika: mbinu zinatofautiana kwa takriban kiwango cha hitilafu ya kawaida ya kipimo. Uwezekano: inalingana {a} %, inalingana kwa sehemu {b} %, mchanganyiko {c} %. Makadirio ya pamoja hapo juu ndiyo thamani inayoaminika zaidi kwa kipimo hiki."
+"ui": {
+"grxQ0": "Kipi ni muhimu zaidi kwako?",
+"grxQ1": "Kipi kinakueleza vizuri zaidi?",
+"grxQ2": "Kipi kinakupa nguvu zaidi?",
+"grxQ3": "Kipi kinakusumbua zaidi?",
+"likelyX": "huenda {x}",
+"rixQ0": "Ungependelea kufanya kipi?",
+"rixQ1": "Ni aina gani ya kazi inayokuvutia zaidi?",
+"leanTo": "{a} au {b}, ukielekea {a}",
+"letSum": "{a} uhakika · {b} huenda · {c} wazi",
+"riaCert2": "Uhakika kwamba kila herufi iko kati ya tatu zako za juu: {x}.",
+"hedgeLikely": "Sifa hii huenda ni {r} (uwezekano {p} %), kwa hiyo soma yafuatayo ukizingatia hilo:",
+"typeMost2": "Aina inayowezekana zaidi: {t} ({p} % kwa herufi zote nne pamoja). Kila herufi inayoonyeshwa ina uwezekano wa angalau 75 %; herufi inayoonyeshwa kama x iko chini ya 75 %.",
+"typeTend2": "Aina hii inawezekana lakini si ya uhakika ({p} % kwa herufi zote nne pamoja), kwa hiyo soma maelezo ya aina kama mwelekeo.",
+"certNote2": "Matokeo yenye uhakika wa angalau 99 % yanaelezwa kama ukweli. Matokeo yenye uhakika wa 75–99 % yamewekwa alama «huenda». Chini ya 75 %, kiwango au njia mbadala huonyeshwa. Katika majaribio na maelfu ya watu walioigwa, matokeo ya «uhakika» yalikuwa sahihi katika zaidi ya 99 % ya visa na matokeo ya «huenda» takriban mara 8 kati ya 10.",
+"tierSum": "{a} uhakika (99 % au zaidi), {b} huenda (75–99 %), {c} bado wazi (chini ya 75 %).",
+"prioObj": "uliichagua kuwa mojawapo ya malengo yako.",
+"valTop": "Kilicho muhimu zaidi kwako: {x}.",
+"valHow": "Kila upau unaonyesha jinsi thamani fulani ilivyo muhimu kwako ukilinganisha na wastani wako mwenyewe wa thamani zote kumi: kulia = muhimu zaidi kuliko wastani wako, kushoto = muhimu kidogo. Thamani zinalinganishwa ndani ya wasifu wako mwenyewe, si na watu wengine.",
+"valLow": "Muhimu kidogo kwako ni {x}:",
+"valMore": "Kwa jumla, {a} ni muhimu zaidi kwako kuliko {b}.",
+"valBal": "Kwa jumla, {a} na {b} ni muhimu karibu kwa kiwango sawa kwako.",
+"dimOC": "uwazi kwa mabadiliko (uhuru, mambo mapya)",
+"dimCN": "uhifadhi (usalama, mila, kufuata kanuni)",
+"dimSTr": "kujali wengine na dunia",
+"dimSEn": "mafanikio binafsi na ushawishi",
+"valCert": "Kila thamani hupimwa kwa maelezo mawili, kwa hiyo thamani zilizo karibu (ndani ya takriban nusu pointi) zinapaswa kusomwa kama muhimu karibu kwa kiwango sawa.",
+"valVsGr": "Thamani na rangi za motisha zinatazama mada zinazofanana kwa mitazamo tofauti. Dodoso la thamani ndilo lililothibitishwa kisayansi; pale mawili yanapotofautiana, yachukue yote kama taarifa na si kama mgongano.",
+"sumVal": "Thamani: {x} ni muhimu zaidi kwako.",
+"motHow2": "Mapau hukua kutoka katikati (50) kwenda kulia kwa matamanio yenye nguvu zaidi na kwenda kushoto kwa yaliyo dhaifu. Jinsi yanavyokokotolewa: kauli tatu kwa kila tamanio kutoka 16 Motives Research Scales (16mrs) zilizothibitishwa, zinazopimwa 0–5 na kubadilishwa kuwa 0–100; Ushindani na Uzuri & mapenzi hutumia kauli nne za programu hii yenyewe (hazijathibitishwa). 67 au zaidi = juu, 33 au chini = chini; ncha zote mbili huamua kinachokuridhisha na kinachokuvunja moyo.",
+"consCert": "Uhakika ({p} %): {m}",
+"consLik": "Huenda ({p} %): {m}",
+"consOpen": "Haiwezi kuamuliwa kwa uhakika: mbinu zinatofautiana kwa takriban kiwango cha hitilafu ya kawaida ya kipimo. Uwezekano: inalingana {a} %, inalingana kwa sehemu {b} %, mchanganyiko {c} %. Makadirio ya pamoja hapo juu ndiyo thamani inayoaminika zaidi kwa kipimo hiki.",
+"evTitle": "Toleo jipya {v}",
+"evBody": "Matokeo yako {n} yalitathminiwa kwa toleo la awali. Yatathmini upya kwa mbinu na mipangilio ya toleo {v}? Majibu yako yanabaki, hakuna cha kujibu tena, na unaweza kutendua.",
+"evGo": "Tathmini upya sasa",
+"evLater": "Si sasa",
+"evCard": "Tathmini upya matokeo",
+"evNote": "Inakokotoa upya matokeo yako yote yaliyohifadhiwa kutoka kwa majibu yako yaliyohifadhiwa, kwa mbinu na mipangilio ya toleo hili ({v}). Majibu yako hayabadilishwi, na unaweza kutendua.",
+"evDone": "Matokeo {n} yametathminiwa upya kwa toleo {v}.",
+"evKept": "Matokeo {n} yasiyo na majibu yaliyohifadhiwa yamebaki kama yalivyokuwa.",
+"evChg": "Kilichobadilika:",
+"evNone": "Hakuna matokeo yako makuu yaliyobadilika.",
+"evCnt": "Matokeo ya uhakika: {a} → {b}; huenda: {c} → {d}; bado wazi: {e} → {f}.",
+"evMore": "Yanapatikana sasa, kwa uhakika zaidi kwa maswali machache:",
+"evTest": "Jaribio jipya: {x}",
+"evMotNew": "Motisha: rudia kwa maswali mapya yaliyothibitishwa (majibu ya awali hayawezi kubadilishwa)",
+"evX": "{x}: maswali ya ziada",
+"evUndo": "Tendua tathmini upya",
+"evUndone": "Tathmini upya imetenduliwa.",
+"evLast": "Tathmini upya ya mwisho: toleo {v}, {d}.",
+"evOk": "Sawa"
 },
-"solo":{
-"intro":"Ripoti hii inategemea mbinu moja, {m}. {w} Mbinu moja inatoa mtazamo mmoja juu yako; kila mbinu ya ziada inaongeza mtazamo mpya, kisha ripoti inazilinganisha. Hatua nzuri inayofuata ni {n}: {y}",
-"what":{"big5":"Inapima sifa tano kuu ambazo wanasaikolojia duniani kote hutumia kueleza haiba, na inakulinganisha na takriban watu wengine 18,000.","mbti":"Inaeleza mapendeleo yako katika maeneo manne (unapopata nguvu, jinsi unavyopokea taarifa, jinsi unavyofanya maamuzi na jinsi unavyopanga maisha yako) na kuyaunganisha kuwa mojawapo ya aina 16.","colour":"Inaonyesha ni mtindo upi kati ya mitindo minne ya tabia unaoutumia zaidi kazini na kwa watu wengine, na jinsi wengine wanavyoweza kukuona.","graves":"Inaonyesha ni mifumo ipi kati ya saba ya thamani iliyo muhimu zaidi kwako: unachokiona kuwa muhimu na mazingira gani yanayoleta ubora wako.","motive":"Inaonyesha ni matamanio yapi kati ya 16 ya msingi yaliyo muhimu zaidi na kidogo zaidi kwako, ukilinganisha na wastani wako mwenyewe. Matamanio haya yanaeleza kinachokuridhisha na kinachokuvunja moyo.","riasec":"Inaonyesha ni aina zipi kati ya sita kuu za kazi zinazokuvutia zaidi. Mapendeleo yanatabiri jinsi utakavyoridhika na kazi, si jinsi utakavyoifanya vizuri."},
-"why":{"big5":"ndiyo modeli ya haiba iliyofanyiwa utafiti zaidi na ndiyo msingi wa matokeo mengine yote.","colour":"inaonyesha jinsi sifa zako zinavyojitokeza katika tabia ya kila siku na watu wengine."},
-"b5Intro":"Kila sifa ni mfululizo, si kundi: watu wengi wako mahali fulani katikati, na ncha zote mbili zina nguvu na gharama. Asilimia ya nafasi inakuambia ni watu wangapi kati ya 100 wanaojieleza kwa kiwango kidogo kuliko wewe.",
-"likelyTag":"(huenda)","likelyW":"huenda",
-"motIntro":"Wasifu wako wa motisha unalinganisha matamanio 16 ya msingi. Tamanio lenye nguvu ni hitaji unalojaribu kulitimiza tena na tena, mara nyingi bila kugundua; tamanio dhaifu ni kitu unachoweza kukiacha kwa urahisi. Ncha zote mbili ni muhimu: zinaeleza kwa nini hali fulani zinakupa nguvu na nyingine zinakuchosha.",
-"motTop":"Tamanio lako lenye nguvu zaidi ni {n}. Kinachokupa nguvu hapa: {e}. Kinachokuvunja moyo zaidi: {f}.",
-"motMore":"Pia ni muhimu kwako waziwazi: {x}.",
-"motNone":"Hakuna tamanio lako linalojitokeza bado kwa uhakika wa kweli; majibu yako yako sawa sawa. Mielekeo yenye nguvu zaidi ni {x}.",
-"motLow":"Kwa upande mwingine, {x} si muhimu sana kwako kuliko matamanio yako mengine. Katika maisha ya kila siku hii mara nyingi humaanisha: {y}.",
-"motUse":"Tumia hili unapochagua kazi, majukumu au miradi: tafuta hali zinazotoa {a}, na kuwa mwangalifu na hali zinazoleta {b} nyingi. Ukijisikia umechoka bila sababu dhahiri, angalia kama mojawapo ya matamanio yako yenye nguvu limesahaulika.",
-"grIntro":"Rangi za motisha, zinazotokana na kazi ya Clare Graves, zinaeleza mifumo ya thamani: unachokiona kuwa muhimu na mazingira gani yanayoleta ubora wako. Watu wengi huchanganya rangi mbili au tatu, na hakuna rangi iliyo bora kuliko nyingine.",
-"grLead":"Rangi yako inayoongoza ni {n} ({t}). {c} Unapata nguvu kutokana na {e}, na unachoshwa na {r}.",
-"grTie":"Rangi mbili zinakaribiana sana katika majibu yako: {a} ({ta}), inayowakilisha {ca}, na {b} ({tb}), inayowakilisha {cb}. Zote mbili zinaunda unachokiona kuwa muhimu.","grTieQ":"Maswali ya kulinganisha kwenye ukurasa wa matokeo ya rangi za motisha yanaweza kuonyesha ipi inaongoza.",
-"grSec":"{n} ({t}) inaongeza tabaka jingine: {c}",
-"grMot":"Kinachokuhamasisha zaidi: wanaotaka kuleta ubora wako wanapaswa {x}",
-"grMotAlt":"Kwa kuwa {n} ina nguvu karibu sawa, inasaidia pia {x}",
-"grLow":"{n} ({t}) ina nafasi ndogo zaidi kwako: {c} Hili peke yake haliwezekani kukuhamasisha.",
-"grOthers":"Watu wengine wanaweza kusukumwa na rangi tofauti kabisa. Unapoongoza au kufanya kazi na wengine, sehemu ya «Kuwahamasisha wengine» inaonyesha jinsi ya kumfikia kila mmoja.",
-"riaIntro":"Wasifu wako wa mapendeleo unafuata modeli ya RIASEC ya Holland, inayogawa kazi katika aina sita kuu. Watu huelekea kuridhika zaidi, na kudumu muda mrefu zaidi, katika kazi inayolingana na mapendeleo yao yenye nguvu zaidi.",
-"riaTop":"Pendeleo lako lenye nguvu zaidi ni {a}: {aa}. Karibu nyuma yake kuna {b} ({ba}) na {c} ({ca}).",
-"riaClose":"Baadhi ya alama hizi ziko karibu, kwa hiyo mpangilio wake haujawekwa; chukulia mapendeleo yako makuu kuwa na nguvu karibu sawa.",
-"riaAdj":"{a} na {b} ziko jirani kwenye pembe sita ya Holland, kwa hiyo zinachanganyika kwa urahisi katika kazi moja.",
-"riaMid":"{a} na {b} zinahusiana lakini ni tofauti, kwa hiyo tafuta majukumu yanayotoa mchanganyiko wa zote mbili.",
-"riaOpp":"{a} na {b} ziko kinyume kwenye pembe sita ya Holland. Kazi chache zinatosheleza zote mbili, kwa hiyo unaweza kuziunganisha katika jukumu lisilo la kawaida au kutimiza moja yao nje ya kazi.",
-"riaFields":"Nyanja za kawaida kwa pendeleo lako kuu: {x}.",
-"riaLow":"Kinachokuvutia kidogo zaidi ni kazi ya {n}: {a}.",
-"riaAdvice":"Unapolinganisha machaguo, angalia shughuli za kila siku za kazi badala ya jina lake, na chunguza njia za mafunzo na soko la ajira mahali unapoishi.",
-"mbStr":"Nguvu za kawaida za aina hii: {x}.","mbBlind":"Maeneo yanayoweza kupuuzwa: {x}.","mbTeam":"Katika timu: {x}","mbWork":"Kazini: {x}","mbLead":"Kama kiongozi: {x}","mbCareers":"Nyanja ambazo watu wa aina hii mara nyingi hupenda: {x}","mbGrow":"Vidokezo vya kukua kwa aina hii: {x}",
-"colSec":"Rangi yako ya pili, {n}, inaongeza upande wa pili kwa mtindo huu: {c}.","colTr":"Vichochezi vya kawaida kwa mtindo wako: {x}.","colStretch":"Changamoto yako ya kukua: {x}"
+"solo": {
+"intro": "Ripoti hii inategemea mbinu moja, {m}. {w} Mbinu moja inatoa mtazamo mmoja juu yako; kila mbinu ya ziada inaongeza mtazamo mpya, kisha ripoti inazilinganisha. Hatua nzuri inayofuata ni {n}: {y}",
+"what": {
+"big5": "Inapima sifa tano kuu ambazo wanasaikolojia duniani kote hutumia kueleza haiba, na inakulinganisha na takriban watu wengine 18,000.",
+"mbti": "Inaeleza mapendeleo yako katika maeneo manne (unapopata nguvu, jinsi unavyopokea taarifa, jinsi unavyofanya maamuzi na jinsi unavyopanga maisha yako) na kuyaunganisha kuwa mojawapo ya aina 16.",
+"colour": "Inaonyesha ni mtindo upi kati ya mitindo minne ya tabia unaoutumia zaidi kazini na kwa watu wengine, na jinsi wengine wanavyoweza kukuona.",
+"graves": "Inaonyesha ni mifumo ipi kati ya saba ya thamani iliyo muhimu zaidi kwako: unachokiona kuwa muhimu na mazingira gani yanayoleta ubora wako.",
+"motive": "Inaonyesha ni matamanio yapi kati ya 16 ya msingi yaliyo muhimu zaidi na kidogo zaidi kwako, ukilinganisha na wastani wako mwenyewe. Matamanio haya yanaeleza kinachokuridhisha na kinachokuvunja moyo.",
+"riasec": "Inaonyesha ni aina zipi kati ya sita kuu za kazi zinazokuvutia zaidi. Mapendeleo yanatabiri jinsi utakavyoridhika na kazi, si jinsi utakavyoifanya vizuri."
 },
-"tests":{
-"rix":{"name":"Mapendeleo ya kazi – maswali ya kulinganisha","instr":"Kila swali linalinganisha aina mbili za kazi. Sogea kuelekea ile inayokuvutia zaidi; katikati inamaanisha zote kwa usawa. Mapendeleo yaliyo bado karibu ndiyo tu yanayolinganishwa, na maswali yanakoma mara pendeleo lako kuu linapokuwa wazi."},
-"grx":{"name":"Rangi za motisha – maswali ya kulinganisha","instr":"Kila swali linalinganisha motisha mbili. Sogea kuelekea ile inayokufaa zaidi; katikati inamaanisha zote kwa usawa. Rangi zilizo bado karibu ndizo tu zinazolinganishwa, na maswali yanakoma mara rangi yako inayoongoza inapokuwa wazi."},
-"rio":{"name":"Mapendeleo ya kazi – shughuli za ziada","instr":"Pima jinsi ungependa au usingependa kufanya kila shughuli ya kazi. Usifikirie elimu yako, mafunzo yako au kiasi cha pesa ungepata. Maeneo ya mapendeleo yaliyo bado karibu ndiyo tu yanayoulizwa, na maswali yanakoma mara pendeleo lako kuu linapokuwa wazi."},
-"values":{"name":"Thamani (thamani 10 za msingi)","what":"Thamani kumi za msingi za binadamu (Schwartz): unachokiona kuwa muhimu maishani, kama usalama, mafanikio, kujali wengine au uhuru. Maelezo mafupi 20 ya watu; unapima jinsi kila moja linavyofanana nawe.","instr":"Hapa chini kuna maelezo mafupi ya watu. Soma kila moja na ufikirie jinsi mtu huyo anavyofanana au asivyofanana nawe.","src":"Twenty Item Values Inventory (TwIVI; Sandy, Gosling, Schwartz & Koelkebeck, 2016, Journal of Personality Assessment), huru kutumika kwa madhumuni yoyote; inatokana na Portrait Values Questionnaire ya Schwartz. Tafsiri ya Kiswahili imefanywa kwa ajili ya programu hii (haijathibitishwa)."},
-"mox":{"name":"Motisha – maswali ya ziada","instr":"Tafadhali onyesha jinsi kila kauli inavyokuhusu, kutoka 0 (hainihusu kabisa) hadi 5 (inanihusu kikamilifu). Motisha zilizo bado mpakani ndizo tu zinazoulizwa, na maswali yanakoma mara motisha zako zenye nguvu zaidi zinapokuwa wazi."},
-"moxO":{"instr":"Tafadhali onyesha jinsi unavyokubaliana na kila kauli. Motisha zilizo bado mpakani baada ya jaribio kuu ndizo tu zinazoulizwa (hadi kauli 4 kwa kila moja), na maswali yanakoma mara motisha zako zenye nguvu zaidi zinapokuwa wazi. Kauli hizi za ziada ni kauli za awali zilizoandikwa kwa ajili ya programu (hazijathibitishwa); zinaongeza usahihi juu ya jaribio lililothibitishwa."}
+"why": {
+"big5": "ndiyo modeli ya haiba iliyofanyiwa utafiti zaidi na ndiyo msingi wa matokeo mengine yote.",
+"colour": "inaonyesha jinsi sifa zako zinavyojitokeza katika tabia ya kila siku na watu wengine."
 },
-"srcAdd":{"big5":" Maswali ya ziada: vipengele vingine vya IPIP-NEO-120 (Johnson 2014), mali ya umma; tafsiri ya Kiswahili imefanywa kwa ajili ya programu hii (haijathibitishwa).","riasec":" Maswali ya ziada: shughuli 60 za kazi za O*NET Interest Profiler Short Form, chini ya leseni CC BY-ND 4.0 (chanzo: O*NET Career Exploration Tools, U.S. Department of Labor, Employment and Training Administration, USDOL/ETA); tafsiri ya Kiswahili imefanywa kwa ajili ya programu hii, haijathibitishwa wala kuidhinishwa na USDOL/ETA. O*NET® ni chapa ya biashara ya USDOL/ETA.","mbti":" Maswali ya ziada: jozi nyingine za vipengele kutoka hazina ya maendeleo ya OEJTS (Jorgenson 2014, CC BY-NC-SA 4.0), zilizotafsiriwa kwa ajili ya programu hii."},
-"motiveSrc":"16 Motives Research Scales (16mrs; Dörendahl, Greiff & Niepel, 2021, Frontiers in Psychology, CC BY 4.0) kwa matamanio 14; zimethibitishwa kwa Kijerumani, tafsiri ya Kiswahili imefanywa kwa ajili ya programu hii (haijathibitishwa). Ushindani na Uzuri & mapenzi hutumia kauli asili zilizoandikwa kwa ajili ya programu hii (hazijathibitishwa). Imeigwa kutoka kwa Reiss (2000, 2004); si chombo cha Reiss Motivation Profile®.",
-"b5x":["Mimi hupata marafiki kwa urahisi.","Mimi hufanya vizuri sana katika ninachofanya.","Mimi huwaamini wengine.","Mimi huogopa mambo mengi.","Mimi hufurahia kuzama katika ndoto za kufikirika.","Mimi huepuka kukutana na watu wengine.","Mimi huacha chumba changu kikiwa kimevurugika.","Mimi huwatilia watu shaka.","Mimi sikasiriki kwa urahisi.","Mimi sipendi mashairi.","Mimi huchukua uongozi.","Mimi hukamilisha kazi bila shida.","Mimi huamini wanachosema watu.","Mimi hukasirika haraka.","Mimi hupenda kuota ndoto za mchana.","Mimi husubiri wengine waongoze.","Mimi huvunja sheria.","Mimi huwatumia wengine kwa manufaa yangu mwenyewe.","Mimi hujisikia vizuri nilivyo.","Mimi sifurahii kwenda kwenye makumbusho ya sanaa.","Mimi hujaribu kuwaongoza wengine.","Mimi najua jinsi ya kukamilisha mambo.","Mimi hupenda kuwasaidia wengine.","Mimi hupoteza hasira yangu.","Mimi hupenda kuzama katika mawazo.","Mimi hupenda kupumzika na kwenda taratibu.","Mimi huvunja ahadi zangu.","Mimi hudanganya ili nisonge mbele.","Mimi sisumbuliwi na hali ngumu za kijamii.","Mimi mara chache hugundua hisia zangu.","Mimi huchukua udhibiti wa mambo.","Mimi hutimiza ahadi zangu.","Mimi huwajali wengine.","Mimi sijipendi.","Mimi huona uzuri katika vitu ambavyo wengine huenda wasivitambue.","Mimi huwa na shughuli kila wakati.","Mimi huweka muda na juhudi kidogo katika kazi yangu.","Mimi huzuia mipango ya wengine.","Mimi mara chache hupita kiasi.","Mimi siwaelewi watu wanaoshikwa na hisia.","Mimi huwa safarini kila wakati.","Mimi husema ukweli.","Mimi huwahurumia watu wasio na makazi.","Mimi mara nyingi huwa na huzuni.","Mimi huhisi hisia zangu kwa nguvu.","Mimi hufanya mambo mengi wakati wangu wa mapumziko.","Mimi hupoteza muda wangu.","Mimi sijali hisia za wengine.","Mimi hupinga vishawishi kwa urahisi.","Mimi sipendi mabadiliko.","Mimi hupenda msisimko.","Mimi hufanya zaidi ya ninavyotarajiwa.","Mimi huwahurumia walio katika hali mbaya kuliko yangu.","Mimi huogopa kujivutia macho ya watu.","Mimi hupendelea mabadiliko kuliko utaratibu wa kila siku.","Mimi hutafuta matukio ya kusisimua.","Mimi hupata shida kuanza kazi.","Mimi sitoi muda kwa ajili ya wengine.","Mimi huweza kudhibiti tamaa zangu.","Mimi hushikilia njia za kawaida za kufanya mambo.","Mimi hufurahia kutojali hatari.","Mimi hutekeleza mipango yangu.","Mimi hupenda ugomvi mzuri.","Mimi hujisikia huru tu nikiwa na marafiki.","Mimi huepuka mijadala ya kifalsafa.","Mimi hufanya mambo ya kichaa na ya kupita kiasi.","Mimi hujitumbukiza katika mambo bila kufikiri.","Mimi huwafokea watu.","Mimi hujiingiza katika anasa kupita kiasi.","Mimi hung'aa kwa furaha.","Mimi hufanya maamuzi ya haraka bila kufikiri.","Mimi huamini kwamba mimi ni bora kuliko wengine.","Mimi huzidiwa na matukio.","Mimi hufurahi sana.","Mimi huharakisha kuingia katika mambo.","Mimi hujithamini sana.","Mimi huhisi kwamba siwezi kukabiliana na mambo.","Mimi hupenda maisha.","Mimi hujiona kuwa wa hadhi ya juu.","Mimi huangalia upande mzuri wa maisha.","Mimi hujisifu kwa sifa zangu nzuri.","Mimi hujaribu kutowafikiria wenye shida."],
-"rioI":["Kutengeneza makabati ya jikoni","Kuendesha lori kupeleka vifurushi ofisini na majumbani","Kujenga kwa matofali au kuweka vigae","Kupima ubora wa vipuri kabla ya kusafirishwa","Kutengeneza vifaa vya nyumbani","Kutengeneza na kufunga kufuli","Kufuga samaki katika kituo cha kuzalisha samaki","Kuandaa na kuendesha mashine za kutengeneza bidhaa","Kuunganisha vipuri vya kielektroniki","Kuzima moto wa misitu","Kubuni dawa mpya","Kuchunguza chanzo cha moto","Kutafiti njia za kupunguza uchafuzi wa maji","Kubuni njia ya kutabiri hali ya hewa vizuri zaidi","Kufanya majaribio ya kemia","Kufanya kazi katika maabara ya biolojia","Kuchunguza mwendo wa sayari","Kuvumbua kibadala cha sukari","Kuchunguza sampuli za damu kwa hadubini","Kufanya vipimo vya maabara ili kutambua magonjwa","Kuandika vitabu au michezo ya kuigiza","Kupaka rangi mandhari ya jukwaa la michezo ya kuigiza","Kupiga ala ya muziki","Kuandika miswada ya filamu au vipindi vya televisheni","Kutunga au kupanga muziki","Kucheza ngoma ya jazz au tap","Kuchora picha","Kuimba katika bendi","Kutengeneza madoido maalum ya filamu","Kuhariri filamu","Kumfundisha mtu mazoezi ya mwili","Kufundisha watoto kucheza michezo","Kuwasaidia watu wenye matatizo ya kibinafsi au ya kihisia","Kufundisha lugha ya ishara kwa viziwi au watu wenye matatizo ya kusikia","Kuwapa watu ushauri wa kazi","Kusaidia kuendesha kikao cha tiba ya kikundi","Kufanya tiba ya urekebishaji","Kutunza watoto katika kituo cha kulelea watoto mchana","Kujitolea katika shirika lisilo la kibiashara","Kufundisha darasa la shule ya sekondari","Kununua na kuuza hisa na hati fungani","Kujadili mikataba ya biashara","Kusimamia duka la rejareja","Kumwakilisha mteja katika kesi mahakamani","Kuendesha saluni ya urembo au kinyozi","Kutangaza mtindo mpya wa mavazi sokoni","Kusimamia idara katika kampuni kubwa","Kuuza bidhaa katika duka kubwa","Kuanzisha biashara yako mwenyewe","Kusimamia duka la nguo","Kutengeneza lahajedwali kwa programu ya kompyuta","Kukokotoa mishahara ya wafanyakazi","Kusahihisha kumbukumbu au fomu","Kuhesabu mali kwa kompyuta ya mkononi","Kusakinisha programu kwenye kompyuta za mtandao mkubwa","Kurekodi malipo ya kodi ya nyumba","Kutumia kikokotoo","Kutunza kumbukumbu za mali","Kutunza kumbukumbu za usafirishaji na upokeaji","Kubandika stempu, kupanga na kusambaza barua za shirika"],
-"twivi":["Mtu huyu anaamini kwamba daima tunapaswa kuwaheshimu wazazi na watu wazima. Ni muhimu kwake kuwa mtiifu.","Imani ya kidini ni muhimu kwa mtu huyu. Anajitahidi sana kufanya kile ambacho dini yake inataka.","Ni muhimu sana kwa mtu huyu kuwasaidia watu walio karibu naye. Anataka kujali ustawi wao.","Mtu huyu anaona ni muhimu kila mtu duniani kutendewa kwa usawa. Anaamini kila mtu anapaswa kuwa na fursa sawa maishani.","Mtu huyu anaona ni muhimu kupendezwa na mambo. Anapenda kuwa mdadisi na kujaribu kuelewa mambo ya kila aina.","Mtu huyu anapenda kujihatarisha. Daima anatafuta matukio ya kusisimua.","Mtu huyu hutumia kila nafasi kujifurahisha. Ni muhimu kwake kufanya mambo yanayompa raha.","Kusonga mbele maishani ni muhimu kwa mtu huyu. Anajitahidi kufanya vizuri kuliko wengine.","Mtu huyu daima anataka kuwa yule anayefanya maamuzi. Anapenda kuwa kiongozi.","Ni muhimu kwa mtu huyu kwamba vitu viwe katika mpangilio na safi. Hapendi kabisa vitu kuvurugika.","Ni muhimu kwa mtu huyu kuwa na tabia njema kila wakati. Anataka kuepuka kufanya chochote ambacho watu wangesema ni kibaya.","Mtu huyu anaona ni bora kufanya mambo kwa njia za kijadi. Ni muhimu kwake kudumisha desturi alizojifunza.","Ni muhimu kwa mtu huyu kujibu mahitaji ya wengine. Anajaribu kuwaunga mkono watu anaowajua.","Mtu huyu anaamini kwamba watu wote duniani wanapaswa kuishi kwa amani. Kuendeleza amani kati ya makundi yote duniani ni muhimu kwake.","Kubuni mawazo mapya na kuwa mbunifu ni muhimu kwa mtu huyu. Anapenda kufanya mambo kwa njia yake mwenyewe ya kipekee.","Mtu huyu anaona ni muhimu kufanya mambo mengi tofauti maishani. Daima anatafuta mambo mapya ya kujaribu.","Mtu huyu kweli anataka kufurahia maisha. Kujiburudisha ni muhimu sana kwake.","Kufanikiwa sana ni muhimu kwa mtu huyu. Anapenda kuwavutia wengine.","Ni muhimu kwa mtu huyu kuwa na mamlaka na kuwaambia wengine la kufanya. Anataka watu wafanye anachosema.","Kuwa na serikali imara ni muhimu kwa mtu huyu. Anajali kwamba utaratibu wa kijamii ulindwe."],
-"vali":{"CO":["Kufuata kanuni","Kujizuia na vitendo vinavyoweza kuwaudhi au kuwadhuru wengine au kuvunja matarajio ya jamii."],"TR":["Mila","Heshima na kujitolea kwa desturi na mawazo ya utamaduni au dini yako."],"BE":["Ukarimu","Kujali ustawi wa watu walio karibu nawe."],"UN":["Utu wa ulimwengu","Kuelewa, kuvumilia na kulinda ustawi wa watu wote na wa mazingira."],"SD":["Kujiamulia","Kufikiri na kutenda kwa kujitegemea: kuchagua, kubuni, kuchunguza."],"ST":["Msisimko","Msisimko, mambo mapya na changamoto maishani."],"HE":["Starehe","Raha na kufurahia maisha."],"AC":["Mafanikio","Mafanikio binafsi kwa kuonyesha umahiri."],"PO":["Mamlaka","Hadhi, udhibiti na ushawishi juu ya watu na rasilimali."],"SE":["Usalama","Usalama, maelewano na utulivu wa jamii, wa mahusiano na wa nafsi yako."]},
-"scales":{"pvq":["Hafanani nami kabisa","Hafanani nami","Anafanana nami kidogo","Anafanana nami kiasi","Anafanana nami","Anafanana nami sana"],"mrs":["0 – hainihusu kabisa","1","2","3","4","5 – inanihusu kikamilifu"]},
-"mbxI":[["Mwazi","Mwenye tahadhari"],["Mwenye shauku","Mwenye huzuni"],["Hurukaruka chumbani kote","Hubaki mtulivu"],["Mkarimu","Wa mbali"],["Hupendezwa na uhalisia","Hupendezwa na uwezekano"],["Wa vitendo","Mwotaji"],["Wa maana halisi","Wa kishairi"],["Halisi","Mwenye mawazo mengi ya ubunifu"],["Ningesema «hivi ni vitu nilivyotengeneza»","Ningesema «hivi ni vitu nilivyobuni»"],["Wa kawaida","Mbadala"],["Hutumia akili","Hutumia hisia za ndani"],["Hujali kama jambo ni kweli au si kweli","Hujali kama jambo ni jema au baya"],["Wa kisayansi","Wa kisanaa"],["Mkali","Mwenye hisia"],["Hutafuta uwazi","Hutafuta maelewano"],["Kwa ratiba","Kwa hiari ya papo hapo"],["Hufuata mpango","Hubadilisha mpango njiani"],["Huamua","Hukisia"],["Huhitaji uhakika","Huhitaji unyumbufu"],["Hukagua kazi yangu mara mbili","Hutumaini mema"]],
-"mrsI":["Familia yangu inatangulia kila kitu kingine maishani mwangu.","Naona ni muhimu sana kuweka akiba ya pesa.","Nafurahia sana kufikiri jinsi michakato fulani inavyoweza kuhusiana.","Hata ninapopika kwa ajili yangu peke yangu, natoa juhudi zangu zote.","Ningejisikia vibaya sana kama ningevunja makubaliano.","Natumia kila nafasi kujenga mahusiano mapya.","Naona ni jambo baya sana watu wanapodhulumiwa.","Napenda kudhibiti mazingira yangu.","Utaratibu na usafi ni muhimu sana kwangu.","Mazoezi ya mara kwa mara ni muhimu ili nijisikie vizuri katika maisha yangu ya kila siku.","Kuweka utaratibu na mpangilio ni miongoni mwa shughuli ninazozipenda zaidi.","Kuhisi kwamba ninadhibiti maisha yangu ni muhimu sana kwangu.","Najitahidi kila wakati nisifanye kosa lolote.","Najitahidi kupata maarifa na kugundua mambo.","Nahitaji hadhi ya juu katika jamii ili niwe na furaha.","Najaribu kuepuka ubadhirifu.","Lengo langu kuu maishani ni kutenda kwa maadili kikamilifu.","Naona ni muhimu kuwa mwangalifu sana kila wakati katika hali nisizozifahamu.","Nafurahia sana kutumia muda wangu na watu wengine.","Najitahidi kila wakati kuepuka hatari zozote zinazowezekana.","Napenda milo yangu ya kila siku.","Nahitaji maisha ya familia yenye maelewano ili niwe na furaha.","Napenda wengine wanapofanya ninachosema.","Kabla ya kufanya chochote, kila mara najiuliza kama wengine wanaweza kunikataa.","Nafurahi ninapoweza kuwa sehemu ya jamii.","Naona ni vibaya sana kukosolewa na mtu.","Naepuka kuweka maamuzi yangu kwa kutegemea watu wengine.","Lengo langu kuu maishani ni kuishi maisha ya utulivu na usalama.","Nafurahia sana kuumiza kichwa juu ya masuala tata.","Mara nyingi hufikiri ni nini ninachoweza kufanya ili dunia iwe na haki zaidi kidogo.","Afya ya mwili ni mojawapo ya malengo yangu makuu maishani.","Nafurahi wengine wanaponiheshimu na kunitazama kwa juu.","Ni muhimu sana kwangu kuwatetea wengine.","Napenda kuwa mtu katika kikundi anayefanya maamuzi.","Nafurahia kuchoka kimwili na kutumia nguvu zangu zote.","Naona ni vibaya sana watu wanapojaribu kuathiri matendo yangu.","Inanifurahisha sana kwamba familia yangu inanitegemea.","Najaribu kuboresha hadhi yangu katika jamii.","Najitahidi sana kutumia rasilimali zangu kwa uangalifu.","Ni muhimu sana kwangu kutenda kwa kutimiza wajibu.","Chakula kizuri ni muhimu sana kwangu.","Kila mara narudisha vitu mahali pake."]
+"b5Intro": "Kila sifa ni mfululizo, si kundi: watu wengi wako mahali fulani katikati, na ncha zote mbili zina nguvu na gharama. Asilimia ya nafasi inakuambia ni watu wangapi kati ya 100 wanaojieleza kwa kiwango kidogo kuliko wewe.",
+"likelyTag": "(huenda)",
+"likelyW": "huenda",
+"motIntro": "Wasifu wako wa motisha unalinganisha matamanio 16 ya msingi. Tamanio lenye nguvu ni hitaji unalojaribu kulitimiza tena na tena, mara nyingi bila kugundua; tamanio dhaifu ni kitu unachoweza kukiacha kwa urahisi. Ncha zote mbili ni muhimu: zinaeleza kwa nini hali fulani zinakupa nguvu na nyingine zinakuchosha.",
+"motTop": "Tamanio lako lenye nguvu zaidi ni {n}. Kinachokupa nguvu hapa: {e}. Kinachokuvunja moyo zaidi: {f}.",
+"motMore": "Pia ni muhimu kwako waziwazi: {x}.",
+"motNone": "Hakuna tamanio lako linalojitokeza bado kwa uhakika wa kweli; majibu yako yako sawa sawa. Mielekeo yenye nguvu zaidi ni {x}.",
+"motLow": "Kwa upande mwingine, {x} si muhimu sana kwako kuliko matamanio yako mengine. Katika maisha ya kila siku hii mara nyingi humaanisha: {y}.",
+"motUse": "Tumia hili unapochagua kazi, majukumu au miradi: tafuta hali zinazotoa {a}, na kuwa mwangalifu na hali zinazoleta {b} nyingi. Ukijisikia umechoka bila sababu dhahiri, angalia kama mojawapo ya matamanio yako yenye nguvu limesahaulika.",
+"grIntro": "Rangi za motisha, zinazotokana na kazi ya Clare Graves, zinaeleza mifumo ya thamani: unachokiona kuwa muhimu na mazingira gani yanayoleta ubora wako. Watu wengi huchanganya rangi mbili au tatu, na hakuna rangi iliyo bora kuliko nyingine.",
+"grLead": "Rangi yako inayoongoza ni {n} ({t}). {c} Unapata nguvu kutokana na {e}, na unachoshwa na {r}.",
+"grTie": "Rangi mbili zinakaribiana sana katika majibu yako: {a} ({ta}), inayowakilisha {ca}, na {b} ({tb}), inayowakilisha {cb}. Zote mbili zinaunda unachokiona kuwa muhimu.",
+"grTieQ": "Maswali ya kulinganisha kwenye ukurasa wa matokeo ya rangi za motisha yanaweza kuonyesha ipi inaongoza.",
+"grSec": "{n} ({t}) inaongeza tabaka jingine: {c}",
+"grMot": "Kinachokuhamasisha zaidi: wanaotaka kuleta ubora wako wanapaswa {x}",
+"grMotAlt": "Kwa kuwa {n} ina nguvu karibu sawa, inasaidia pia {x}",
+"grLow": "{n} ({t}) ina nafasi ndogo zaidi kwako: {c} Hili peke yake haliwezekani kukuhamasisha.",
+"grOthers": "Watu wengine wanaweza kusukumwa na rangi tofauti kabisa. Unapoongoza au kufanya kazi na wengine, sehemu ya «Kuwahamasisha wengine» inaonyesha jinsi ya kumfikia kila mmoja.",
+"riaIntro": "Wasifu wako wa mapendeleo unafuata modeli ya RIASEC ya Holland, inayogawa kazi katika aina sita kuu. Watu huelekea kuridhika zaidi, na kudumu muda mrefu zaidi, katika kazi inayolingana na mapendeleo yao yenye nguvu zaidi.",
+"riaTop": "Pendeleo lako lenye nguvu zaidi ni {a}: {aa}. Karibu nyuma yake kuna {b} ({ba}) na {c} ({ca}).",
+"riaClose": "Baadhi ya alama hizi ziko karibu, kwa hiyo mpangilio wake haujawekwa; chukulia mapendeleo yako makuu kuwa na nguvu karibu sawa.",
+"riaAdj": "{a} na {b} ziko jirani kwenye pembe sita ya Holland, kwa hiyo zinachanganyika kwa urahisi katika kazi moja.",
+"riaMid": "{a} na {b} zinahusiana lakini ni tofauti, kwa hiyo tafuta majukumu yanayotoa mchanganyiko wa zote mbili.",
+"riaOpp": "{a} na {b} ziko kinyume kwenye pembe sita ya Holland. Kazi chache zinatosheleza zote mbili, kwa hiyo unaweza kuziunganisha katika jukumu lisilo la kawaida au kutimiza moja yao nje ya kazi.",
+"riaFields": "Nyanja za kawaida kwa pendeleo lako kuu: {x}.",
+"riaLow": "Kinachokuvutia kidogo zaidi ni kazi ya {n}: {a}.",
+"riaAdvice": "Unapolinganisha machaguo, angalia shughuli za kila siku za kazi badala ya jina lake, na chunguza njia za mafunzo na soko la ajira mahali unapoishi.",
+"mbStr": "Nguvu za kawaida za aina hii: {x}.",
+"mbBlind": "Maeneo yanayoweza kupuuzwa: {x}.",
+"mbTeam": "Katika timu: {x}",
+"mbWork": "Kazini: {x}",
+"mbLead": "Kama kiongozi: {x}",
+"mbCareers": "Nyanja ambazo watu wa aina hii mara nyingi hupenda: {x}",
+"mbGrow": "Vidokezo vya kukua kwa aina hii: {x}",
+"colSec": "Rangi yako ya pili, {n}, inaongeza upande wa pili kwa mtindo huu: {c}.",
+"colTr": "Vichochezi vya kawaida kwa mtindo wako: {x}.",
+"colStretch": "Changamoto yako ya kukua: {x}"
+},
+"tests": {
+"rix": {
+"name": "Mapendeleo ya kazi – maswali ya kulinganisha",
+"instr": "Kila swali linalinganisha aina mbili za kazi. Sogea kuelekea ile inayokuvutia zaidi; katikati inamaanisha zote kwa usawa. Mapendeleo yaliyo bado karibu ndiyo tu yanayolinganishwa, na maswali yanakoma mara pendeleo lako kuu linapokuwa wazi."
+},
+"grx": {
+"name": "Rangi za motisha – maswali ya kulinganisha",
+"instr": "Kila swali linalinganisha motisha mbili. Sogea kuelekea ile inayokufaa zaidi; katikati inamaanisha zote kwa usawa. Rangi zilizo bado karibu ndizo tu zinazolinganishwa, na maswali yanakoma mara rangi yako inayoongoza inapokuwa wazi."
+},
+"rio": {
+"name": "Mapendeleo ya kazi – shughuli za ziada",
+"instr": "Pima jinsi ungependa au usingependa kufanya kila shughuli ya kazi. Usifikirie elimu yako, mafunzo yako au kiasi cha pesa ungepata. Maeneo ya mapendeleo yaliyo bado karibu ndiyo tu yanayoulizwa, na maswali yanakoma mara pendeleo lako kuu linapokuwa wazi."
+},
+"values": {
+"name": "Thamani (thamani 10 za msingi)",
+"what": "Thamani kumi za msingi za binadamu (Schwartz): unachokiona kuwa muhimu maishani, kama usalama, mafanikio, kujali wengine au uhuru. Maelezo mafupi 20 ya watu; unapima jinsi kila moja linavyofanana nawe.",
+"instr": "Hapa chini kuna maelezo mafupi ya watu. Soma kila moja na ufikirie jinsi mtu huyo anavyofanana au asivyofanana nawe.",
+"src": "Twenty Item Values Inventory (TwIVI; Sandy, Gosling, Schwartz & Koelkebeck, 2016, Journal of Personality Assessment), huru kutumika kwa madhumuni yoyote; inatokana na Portrait Values Questionnaire ya Schwartz. Tafsiri ya Kiswahili imefanywa kwa ajili ya programu hii (haijathibitishwa)."
+},
+"mox": {
+"name": "Motisha – maswali ya ziada",
+"instr": "Tafadhali onyesha jinsi kila kauli inavyokuhusu, kutoka 0 (hainihusu kabisa) hadi 5 (inanihusu kikamilifu). Motisha zilizo bado mpakani ndizo tu zinazoulizwa, na maswali yanakoma mara motisha zako zenye nguvu zaidi zinapokuwa wazi."
+},
+"moxO": {
+"instr": "Tafadhali onyesha jinsi unavyokubaliana na kila kauli. Motisha zilizo bado mpakani baada ya jaribio kuu ndizo tu zinazoulizwa (hadi kauli 4 kwa kila moja), na maswali yanakoma mara motisha zako zenye nguvu zaidi zinapokuwa wazi. Kauli hizi za ziada ni kauli za awali zilizoandikwa kwa ajili ya programu (hazijathibitishwa); zinaongeza usahihi juu ya jaribio lililothibitishwa."
+}
+},
+"srcAdd": {
+"big5": " Maswali ya ziada: vipengele vingine vya IPIP-NEO-120 (Johnson 2014), mali ya umma; tafsiri ya Kiswahili imefanywa kwa ajili ya programu hii (haijathibitishwa).",
+"riasec": " Maswali ya ziada: shughuli 60 za kazi za O*NET Interest Profiler Short Form, chini ya leseni CC BY-ND 4.0 (chanzo: O*NET Career Exploration Tools, U.S. Department of Labor, Employment and Training Administration, USDOL/ETA); tafsiri ya Kiswahili imefanywa kwa ajili ya programu hii, haijathibitishwa wala kuidhinishwa na USDOL/ETA. O*NET® ni chapa ya biashara ya USDOL/ETA.",
+"mbti": " Maswali ya ziada: jozi nyingine za vipengele kutoka hazina ya maendeleo ya OEJTS (Jorgenson 2014, CC BY-NC-SA 4.0), zilizotafsiriwa kwa ajili ya programu hii."
+},
+"motiveSrc": "16 Motives Research Scales (16mrs; Dörendahl, Greiff & Niepel, 2021, Frontiers in Psychology, CC BY 4.0) kwa matamanio 14; zimethibitishwa kwa Kijerumani, tafsiri ya Kiswahili imefanywa kwa ajili ya programu hii (haijathibitishwa). Ushindani na Uzuri & mapenzi hutumia kauli asili zilizoandikwa kwa ajili ya programu hii (hazijathibitishwa). Imeigwa kutoka kwa Reiss (2000, 2004); si chombo cha Reiss Motivation Profile®.",
+"b5x": [
+"Mimi hupata marafiki kwa urahisi.",
+"Mimi hufanya vizuri sana katika ninachofanya.",
+"Mimi huwaamini wengine.",
+"Mimi huogopa mambo mengi.",
+"Mimi hufurahia kuzama katika ndoto za kufikirika.",
+"Mimi huepuka kukutana na watu wengine.",
+"Mimi huacha chumba changu kikiwa kimevurugika.",
+"Mimi huwatilia watu shaka.",
+"Mimi sikasiriki kwa urahisi.",
+"Mimi sipendi mashairi.",
+"Mimi huchukua uongozi.",
+"Mimi hukamilisha kazi bila shida.",
+"Mimi huamini wanachosema watu.",
+"Mimi hukasirika haraka.",
+"Mimi hupenda kuota ndoto za mchana.",
+"Mimi husubiri wengine waongoze.",
+"Mimi huvunja sheria.",
+"Mimi huwatumia wengine kwa manufaa yangu mwenyewe.",
+"Mimi hujisikia vizuri nilivyo.",
+"Mimi sifurahii kwenda kwenye makumbusho ya sanaa.",
+"Mimi hujaribu kuwaongoza wengine.",
+"Mimi najua jinsi ya kukamilisha mambo.",
+"Mimi hupenda kuwasaidia wengine.",
+"Mimi hupoteza hasira yangu.",
+"Mimi hupenda kuzama katika mawazo.",
+"Mimi hupenda kupumzika na kwenda taratibu.",
+"Mimi huvunja ahadi zangu.",
+"Mimi hudanganya ili nisonge mbele.",
+"Mimi sisumbuliwi na hali ngumu za kijamii.",
+"Mimi mara chache hugundua hisia zangu.",
+"Mimi huchukua udhibiti wa mambo.",
+"Mimi hutimiza ahadi zangu.",
+"Mimi huwajali wengine.",
+"Mimi sijipendi.",
+"Mimi huona uzuri katika vitu ambavyo wengine huenda wasivitambue.",
+"Mimi huwa na shughuli kila wakati.",
+"Mimi huweka muda na juhudi kidogo katika kazi yangu.",
+"Mimi huzuia mipango ya wengine.",
+"Mimi mara chache hupita kiasi.",
+"Mimi siwaelewi watu wanaoshikwa na hisia.",
+"Mimi huwa safarini kila wakati.",
+"Mimi husema ukweli.",
+"Mimi huwahurumia watu wasio na makazi.",
+"Mimi mara nyingi huwa na huzuni.",
+"Mimi huhisi hisia zangu kwa nguvu.",
+"Mimi hufanya mambo mengi wakati wangu wa mapumziko.",
+"Mimi hupoteza muda wangu.",
+"Mimi sijali hisia za wengine.",
+"Mimi hupinga vishawishi kwa urahisi.",
+"Mimi sipendi mabadiliko.",
+"Mimi hupenda msisimko.",
+"Mimi hufanya zaidi ya ninavyotarajiwa.",
+"Mimi huwahurumia walio katika hali mbaya kuliko yangu.",
+"Mimi huogopa kujivutia macho ya watu.",
+"Mimi hupendelea mabadiliko kuliko utaratibu wa kila siku.",
+"Mimi hutafuta matukio ya kusisimua.",
+"Mimi hupata shida kuanza kazi.",
+"Mimi sitoi muda kwa ajili ya wengine.",
+"Mimi huweza kudhibiti tamaa zangu.",
+"Mimi hushikilia njia za kawaida za kufanya mambo.",
+"Mimi hufurahia kutojali hatari.",
+"Mimi hutekeleza mipango yangu.",
+"Mimi hupenda ugomvi mzuri.",
+"Mimi hujisikia huru tu nikiwa na marafiki.",
+"Mimi huepuka mijadala ya kifalsafa.",
+"Mimi hufanya mambo ya kichaa na ya kupita kiasi.",
+"Mimi hujitumbukiza katika mambo bila kufikiri.",
+"Mimi huwafokea watu.",
+"Mimi hujiingiza katika anasa kupita kiasi.",
+"Mimi hung'aa kwa furaha.",
+"Mimi hufanya maamuzi ya haraka bila kufikiri.",
+"Mimi huamini kwamba mimi ni bora kuliko wengine.",
+"Mimi huzidiwa na matukio.",
+"Mimi hufurahi sana.",
+"Mimi huharakisha kuingia katika mambo.",
+"Mimi hujithamini sana.",
+"Mimi huhisi kwamba siwezi kukabiliana na mambo.",
+"Mimi hupenda maisha.",
+"Mimi hujiona kuwa wa hadhi ya juu.",
+"Mimi huangalia upande mzuri wa maisha.",
+"Mimi hujisifu kwa sifa zangu nzuri.",
+"Mimi hujaribu kutowafikiria wenye shida."
+],
+"rioI": [
+"Kutengeneza makabati ya jikoni",
+"Kuendesha lori kupeleka vifurushi ofisini na majumbani",
+"Kujenga kwa matofali au kuweka vigae",
+"Kupima ubora wa vipuri kabla ya kusafirishwa",
+"Kutengeneza vifaa vya nyumbani",
+"Kutengeneza na kufunga kufuli",
+"Kufuga samaki katika kituo cha kuzalisha samaki",
+"Kuandaa na kuendesha mashine za kutengeneza bidhaa",
+"Kuunganisha vipuri vya kielektroniki",
+"Kuzima moto wa misitu",
+"Kubuni dawa mpya",
+"Kuchunguza chanzo cha moto",
+"Kutafiti njia za kupunguza uchafuzi wa maji",
+"Kubuni njia ya kutabiri hali ya hewa vizuri zaidi",
+"Kufanya majaribio ya kemia",
+"Kufanya kazi katika maabara ya biolojia",
+"Kuchunguza mwendo wa sayari",
+"Kuvumbua kibadala cha sukari",
+"Kuchunguza sampuli za damu kwa hadubini",
+"Kufanya vipimo vya maabara ili kutambua magonjwa",
+"Kuandika vitabu au michezo ya kuigiza",
+"Kupaka rangi mandhari ya jukwaa la michezo ya kuigiza",
+"Kupiga ala ya muziki",
+"Kuandika miswada ya filamu au vipindi vya televisheni",
+"Kutunga au kupanga muziki",
+"Kucheza ngoma ya jazz au tap",
+"Kuchora picha",
+"Kuimba katika bendi",
+"Kutengeneza madoido maalum ya filamu",
+"Kuhariri filamu",
+"Kumfundisha mtu mazoezi ya mwili",
+"Kufundisha watoto kucheza michezo",
+"Kuwasaidia watu wenye matatizo ya kibinafsi au ya kihisia",
+"Kufundisha lugha ya ishara kwa viziwi au watu wenye matatizo ya kusikia",
+"Kuwapa watu ushauri wa kazi",
+"Kusaidia kuendesha kikao cha tiba ya kikundi",
+"Kufanya tiba ya urekebishaji",
+"Kutunza watoto katika kituo cha kulelea watoto mchana",
+"Kujitolea katika shirika lisilo la kibiashara",
+"Kufundisha darasa la shule ya sekondari",
+"Kununua na kuuza hisa na hati fungani",
+"Kujadili mikataba ya biashara",
+"Kusimamia duka la rejareja",
+"Kumwakilisha mteja katika kesi mahakamani",
+"Kuendesha saluni ya urembo au kinyozi",
+"Kutangaza mtindo mpya wa mavazi sokoni",
+"Kusimamia idara katika kampuni kubwa",
+"Kuuza bidhaa katika duka kubwa",
+"Kuanzisha biashara yako mwenyewe",
+"Kusimamia duka la nguo",
+"Kutengeneza lahajedwali kwa programu ya kompyuta",
+"Kukokotoa mishahara ya wafanyakazi",
+"Kusahihisha kumbukumbu au fomu",
+"Kuhesabu mali kwa kompyuta ya mkononi",
+"Kusakinisha programu kwenye kompyuta za mtandao mkubwa",
+"Kurekodi malipo ya kodi ya nyumba",
+"Kutumia kikokotoo",
+"Kutunza kumbukumbu za mali",
+"Kutunza kumbukumbu za usafirishaji na upokeaji",
+"Kubandika stempu, kupanga na kusambaza barua za shirika"
+],
+"twivi": [
+"Mtu huyu anaamini kwamba daima tunapaswa kuwaheshimu wazazi na watu wazima. Ni muhimu kwake kuwa mtiifu.",
+"Imani ya kidini ni muhimu kwa mtu huyu. Anajitahidi sana kufanya kile ambacho dini yake inataka.",
+"Ni muhimu sana kwa mtu huyu kuwasaidia watu walio karibu naye. Anataka kujali ustawi wao.",
+"Mtu huyu anaona ni muhimu kila mtu duniani kutendewa kwa usawa. Anaamini kila mtu anapaswa kuwa na fursa sawa maishani.",
+"Mtu huyu anaona ni muhimu kupendezwa na mambo. Anapenda kuwa mdadisi na kujaribu kuelewa mambo ya kila aina.",
+"Mtu huyu anapenda kujihatarisha. Daima anatafuta matukio ya kusisimua.",
+"Mtu huyu hutumia kila nafasi kujifurahisha. Ni muhimu kwake kufanya mambo yanayompa raha.",
+"Kusonga mbele maishani ni muhimu kwa mtu huyu. Anajitahidi kufanya vizuri kuliko wengine.",
+"Mtu huyu daima anataka kuwa yule anayefanya maamuzi. Anapenda kuwa kiongozi.",
+"Ni muhimu kwa mtu huyu kwamba vitu viwe katika mpangilio na safi. Hapendi kabisa vitu kuvurugika.",
+"Ni muhimu kwa mtu huyu kuwa na tabia njema kila wakati. Anataka kuepuka kufanya chochote ambacho watu wangesema ni kibaya.",
+"Mtu huyu anaona ni bora kufanya mambo kwa njia za kijadi. Ni muhimu kwake kudumisha desturi alizojifunza.",
+"Ni muhimu kwa mtu huyu kujibu mahitaji ya wengine. Anajaribu kuwaunga mkono watu anaowajua.",
+"Mtu huyu anaamini kwamba watu wote duniani wanapaswa kuishi kwa amani. Kuendeleza amani kati ya makundi yote duniani ni muhimu kwake.",
+"Kubuni mawazo mapya na kuwa mbunifu ni muhimu kwa mtu huyu. Anapenda kufanya mambo kwa njia yake mwenyewe ya kipekee.",
+"Mtu huyu anaona ni muhimu kufanya mambo mengi tofauti maishani. Daima anatafuta mambo mapya ya kujaribu.",
+"Mtu huyu kweli anataka kufurahia maisha. Kujiburudisha ni muhimu sana kwake.",
+"Kufanikiwa sana ni muhimu kwa mtu huyu. Anapenda kuwavutia wengine.",
+"Ni muhimu kwa mtu huyu kuwa na mamlaka na kuwaambia wengine la kufanya. Anataka watu wafanye anachosema.",
+"Kuwa na serikali imara ni muhimu kwa mtu huyu. Anajali kwamba utaratibu wa kijamii ulindwe."
+],
+"vali": {
+"CO": [
+"Kufuata kanuni",
+"Kujizuia na vitendo vinavyoweza kuwaudhi au kuwadhuru wengine au kuvunja matarajio ya jamii."
+],
+"TR": [
+"Mila",
+"Heshima na kujitolea kwa desturi na mawazo ya utamaduni au dini yako."
+],
+"BE": [
+"Ukarimu",
+"Kujali ustawi wa watu walio karibu nawe."
+],
+"UN": [
+"Utu wa ulimwengu",
+"Kuelewa, kuvumilia na kulinda ustawi wa watu wote na wa mazingira."
+],
+"SD": [
+"Kujiamulia",
+"Kufikiri na kutenda kwa kujitegemea: kuchagua, kubuni, kuchunguza."
+],
+"ST": [
+"Msisimko",
+"Msisimko, mambo mapya na changamoto maishani."
+],
+"HE": [
+"Starehe",
+"Raha na kufurahia maisha."
+],
+"AC": [
+"Mafanikio",
+"Mafanikio binafsi kwa kuonyesha umahiri."
+],
+"PO": [
+"Mamlaka",
+"Hadhi, udhibiti na ushawishi juu ya watu na rasilimali."
+],
+"SE": [
+"Usalama",
+"Usalama, maelewano na utulivu wa jamii, wa mahusiano na wa nafsi yako."
+]
+},
+"scales": {
+"pvq": [
+"Hafanani nami kabisa",
+"Hafanani nami",
+"Anafanana nami kidogo",
+"Anafanana nami kiasi",
+"Anafanana nami",
+"Anafanana nami sana"
+],
+"mrs": [
+"0 – hainihusu kabisa",
+"1",
+"2",
+"3",
+"4",
+"5 – inanihusu kikamilifu"
+]
+},
+"mbxI": [
+[
+"Mwazi",
+"Mwenye tahadhari"
+],
+[
+"Mwenye shauku",
+"Mwenye huzuni"
+],
+[
+"Hurukaruka chumbani kote",
+"Hubaki mtulivu"
+],
+[
+"Mkarimu",
+"Wa mbali"
+],
+[
+"Hupendezwa na uhalisia",
+"Hupendezwa na uwezekano"
+],
+[
+"Wa vitendo",
+"Mwotaji"
+],
+[
+"Wa maana halisi",
+"Wa kishairi"
+],
+[
+"Halisi",
+"Mwenye mawazo mengi ya ubunifu"
+],
+[
+"Ningesema «hivi ni vitu nilivyotengeneza»",
+"Ningesema «hivi ni vitu nilivyobuni»"
+],
+[
+"Wa kawaida",
+"Mbadala"
+],
+[
+"Hutumia akili",
+"Hutumia hisia za ndani"
+],
+[
+"Hujali kama jambo ni kweli au si kweli",
+"Hujali kama jambo ni jema au baya"
+],
+[
+"Wa kisayansi",
+"Wa kisanaa"
+],
+[
+"Mkali",
+"Mwenye hisia"
+],
+[
+"Hutafuta uwazi",
+"Hutafuta maelewano"
+],
+[
+"Kwa ratiba",
+"Kwa hiari ya papo hapo"
+],
+[
+"Hufuata mpango",
+"Hubadilisha mpango njiani"
+],
+[
+"Huamua",
+"Hukisia"
+],
+[
+"Huhitaji uhakika",
+"Huhitaji unyumbufu"
+],
+[
+"Hukagua kazi yangu mara mbili",
+"Hutumaini mema"
+]
+],
+"mrsI": [
+"Familia yangu inatangulia kila kitu kingine maishani mwangu.",
+"Naona ni muhimu sana kuweka akiba ya pesa.",
+"Nafurahia sana kufikiri jinsi michakato fulani inavyoweza kuhusiana.",
+"Hata ninapopika kwa ajili yangu peke yangu, natoa juhudi zangu zote.",
+"Ningejisikia vibaya sana kama ningevunja makubaliano.",
+"Natumia kila nafasi kujenga mahusiano mapya.",
+"Naona ni jambo baya sana watu wanapodhulumiwa.",
+"Napenda kudhibiti mazingira yangu.",
+"Utaratibu na usafi ni muhimu sana kwangu.",
+"Mazoezi ya mara kwa mara ni muhimu ili nijisikie vizuri katika maisha yangu ya kila siku.",
+"Kuweka utaratibu na mpangilio ni miongoni mwa shughuli ninazozipenda zaidi.",
+"Kuhisi kwamba ninadhibiti maisha yangu ni muhimu sana kwangu.",
+"Najitahidi kila wakati nisifanye kosa lolote.",
+"Najitahidi kupata maarifa na kugundua mambo.",
+"Nahitaji hadhi ya juu katika jamii ili niwe na furaha.",
+"Najaribu kuepuka ubadhirifu.",
+"Lengo langu kuu maishani ni kutenda kwa maadili kikamilifu.",
+"Naona ni muhimu kuwa mwangalifu sana kila wakati katika hali nisizozifahamu.",
+"Nafurahia sana kutumia muda wangu na watu wengine.",
+"Najitahidi kila wakati kuepuka hatari zozote zinazowezekana.",
+"Napenda milo yangu ya kila siku.",
+"Nahitaji maisha ya familia yenye maelewano ili niwe na furaha.",
+"Napenda wengine wanapofanya ninachosema.",
+"Kabla ya kufanya chochote, kila mara najiuliza kama wengine wanaweza kunikataa.",
+"Nafurahi ninapoweza kuwa sehemu ya jamii.",
+"Naona ni vibaya sana kukosolewa na mtu.",
+"Naepuka kuweka maamuzi yangu kwa kutegemea watu wengine.",
+"Lengo langu kuu maishani ni kuishi maisha ya utulivu na usalama.",
+"Nafurahia sana kuumiza kichwa juu ya masuala tata.",
+"Mara nyingi hufikiri ni nini ninachoweza kufanya ili dunia iwe na haki zaidi kidogo.",
+"Afya ya mwili ni mojawapo ya malengo yangu makuu maishani.",
+"Nafurahi wengine wanaponiheshimu na kunitazama kwa juu.",
+"Ni muhimu sana kwangu kuwatetea wengine.",
+"Napenda kuwa mtu katika kikundi anayefanya maamuzi.",
+"Nafurahia kuchoka kimwili na kutumia nguvu zangu zote.",
+"Naona ni vibaya sana watu wanapojaribu kuathiri matendo yangu.",
+"Inanifurahisha sana kwamba familia yangu inanitegemea.",
+"Najaribu kuboresha hadhi yangu katika jamii.",
+"Najitahidi sana kutumia rasilimali zangu kwa uangalifu.",
+"Ni muhimu sana kwangu kutenda kwa kutimiza wajibu.",
+"Chakula kizuri ni muhimu sana kwangu.",
+"Kila mara narudisha vitu mahali pake."
+]
 }

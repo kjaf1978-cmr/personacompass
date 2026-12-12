@@ -267,3 +267,6 @@ Correlations between methods (app vs error-free): E–E/I .69 vs .76, O–N .60 
 
 ## v2.19.0 – translations
 All v2.9–v2.18 additions are translated into the 11 other languages. Checks: completeness of every key and item count against English, identical placeholders, a full simulated session per language (all base tests, all adaptive follow-ups incl. values and motive v2, report, Word export) without script errors, no English fragments in any report. Limitation: the translated items (IPIP-NEO-120, O*NET Interest Profiler, TwIVI, OEJTS, 16mrs outside German) are not validated in these languages; measurement invariance across languages is untested, as for the earlier translated items.
+
+## v2.20.0 – re-evaluation of stored results
+Tested with saved profiles from v2.10–v2.19 (English, German, Arabic): the offer appears for older data and not after a fresh session; re-evaluation runs without errors; undo restores all stored scores byte-for-byte; "Not now" hides the offer. With deliberately outdated stored scores, re-evaluation corrected and listed Big Five, type, motive and values results. Colour, motivation-colour and interest results are always computed from the answers when shown, so re-evaluation leaves them unchanged.

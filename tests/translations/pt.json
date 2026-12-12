@@ -1,69 +1,494 @@
 {
-"ui":{
-"grxQ0":"O que é mais importante para você?","grxQ1":"O que descreve você melhor?","grxQ2":"O que lhe dá mais energia?","grxQ3":"O que incomoda você mais?",
-"likelyX":"provavelmente {x}","rixQ0":"O que você preferiria fazer?","rixQ1":"Que tipo de trabalho atrai você mais?","leanTo":"{a} ou {b}, com tendência para {a}","letSum":"{a} certo(s) · {b} provável(is) · {c} em aberto","riaCert2":"Probabilidade de cada letra estar entre as suas três primeiras: {x}.",
-"hedgeLikely":"Este traço é provavelmente {r} (probabilidade de {p} %), então leia o que segue com isso em mente:",
-"typeMost2":"Tipo mais provável: {t} ({p} % para as quatro letras juntas). Cada letra mostrada tem pelo menos 75 % de probabilidade; uma letra mostrada como x está abaixo de 75 %.",
-"typeTend2":"Este tipo é provável, mas não certo ({p} % para as quatro letras juntas), então leia as descrições do tipo como uma tendência.",
-"certNote2":"Resultados com pelo menos 99 % de certeza são apresentados como fatos. Resultados com 75–99 % de certeza são marcados como «provável». Abaixo de 75 %, são mostrados o intervalo ou as alternativas. Em testes com milhares de pessoas simuladas, os resultados «certos» acertaram em mais de 99 % dos casos e os «prováveis» cerca de 8 em cada 10 vezes.",
-"tierSum":"{a} certo(s) (99 % ou mais), {b} provável(is) (75–99 %), {c} ainda em aberto (abaixo de 75 %).",
-"prioObj":"você o escolheu como um dos seus objetivos.",
-"valTop":"O que mais importa para você: {x}.","valHow":"Cada barra mostra a importância de um valor para você em comparação com a sua própria média nos dez valores: para a direita = mais importante que a sua média, para a esquerda = menos importante. Os valores são comparados dentro do seu próprio perfil, não com outras pessoas.","valLow":"Menos importantes para você são {x}:","valMore":"No geral, {a} importa mais para você do que {b}.","valBal":"No geral, {a} e {b} são mais ou menos igualmente importantes para você.",
-"dimOC":"a abertura à mudança (independência, novidade)","dimCN":"a conservação (segurança, tradição, conformidade)","dimSTr":"o cuidado com os outros e com o mundo","dimSEn":"o sucesso pessoal e a influência",
-"valCert":"Cada valor é medido com duas descrições, então valores próximos entre si (dentro de cerca de meio ponto) devem ser lidos como mais ou menos igualmente importantes.",
-"valVsGr":"Os valores e as cores de motivação olham para temas parecidos de ângulos diferentes. O questionário de valores é o validado cientificamente; onde os dois diferem, considere ambos como informação e não como contradição.",
-"sumVal":"Valores: {x} são os que mais importam para você.",
-"motHow2":"As barras crescem a partir do meio (50) para a direita nos desejos mais fortes e para a esquerda nos mais fracos. Cálculo: três afirmações por desejo das 16 Motives Research Scales (16mrs), validadas, pontuadas de 0 a 5 e convertidas para 0–100; Competição e Beleza e romance usam quatro afirmações próprias do aplicativo (não validadas). 67 ou mais = alto, 33 ou menos = baixo; os dois extremos determinam o que satisfaz e o que frustra você.",
-"consCert":"Certo ({p} %): {m}","consLik":"Provável ({p} %): {m}",
-"consOpen":"Não é possível decidir com certeza: os métodos diferem mais ou menos tanto quanto o erro de medida normal. Probabilidades: coerente {a} %, parcialmente coerente {b} %, misto {c} %. A estimativa combinada acima é o valor mais confiável para esta dimensão."
+"ui": {
+"grxQ0": "O que é mais importante para você?",
+"grxQ1": "O que descreve você melhor?",
+"grxQ2": "O que lhe dá mais energia?",
+"grxQ3": "O que incomoda você mais?",
+"likelyX": "provavelmente {x}",
+"rixQ0": "O que você preferiria fazer?",
+"rixQ1": "Que tipo de trabalho atrai você mais?",
+"leanTo": "{a} ou {b}, com tendência para {a}",
+"letSum": "{a} certo(s) · {b} provável(is) · {c} em aberto",
+"riaCert2": "Probabilidade de cada letra estar entre as suas três primeiras: {x}.",
+"hedgeLikely": "Este traço é provavelmente {r} (probabilidade de {p} %), então leia o que segue com isso em mente:",
+"typeMost2": "Tipo mais provável: {t} ({p} % para as quatro letras juntas). Cada letra mostrada tem pelo menos 75 % de probabilidade; uma letra mostrada como x está abaixo de 75 %.",
+"typeTend2": "Este tipo é provável, mas não certo ({p} % para as quatro letras juntas), então leia as descrições do tipo como uma tendência.",
+"certNote2": "Resultados com pelo menos 99 % de certeza são apresentados como fatos. Resultados com 75–99 % de certeza são marcados como «provável». Abaixo de 75 %, são mostrados o intervalo ou as alternativas. Em testes com milhares de pessoas simuladas, os resultados «certos» acertaram em mais de 99 % dos casos e os «prováveis» cerca de 8 em cada 10 vezes.",
+"tierSum": "{a} certo(s) (99 % ou mais), {b} provável(is) (75–99 %), {c} ainda em aberto (abaixo de 75 %).",
+"prioObj": "você o escolheu como um dos seus objetivos.",
+"valTop": "O que mais importa para você: {x}.",
+"valHow": "Cada barra mostra a importância de um valor para você em comparação com a sua própria média nos dez valores: para a direita = mais importante que a sua média, para a esquerda = menos importante. Os valores são comparados dentro do seu próprio perfil, não com outras pessoas.",
+"valLow": "Menos importantes para você são {x}:",
+"valMore": "No geral, {a} importa mais para você do que {b}.",
+"valBal": "No geral, {a} e {b} são mais ou menos igualmente importantes para você.",
+"dimOC": "a abertura à mudança (independência, novidade)",
+"dimCN": "a conservação (segurança, tradição, conformidade)",
+"dimSTr": "o cuidado com os outros e com o mundo",
+"dimSEn": "o sucesso pessoal e a influência",
+"valCert": "Cada valor é medido com duas descrições, então valores próximos entre si (dentro de cerca de meio ponto) devem ser lidos como mais ou menos igualmente importantes.",
+"valVsGr": "Os valores e as cores de motivação olham para temas parecidos de ângulos diferentes. O questionário de valores é o validado cientificamente; onde os dois diferem, considere ambos como informação e não como contradição.",
+"sumVal": "Valores: {x} são os que mais importam para você.",
+"motHow2": "As barras crescem a partir do meio (50) para a direita nos desejos mais fortes e para a esquerda nos mais fracos. Cálculo: três afirmações por desejo das 16 Motives Research Scales (16mrs), validadas, pontuadas de 0 a 5 e convertidas para 0–100; Competição e Beleza e romance usam quatro afirmações próprias do aplicativo (não validadas). 67 ou mais = alto, 33 ou menos = baixo; os dois extremos determinam o que satisfaz e o que frustra você.",
+"consCert": "Certo ({p} %): {m}",
+"consLik": "Provável ({p} %): {m}",
+"consOpen": "Não é possível decidir com certeza: os métodos diferem mais ou menos tanto quanto o erro de medida normal. Probabilidades: coerente {a} %, parcialmente coerente {b} %, misto {c} %. A estimativa combinada acima é o valor mais confiável para esta dimensão.",
+"evTitle": "Nova versão {v}",
+"evBody": "{n} dos seus resultados foram avaliados com uma versão anterior. Reavaliá-los com os métodos e as configurações da versão {v}? Suas respostas são mantidas, nada precisa ser respondido de novo, e você pode desfazer.",
+"evGo": "Reavaliar agora",
+"evLater": "Agora não",
+"evCard": "Reavaliar resultados",
+"evNote": "Recalcula todos os seus resultados salvos a partir das suas respostas salvas, com os métodos e as configurações desta versão ({v}). Suas respostas não são alteradas, e você pode desfazer.",
+"evDone": "{n} resultados reavaliados com a versão {v}.",
+"evKept": "{n} resultado(s) sem respostas salvas foram mantidos como estavam.",
+"evChg": "O que mudou:",
+"evNone": "Nenhum dos seus resultados principais mudou.",
+"evCnt": "Resultados certos: {a} → {b}; prováveis: {c} → {d}; ainda em aberto: {e} → {f}.",
+"evMore": "Disponível agora, para mais certeza com poucas perguntas:",
+"evTest": "Novo teste: {x}",
+"evMotNew": "Motivos: refazer com as novas perguntas validadas (as respostas anteriores não podem ser convertidas)",
+"evX": "{x}: perguntas adicionais",
+"evUndo": "Desfazer a reavaliação",
+"evUndone": "Reavaliação desfeita.",
+"evLast": "Última reavaliação: versão {v}, {d}.",
+"evOk": "OK"
 },
-"solo":{
-"intro":"Este relatório se baseia em um único método, o {m}. {w} Um método dá um ângulo sobre você; cada método adicional acrescenta um novo, e o relatório então os compara. Um bom próximo passo é o {n}: {y}",
-"what":{"big5":"Ele mede os cinco grandes traços que os psicólogos do mundo todo usam para descrever a personalidade e compara você com cerca de 18 mil outras pessoas.","mbti":"Ele descreve suas preferências em quatro áreas (de onde você tira energia, como capta informações, como decide e como organiza sua vida) e as combina em um de 16 tipos.","colour":"Ele mostra qual dos quatro estilos de comportamento você mais usa no trabalho e com outras pessoas, e como os outros provavelmente percebem você.","graves":"Ele mostra quais dos sete sistemas de valores mais importam para você: o que você considera importante e qual ambiente traz à tona o seu melhor.","motive":"Ele mostra quais dos 16 desejos básicos importam mais e menos para você, em comparação com a sua própria média. Esses desejos explicam o que satisfaz e o que frustra você.","riasec":"Ele mostra quais dos seis grandes tipos de trabalho mais atraem você. Os interesses preveem o quanto você provavelmente ficará satisfeito em um trabalho, não o quanto será bom nele."},
-"why":{"big5":"é o modelo de personalidade mais pesquisado e serve de âncora para todos os outros resultados.","colour":"mostra como seus traços aparecem no comportamento do dia a dia com outras pessoas."},
-"b5Intro":"Cada traço é um contínuo, não uma categoria: a maioria das pessoas está em algum ponto do meio, e os dois extremos têm pontos fortes e custos. O percentil indica quantas pessoas em cada 100 se descrevem de forma menos acentuada que você.",
-"likelyTag":"(provável)","likelyW":"provavelmente",
-"motIntro":"Seu perfil de motivos compara 16 desejos básicos entre si. Um desejo forte é uma necessidade que você tenta satisfazer repetidamente, muitas vezes sem perceber; um fraco é algo de que você abre mão com facilidade. Os dois extremos importam: explicam por que algumas situações dão energia a você e outras o desgastam.",
-"motTop":"Seu desejo mais forte é {n}. O que lhe dá energia aqui: {e}. O que mais frustra você: {f}.",
-"motMore":"Também são claramente importantes para você {x}.",
-"motNone":"Nenhum dos seus desejos se destaca ainda com real certeza; suas respostas são bastante equilibradas. As tendências mais fortes são {x}.",
-"motLow":"No outro extremo, {x} importam menos para você do que os seus outros desejos. No dia a dia, isso costuma significar: {y}.",
-"motUse":"Use isto ao escolher tarefas, funções ou projetos: procure situações que ofereçam {a} e tenha cuidado com situações que trazem muito de {b}. Quando você se sentir esgotado sem motivo aparente, verifique se algum dos seus desejos fortes foi deixado de lado.",
-"grIntro":"As cores de motivação, baseadas no trabalho de Clare Graves, descrevem sistemas de valores: o que você considera importante e qual ambiente traz à tona o seu melhor. A maioria das pessoas combina duas ou três cores, e nenhuma cor é melhor que outra.",
-"grLead":"Sua cor principal é {n} ({t}). {c} Você ganha energia com {e} e perde energia com {r}.",
-"grTie":"Duas cores estão quase empatadas nas suas respostas: {a} ({ta}), que representa {ca}, e {b} ({tb}), que representa {cb}. As duas moldam o que você considera importante.","grTieQ":"As perguntas de comparação na página de resultados das cores de motivação podem mostrar qual delas predomina.",
-"grSec":"{n} ({t}) acrescenta mais uma camada: {c}",
-"grMot":"O que mais motiva você: quem quer trazer à tona o seu melhor deve {x}",
-"grMotAlt":"Como {n} é quase tão forte, também ajuda {x}",
-"grLow":"{n} ({t}) tem o menor papel para você: {c} Dificilmente isso motivará você por si só.",
-"grOthers":"Outras pessoas podem ser movidas por cores bem diferentes. Quando você lidera ou trabalha com outros, a seção «Motivar os outros» mostra como alcançar cada um.",
-"riaIntro":"Seu perfil de interesses segue o modelo RIASEC de Holland, que agrupa o trabalho em seis grandes tipos. As pessoas tendem a ficar mais satisfeitas, e a permanecer por mais tempo, em trabalhos que combinam com seus interesses mais fortes.",
-"riaTop":"Seu interesse mais forte é {a}: {aa}. Logo atrás vêm {b} ({ba}) e {c} ({ca}).",
-"riaClose":"Algumas dessas pontuações estão próximas, então a ordem não é fixa; considere seus principais interesses como mais ou menos igualmente fortes.",
-"riaAdj":"{a} e {b} ficam lado a lado no hexágono de Holland, então se combinam facilmente em um mesmo trabalho.",
-"riaMid":"{a} e {b} são relacionados, mas distintos, então procure funções que ofereçam uma mistura dos dois.",
-"riaOpp":"{a} e {b} são opostos no hexágono de Holland. Poucos trabalhos satisfazem os dois, então você pode combiná-los em uma função incomum ou satisfazer um deles fora do trabalho.",
-"riaFields":"Áreas típicas para o seu interesse principal: {x}.",
-"riaLow":"O que menos atrai você é o trabalho {n}: {a}.",
-"riaAdvice":"Ao comparar opções, olhe para as atividades diárias de um trabalho, e não para o nome do cargo, e verifique os caminhos de formação e o mercado de trabalho onde você mora.",
-"mbStr":"Pontos fortes típicos deste tipo: {x}.","mbBlind":"Possíveis pontos cegos: {x}.","mbTeam":"Em equipe: {x}","mbWork":"No trabalho: {x}","mbLead":"Como líder: {x}","mbCareers":"Áreas de que pessoas deste tipo costumam gostar: {x}","mbGrow":"Dicas de desenvolvimento para este tipo: {x}",
-"colSec":"Sua segunda cor, {n}, acrescenta um segundo lado a este estilo: {c}.","colTr":"Gatilhos típicos do seu estilo: {x}.","colStretch":"Seu desafio de crescimento: {x}"
+"solo": {
+"intro": "Este relatório se baseia em um único método, o {m}. {w} Um método dá um ângulo sobre você; cada método adicional acrescenta um novo, e o relatório então os compara. Um bom próximo passo é o {n}: {y}",
+"what": {
+"big5": "Ele mede os cinco grandes traços que os psicólogos do mundo todo usam para descrever a personalidade e compara você com cerca de 18 mil outras pessoas.",
+"mbti": "Ele descreve suas preferências em quatro áreas (de onde você tira energia, como capta informações, como decide e como organiza sua vida) e as combina em um de 16 tipos.",
+"colour": "Ele mostra qual dos quatro estilos de comportamento você mais usa no trabalho e com outras pessoas, e como os outros provavelmente percebem você.",
+"graves": "Ele mostra quais dos sete sistemas de valores mais importam para você: o que você considera importante e qual ambiente traz à tona o seu melhor.",
+"motive": "Ele mostra quais dos 16 desejos básicos importam mais e menos para você, em comparação com a sua própria média. Esses desejos explicam o que satisfaz e o que frustra você.",
+"riasec": "Ele mostra quais dos seis grandes tipos de trabalho mais atraem você. Os interesses preveem o quanto você provavelmente ficará satisfeito em um trabalho, não o quanto será bom nele."
 },
-"tests":{
-"rix":{"name":"Interesses profissionais – perguntas de comparação","instr":"Cada pergunta compara dois tipos de trabalho. Mova-se em direção ao que atrai você mais; o meio significa os dois igualmente. Só são comparados os interesses que ainda estão próximos, e as perguntas param assim que seu interesse principal fica claro."},
-"grx":{"name":"Cores de motivação – perguntas de comparação","instr":"Cada pergunta compara duas motivações. Mova-se em direção à que combina mais com você; o meio significa as duas igualmente. Só são comparadas as cores que ainda estão próximas, e as perguntas param assim que sua cor principal fica clara."},
-"rio":{"name":"Interesses profissionais – atividades adicionais","instr":"Indique o quanto você gostaria ou não gostaria de fazer cada atividade de trabalho. Não pense na sua formação nem em quanto dinheiro ganharia. Só são perguntadas as áreas de interesse que ainda estão próximas, e as perguntas param assim que seu interesse principal fica claro."},
-"values":{"name":"Valores (10 valores básicos)","what":"Dez valores humanos básicos (Schwartz): o que você considera importante na vida, como segurança, realização, cuidado com os outros ou independência. 20 descrições curtas de pessoas; você indica o quanto cada uma se parece com você.","instr":"Abaixo há descrições curtas de pessoas. Leia cada uma e pense no quanto essa pessoa se parece ou não se parece com você.","src":"Twenty Item Values Inventory (TwIVI; Sandy, Gosling, Schwartz e Koelkebeck, 2016, Journal of Personality Assessment), de uso livre para qualquer finalidade; baseado no Portrait Values Questionnaire de Schwartz. Tradução para o português feita para este aplicativo (não validada)."},
-"mox":{"name":"Motivos – perguntas adicionais","instr":"Indique o quanto cada afirmação se aplica a você, de 0 (não se aplica de forma alguma) a 5 (aplica-se totalmente). Só são perguntados os motivos que ainda estão no limite, e as perguntas param assim que seus motivos mais fortes ficam claros."},
-"moxO":{"instr":"Indique o quanto você concorda com cada afirmação. Só são perguntados os motivos que ainda estão no limite após o teste principal (até 4 afirmações cada), e as perguntas param assim que seus motivos mais fortes ficam claros. Estas afirmações adicionais são as anteriores, escritas para o aplicativo (não validadas); elas acrescentam precisão ao teste validado."}
+"why": {
+"big5": "é o modelo de personalidade mais pesquisado e serve de âncora para todos os outros resultados.",
+"colour": "mostra como seus traços aparecem no comportamento do dia a dia com outras pessoas."
 },
-"srcAdd":{"big5":" Perguntas adicionais: outros itens do IPIP-NEO-120 (Johnson 2014), de domínio público; tradução para o português feita para este aplicativo (não validada).","riasec":" Perguntas adicionais: as 60 atividades de trabalho do O*NET Interest Profiler Short Form, sob a licença CC BY-ND 4.0 (crédito: O*NET Career Exploration Tools, U.S. Department of Labor, Employment and Training Administration, USDOL/ETA); tradução para o português feita para este aplicativo, não validada nem aprovada pela USDOL/ETA. O*NET® é uma marca da USDOL/ETA.","mbti":" Perguntas adicionais: outros pares de itens do banco de desenvolvimento do OEJTS (Jorgenson 2014, CC BY-NC-SA 4.0), traduzidos para este aplicativo."},
-"motiveSrc":"16 Motives Research Scales (16mrs; Dörendahl, Greiff e Niepel, 2021, Frontiers in Psychology, CC BY 4.0) para 14 desejos; validadas em alemão, tradução para o português feita para este aplicativo (não validada). Competição e Beleza e romance usam afirmações originais escritas para este aplicativo (não validadas). Inspirado em Reiss (2000, 2004); não é o instrumento Reiss Motivation Profile®.",
-"b5x":["Faço amigos com facilidade.","Sou excelente no que faço.","Confio nos outros.","Tenho medo de muitas coisas.","Gosto de deixar a imaginação voar.","Evito contato com os outros.","Deixo meu quarto bagunçado.","Desconfio das pessoas.","Não me irrito com facilidade.","Não gosto de poesia.","Assumo o comando.","Realizo as tarefas sem dificuldade.","Confio no que as pessoas dizem.","Fico com raiva com facilidade.","Adoro sonhar acordado/a.","Espero que outros tomem a iniciativa.","Quebro regras.","Uso os outros para meus próprios fins.","Sinto-me bem comigo mesmo/a.","Não gosto de ir a museus de arte.","Tento liderar os outros.","Sei como fazer as coisas acontecerem.","Adoro ajudar os outros.","Perco a paciência.","Gosto de me perder em pensamentos.","Gosto de levar as coisas com calma.","Quebro minhas promessas.","Trapaceio para me dar bem.","Não me incomodo com situações sociais difíceis.","Raramente percebo minhas reações emocionais.","Assumo o controle das coisas.","Cumpro minhas promessas.","Preocupo-me com os outros.","Não gosto de mim.","Vejo beleza em coisas que outros talvez não percebam.","Estou sempre ocupado/a.","Dedico pouco tempo e esforço ao meu trabalho.","Atrapalho os planos dos outros.","Raramente cometo excessos.","Não entendo pessoas que se emocionam.","Estou sempre em movimento.","Digo a verdade.","Tenho compaixão pelos sem-teto.","Muitas vezes estou para baixo.","Sinto minhas emoções intensamente.","Faço muitas coisas no meu tempo livre.","Desperdiço meu tempo.","Sou indiferente aos sentimentos dos outros.","Resisto facilmente às tentações.","Não gosto de mudanças.","Adoro emoção.","Faço mais do que se espera de mim.","Tenho compaixão por quem está em situação pior que a minha.","Tenho medo de chamar atenção para mim.","Prefiro variedade à rotina.","Busco aventura.","Tenho dificuldade em começar tarefas.","Não reservo tempo para os outros.","Consigo controlar meus desejos.","Sou apegado/a a formas convencionais.","Gosto de ser imprudente.","Levo meus planos adiante.","Adoro uma boa briga.","Só me sinto à vontade com amigos.","Evito discussões filosóficas.","Faço loucuras.","Mergulho nas coisas sem pensar.","Grito com as pessoas.","Cometo excessos.","Irradio alegria.","Tomo decisões precipitadas.","Acredito que sou melhor que os outros.","Fico sobrecarregado/a pelos acontecimentos.","Divirto-me muito.","Precipito-me nas coisas.","Tenho muita estima por mim.","Sinto que não consigo lidar com as coisas.","Amo a vida.","Tenho uma opinião elevada de mim.","Vejo o lado bom da vida.","Gabo-me das minhas qualidades.","Tento não pensar nos necessitados."],
-"rioI":["Fazer armários de cozinha","Dirigir um caminhão para entregar encomendas em escritórios e casas","Assentar tijolos ou azulejos","Testar a qualidade de peças antes do envio","Consertar eletrodomésticos","Consertar e instalar fechaduras","Criar peixes em uma piscicultura","Preparar e operar máquinas para fabricar produtos","Montar componentes eletrônicos","Apagar incêndios florestais","Desenvolver um novo medicamento","Investigar a causa de um incêndio","Estudar formas de reduzir a poluição da água","Desenvolver uma forma de prever melhor o tempo","Realizar experimentos químicos","Trabalhar em um laboratório de biologia","Estudar o movimento dos planetas","Inventar um substituto para o açúcar","Examinar amostras de sangue ao microscópio","Fazer exames de laboratório para identificar doenças","Escrever livros ou peças de teatro","Pintar cenários para peças de teatro","Tocar um instrumento musical","Escrever roteiros para filmes ou programas de televisão","Compor ou fazer arranjos musicais","Dançar jazz ou sapateado","Desenhar","Cantar em uma banda","Criar efeitos especiais para filmes","Editar filmes","Ensinar uma rotina de exercícios a uma pessoa","Ensinar crianças a praticar esportes","Ajudar pessoas com problemas pessoais ou emocionais","Ensinar língua de sinais a pessoas surdas ou com deficiência auditiva","Dar orientação profissional às pessoas","Ajudar a conduzir uma sessão de terapia em grupo","Realizar terapia de reabilitação","Cuidar de crianças em uma creche","Fazer trabalho voluntário em uma organização sem fins lucrativos","Dar aulas para uma turma do ensino médio","Comprar e vender ações e títulos","Negociar contratos comerciais","Gerenciar uma loja de varejo","Representar um cliente em um processo judicial","Administrar um salão de beleza ou uma barbearia","Comercializar uma nova linha de roupas","Gerenciar um departamento de uma grande empresa","Vender mercadorias em uma loja de departamentos","Abrir seu próprio negócio","Gerenciar uma loja de roupas","Criar uma planilha usando um software","Calcular os salários dos funcionários","Revisar registros ou formulários","Fazer o inventário de suprimentos com um computador portátil","Instalar software nos computadores de uma rede grande","Registrar pagamentos de aluguel","Operar uma calculadora","Manter registros de estoque","Manter registros de envio e recebimento","Selar, separar e distribuir a correspondência de uma organização"],
-"twivi":["Esta pessoa acredita que se deve sempre mostrar respeito aos pais e às pessoas mais velhas. Para ela é importante ser obediente.","A fé religiosa é importante para esta pessoa. Ela se esforça muito para fazer o que sua religião exige.","É muito importante para esta pessoa ajudar as pessoas ao seu redor. Ela quer cuidar do bem-estar delas.","Esta pessoa acha importante que todas as pessoas do mundo sejam tratadas com igualdade. Ela acredita que todos deveriam ter oportunidades iguais na vida.","Esta pessoa acha importante se interessar pelas coisas. Ela gosta de ser curiosa e de tentar entender todo tipo de coisa.","Esta pessoa gosta de correr riscos. Ela está sempre em busca de aventuras.","Esta pessoa aproveita todas as oportunidades de se divertir. É importante para ela fazer coisas que lhe dão prazer.","Progredir na vida é importante para esta pessoa. Ela se esforça para se sair melhor que os outros.","Esta pessoa sempre quer ser quem toma as decisões. Ela gosta de ser quem lidera.","É importante para esta pessoa que as coisas estejam organizadas e limpas. Ela realmente não gosta de bagunça.","É importante para esta pessoa sempre se comportar adequadamente. Ela quer evitar fazer qualquer coisa que as pessoas diriam que é errada.","Esta pessoa acha melhor fazer as coisas de maneira tradicional. É importante para ela manter os costumes que aprendeu.","É importante para esta pessoa atender às necessidades dos outros. Ela tenta apoiar as pessoas que conhece.","Esta pessoa acredita que todos os povos do mundo deveriam viver em harmonia. Promover a paz entre todos os grupos do mundo é importante para ela.","Ter ideias novas e ser criativa é importante para esta pessoa. Ela gosta de fazer as coisas do seu próprio jeito, de forma original.","Esta pessoa acha importante fazer muitas coisas diferentes na vida. Ela está sempre procurando coisas novas para experimentar.","Esta pessoa quer realmente aproveitar a vida. Divertir-se é muito importante para ela.","Ter muito sucesso é importante para esta pessoa. Ela gosta de impressionar os outros.","É importante para esta pessoa estar no comando e dizer aos outros o que fazer. Ela quer que as pessoas façam o que ela diz.","Ter um governo estável é importante para esta pessoa. Ela se preocupa em que a ordem social seja protegida."],
-"vali":{"CO":["Conformidade","Conter ações que possam aborrecer ou prejudicar os outros ou quebrar expectativas sociais."],"TR":["Tradição","Respeito e compromisso com os costumes e as ideias da sua cultura ou religião."],"BE":["Benevolência","Cuidar do bem-estar das pessoas próximas a você."],"UN":["Universalismo","Compreensão, tolerância e proteção do bem-estar de todas as pessoas e da natureza."],"SD":["Autodeterminação","Pensamento e ação independentes: escolher, criar, explorar."],"ST":["Estimulação","Emoção, novidade e desafio na vida."],"HE":["Hedonismo","Prazer e aproveitar a vida."],"AC":["Realização","Sucesso pessoal demonstrando competência."],"PO":["Poder","Status, controle e influência sobre pessoas e recursos."],"SE":["Segurança","Segurança, harmonia e estabilidade da sociedade, dos relacionamentos e de si mesmo."]},
-"scales":{"pvq":["Nada parecida comigo","Não se parece comigo","Um pouco parecida comigo","Mais ou menos parecida comigo","Parecida comigo","Muito parecida comigo"],"mrs":["0 – não se aplica de forma alguma","1","2","3","4","5 – aplica-se totalmente"]},
-"mbxI":[["Aberto/a","Reservado/a"],["Entusiasmado/a","Sério/a"],["Agito pela sala toda","Fico calmo/a"],["Amigável","Distante"],["Interessado/a em realidades","Interessado/a em possibilidades"],["Prático/a","Sonhador/a"],["Literal","Poético/a"],["Realista","Imaginativo/a"],["Diria «estas são as coisas que eu fiz»","Diria «estas são as coisas que eu projetei»"],["Convencional","Alternativo/a"],["Uso a razão","Uso o instinto"],["Importo-me se algo é verdadeiro ou falso","Importo-me se algo é bom ou ruim"],["Científico/a","Artístico/a"],["Sisudo/a","Sentimental"],["Busco clareza","Busco harmonia"],["Programado/a","Espontâneo/a"],["Sigo o plano","Adapto o plano no caminho"],["Decido","Chuto"],["Preciso de certeza","Preciso de flexibilidade"],["Confiro meu trabalho duas vezes","Espero pelo melhor"]],
-"mrsI":["Minha família vem antes de tudo na minha vida.","Acho muito importante economizar dinheiro.","Gosto muito de pensar em como certos processos podem estar relacionados.","Mesmo quando cozinho só para mim, eu me dedico totalmente.","Eu me sentiria muito desconfortável se quebrasse um acordo.","Aproveito toda oportunidade para fazer novos contatos.","Acho terrível que haja pessoas em desvantagem.","Gosto de controlar o meu ambiente.","Ordem e limpeza são muito importantes para mim.","Exercitar-me regularmente é essencial para eu me sentir bem no dia a dia.","Criar ordem e estrutura está entre os meus passatempos favoritos.","Sentir que tenho controle sobre a minha vida é fundamental para mim.","Tento constantemente não cometer nenhum erro.","Eu me esforço para adquirir conhecimento e fazer descobertas.","Preciso de uma posição social elevada para ser feliz.","Tento evitar desperdícios.","Meu objetivo de vida mais importante é agir de forma totalmente ética.","Acho importante ser sempre extremamente cuidadoso/a em situações desconhecidas.","Gosto muito de passar meu tempo com outras pessoas.","Tento constantemente evitar todos os riscos possíveis.","Adoro minhas refeições diárias.","Preciso de uma vida familiar harmoniosa para ser feliz.","Gosto quando os outros fazem o que eu digo.","Antes de fazer qualquer coisa, sempre me pergunto se os outros podem me rejeitar.","Fico feliz quando posso fazer parte de uma comunidade.","Acho horrível ser criticado/a por alguém.","Evito basear minhas decisões em outras pessoas.","Meu objetivo de vida mais importante é ter uma vida calma e segura.","Gosto muito de quebrar a cabeça com questões complexas.","Penso muitas vezes no que posso fazer para tornar o mundo um pouco mais justo.","A boa forma física é um dos meus objetivos de vida mais importantes.","Gosto quando os outros me admiram.","É muito importante para mim defender os outros.","Adoro ser a pessoa do grupo que toma as decisões.","Gosto de ficar fisicamente exausto/a e gastar toda a minha energia.","Acho horrível quando as pessoas tentam influenciar as minhas ações.","É ótimo sentir que minha família conta comigo.","Tento melhorar minha posição social.","Eu me esforço muito para usar meus recursos com moderação.","É muito importante para mim agir com senso de dever.","Boa comida é muito importante para mim.","Sempre coloco as coisas de volta no lugar."]
+"b5Intro": "Cada traço é um contínuo, não uma categoria: a maioria das pessoas está em algum ponto do meio, e os dois extremos têm pontos fortes e custos. O percentil indica quantas pessoas em cada 100 se descrevem de forma menos acentuada que você.",
+"likelyTag": "(provável)",
+"likelyW": "provavelmente",
+"motIntro": "Seu perfil de motivos compara 16 desejos básicos entre si. Um desejo forte é uma necessidade que você tenta satisfazer repetidamente, muitas vezes sem perceber; um fraco é algo de que você abre mão com facilidade. Os dois extremos importam: explicam por que algumas situações dão energia a você e outras o desgastam.",
+"motTop": "Seu desejo mais forte é {n}. O que lhe dá energia aqui: {e}. O que mais frustra você: {f}.",
+"motMore": "Também são claramente importantes para você {x}.",
+"motNone": "Nenhum dos seus desejos se destaca ainda com real certeza; suas respostas são bastante equilibradas. As tendências mais fortes são {x}.",
+"motLow": "No outro extremo, {x} importam menos para você do que os seus outros desejos. No dia a dia, isso costuma significar: {y}.",
+"motUse": "Use isto ao escolher tarefas, funções ou projetos: procure situações que ofereçam {a} e tenha cuidado com situações que trazem muito de {b}. Quando você se sentir esgotado sem motivo aparente, verifique se algum dos seus desejos fortes foi deixado de lado.",
+"grIntro": "As cores de motivação, baseadas no trabalho de Clare Graves, descrevem sistemas de valores: o que você considera importante e qual ambiente traz à tona o seu melhor. A maioria das pessoas combina duas ou três cores, e nenhuma cor é melhor que outra.",
+"grLead": "Sua cor principal é {n} ({t}). {c} Você ganha energia com {e} e perde energia com {r}.",
+"grTie": "Duas cores estão quase empatadas nas suas respostas: {a} ({ta}), que representa {ca}, e {b} ({tb}), que representa {cb}. As duas moldam o que você considera importante.",
+"grTieQ": "As perguntas de comparação na página de resultados das cores de motivação podem mostrar qual delas predomina.",
+"grSec": "{n} ({t}) acrescenta mais uma camada: {c}",
+"grMot": "O que mais motiva você: quem quer trazer à tona o seu melhor deve {x}",
+"grMotAlt": "Como {n} é quase tão forte, também ajuda {x}",
+"grLow": "{n} ({t}) tem o menor papel para você: {c} Dificilmente isso motivará você por si só.",
+"grOthers": "Outras pessoas podem ser movidas por cores bem diferentes. Quando você lidera ou trabalha com outros, a seção «Motivar os outros» mostra como alcançar cada um.",
+"riaIntro": "Seu perfil de interesses segue o modelo RIASEC de Holland, que agrupa o trabalho em seis grandes tipos. As pessoas tendem a ficar mais satisfeitas, e a permanecer por mais tempo, em trabalhos que combinam com seus interesses mais fortes.",
+"riaTop": "Seu interesse mais forte é {a}: {aa}. Logo atrás vêm {b} ({ba}) e {c} ({ca}).",
+"riaClose": "Algumas dessas pontuações estão próximas, então a ordem não é fixa; considere seus principais interesses como mais ou menos igualmente fortes.",
+"riaAdj": "{a} e {b} ficam lado a lado no hexágono de Holland, então se combinam facilmente em um mesmo trabalho.",
+"riaMid": "{a} e {b} são relacionados, mas distintos, então procure funções que ofereçam uma mistura dos dois.",
+"riaOpp": "{a} e {b} são opostos no hexágono de Holland. Poucos trabalhos satisfazem os dois, então você pode combiná-los em uma função incomum ou satisfazer um deles fora do trabalho.",
+"riaFields": "Áreas típicas para o seu interesse principal: {x}.",
+"riaLow": "O que menos atrai você é o trabalho {n}: {a}.",
+"riaAdvice": "Ao comparar opções, olhe para as atividades diárias de um trabalho, e não para o nome do cargo, e verifique os caminhos de formação e o mercado de trabalho onde você mora.",
+"mbStr": "Pontos fortes típicos deste tipo: {x}.",
+"mbBlind": "Possíveis pontos cegos: {x}.",
+"mbTeam": "Em equipe: {x}",
+"mbWork": "No trabalho: {x}",
+"mbLead": "Como líder: {x}",
+"mbCareers": "Áreas de que pessoas deste tipo costumam gostar: {x}",
+"mbGrow": "Dicas de desenvolvimento para este tipo: {x}",
+"colSec": "Sua segunda cor, {n}, acrescenta um segundo lado a este estilo: {c}.",
+"colTr": "Gatilhos típicos do seu estilo: {x}.",
+"colStretch": "Seu desafio de crescimento: {x}"
+},
+"tests": {
+"rix": {
+"name": "Interesses profissionais – perguntas de comparação",
+"instr": "Cada pergunta compara dois tipos de trabalho. Mova-se em direção ao que atrai você mais; o meio significa os dois igualmente. Só são comparados os interesses que ainda estão próximos, e as perguntas param assim que seu interesse principal fica claro."
+},
+"grx": {
+"name": "Cores de motivação – perguntas de comparação",
+"instr": "Cada pergunta compara duas motivações. Mova-se em direção à que combina mais com você; o meio significa as duas igualmente. Só são comparadas as cores que ainda estão próximas, e as perguntas param assim que sua cor principal fica clara."
+},
+"rio": {
+"name": "Interesses profissionais – atividades adicionais",
+"instr": "Indique o quanto você gostaria ou não gostaria de fazer cada atividade de trabalho. Não pense na sua formação nem em quanto dinheiro ganharia. Só são perguntadas as áreas de interesse que ainda estão próximas, e as perguntas param assim que seu interesse principal fica claro."
+},
+"values": {
+"name": "Valores (10 valores básicos)",
+"what": "Dez valores humanos básicos (Schwartz): o que você considera importante na vida, como segurança, realização, cuidado com os outros ou independência. 20 descrições curtas de pessoas; você indica o quanto cada uma se parece com você.",
+"instr": "Abaixo há descrições curtas de pessoas. Leia cada uma e pense no quanto essa pessoa se parece ou não se parece com você.",
+"src": "Twenty Item Values Inventory (TwIVI; Sandy, Gosling, Schwartz e Koelkebeck, 2016, Journal of Personality Assessment), de uso livre para qualquer finalidade; baseado no Portrait Values Questionnaire de Schwartz. Tradução para o português feita para este aplicativo (não validada)."
+},
+"mox": {
+"name": "Motivos – perguntas adicionais",
+"instr": "Indique o quanto cada afirmação se aplica a você, de 0 (não se aplica de forma alguma) a 5 (aplica-se totalmente). Só são perguntados os motivos que ainda estão no limite, e as perguntas param assim que seus motivos mais fortes ficam claros."
+},
+"moxO": {
+"instr": "Indique o quanto você concorda com cada afirmação. Só são perguntados os motivos que ainda estão no limite após o teste principal (até 4 afirmações cada), e as perguntas param assim que seus motivos mais fortes ficam claros. Estas afirmações adicionais são as anteriores, escritas para o aplicativo (não validadas); elas acrescentam precisão ao teste validado."
+}
+},
+"srcAdd": {
+"big5": " Perguntas adicionais: outros itens do IPIP-NEO-120 (Johnson 2014), de domínio público; tradução para o português feita para este aplicativo (não validada).",
+"riasec": " Perguntas adicionais: as 60 atividades de trabalho do O*NET Interest Profiler Short Form, sob a licença CC BY-ND 4.0 (crédito: O*NET Career Exploration Tools, U.S. Department of Labor, Employment and Training Administration, USDOL/ETA); tradução para o português feita para este aplicativo, não validada nem aprovada pela USDOL/ETA. O*NET® é uma marca da USDOL/ETA.",
+"mbti": " Perguntas adicionais: outros pares de itens do banco de desenvolvimento do OEJTS (Jorgenson 2014, CC BY-NC-SA 4.0), traduzidos para este aplicativo."
+},
+"motiveSrc": "16 Motives Research Scales (16mrs; Dörendahl, Greiff e Niepel, 2021, Frontiers in Psychology, CC BY 4.0) para 14 desejos; validadas em alemão, tradução para o português feita para este aplicativo (não validada). Competição e Beleza e romance usam afirmações originais escritas para este aplicativo (não validadas). Inspirado em Reiss (2000, 2004); não é o instrumento Reiss Motivation Profile®.",
+"b5x": [
+"Faço amigos com facilidade.",
+"Sou excelente no que faço.",
+"Confio nos outros.",
+"Tenho medo de muitas coisas.",
+"Gosto de deixar a imaginação voar.",
+"Evito contato com os outros.",
+"Deixo meu quarto bagunçado.",
+"Desconfio das pessoas.",
+"Não me irrito com facilidade.",
+"Não gosto de poesia.",
+"Assumo o comando.",
+"Realizo as tarefas sem dificuldade.",
+"Confio no que as pessoas dizem.",
+"Fico com raiva com facilidade.",
+"Adoro sonhar acordado/a.",
+"Espero que outros tomem a iniciativa.",
+"Quebro regras.",
+"Uso os outros para meus próprios fins.",
+"Sinto-me bem comigo mesmo/a.",
+"Não gosto de ir a museus de arte.",
+"Tento liderar os outros.",
+"Sei como fazer as coisas acontecerem.",
+"Adoro ajudar os outros.",
+"Perco a paciência.",
+"Gosto de me perder em pensamentos.",
+"Gosto de levar as coisas com calma.",
+"Quebro minhas promessas.",
+"Trapaceio para me dar bem.",
+"Não me incomodo com situações sociais difíceis.",
+"Raramente percebo minhas reações emocionais.",
+"Assumo o controle das coisas.",
+"Cumpro minhas promessas.",
+"Preocupo-me com os outros.",
+"Não gosto de mim.",
+"Vejo beleza em coisas que outros talvez não percebam.",
+"Estou sempre ocupado/a.",
+"Dedico pouco tempo e esforço ao meu trabalho.",
+"Atrapalho os planos dos outros.",
+"Raramente cometo excessos.",
+"Não entendo pessoas que se emocionam.",
+"Estou sempre em movimento.",
+"Digo a verdade.",
+"Tenho compaixão pelos sem-teto.",
+"Muitas vezes estou para baixo.",
+"Sinto minhas emoções intensamente.",
+"Faço muitas coisas no meu tempo livre.",
+"Desperdiço meu tempo.",
+"Sou indiferente aos sentimentos dos outros.",
+"Resisto facilmente às tentações.",
+"Não gosto de mudanças.",
+"Adoro emoção.",
+"Faço mais do que se espera de mim.",
+"Tenho compaixão por quem está em situação pior que a minha.",
+"Tenho medo de chamar atenção para mim.",
+"Prefiro variedade à rotina.",
+"Busco aventura.",
+"Tenho dificuldade em começar tarefas.",
+"Não reservo tempo para os outros.",
+"Consigo controlar meus desejos.",
+"Sou apegado/a a formas convencionais.",
+"Gosto de ser imprudente.",
+"Levo meus planos adiante.",
+"Adoro uma boa briga.",
+"Só me sinto à vontade com amigos.",
+"Evito discussões filosóficas.",
+"Faço loucuras.",
+"Mergulho nas coisas sem pensar.",
+"Grito com as pessoas.",
+"Cometo excessos.",
+"Irradio alegria.",
+"Tomo decisões precipitadas.",
+"Acredito que sou melhor que os outros.",
+"Fico sobrecarregado/a pelos acontecimentos.",
+"Divirto-me muito.",
+"Precipito-me nas coisas.",
+"Tenho muita estima por mim.",
+"Sinto que não consigo lidar com as coisas.",
+"Amo a vida.",
+"Tenho uma opinião elevada de mim.",
+"Vejo o lado bom da vida.",
+"Gabo-me das minhas qualidades.",
+"Tento não pensar nos necessitados."
+],
+"rioI": [
+"Fazer armários de cozinha",
+"Dirigir um caminhão para entregar encomendas em escritórios e casas",
+"Assentar tijolos ou azulejos",
+"Testar a qualidade de peças antes do envio",
+"Consertar eletrodomésticos",
+"Consertar e instalar fechaduras",
+"Criar peixes em uma piscicultura",
+"Preparar e operar máquinas para fabricar produtos",
+"Montar componentes eletrônicos",
+"Apagar incêndios florestais",
+"Desenvolver um novo medicamento",
+"Investigar a causa de um incêndio",
+"Estudar formas de reduzir a poluição da água",
+"Desenvolver uma forma de prever melhor o tempo",
+"Realizar experimentos químicos",
+"Trabalhar em um laboratório de biologia",
+"Estudar o movimento dos planetas",
+"Inventar um substituto para o açúcar",
+"Examinar amostras de sangue ao microscópio",
+"Fazer exames de laboratório para identificar doenças",
+"Escrever livros ou peças de teatro",
+"Pintar cenários para peças de teatro",
+"Tocar um instrumento musical",
+"Escrever roteiros para filmes ou programas de televisão",
+"Compor ou fazer arranjos musicais",
+"Dançar jazz ou sapateado",
+"Desenhar",
+"Cantar em uma banda",
+"Criar efeitos especiais para filmes",
+"Editar filmes",
+"Ensinar uma rotina de exercícios a uma pessoa",
+"Ensinar crianças a praticar esportes",
+"Ajudar pessoas com problemas pessoais ou emocionais",
+"Ensinar língua de sinais a pessoas surdas ou com deficiência auditiva",
+"Dar orientação profissional às pessoas",
+"Ajudar a conduzir uma sessão de terapia em grupo",
+"Realizar terapia de reabilitação",
+"Cuidar de crianças em uma creche",
+"Fazer trabalho voluntário em uma organização sem fins lucrativos",
+"Dar aulas para uma turma do ensino médio",
+"Comprar e vender ações e títulos",
+"Negociar contratos comerciais",
+"Gerenciar uma loja de varejo",
+"Representar um cliente em um processo judicial",
+"Administrar um salão de beleza ou uma barbearia",
+"Comercializar uma nova linha de roupas",
+"Gerenciar um departamento de uma grande empresa",
+"Vender mercadorias em uma loja de departamentos",
+"Abrir seu próprio negócio",
+"Gerenciar uma loja de roupas",
+"Criar uma planilha usando um software",
+"Calcular os salários dos funcionários",
+"Revisar registros ou formulários",
+"Fazer o inventário de suprimentos com um computador portátil",
+"Instalar software nos computadores de uma rede grande",
+"Registrar pagamentos de aluguel",
+"Operar uma calculadora",
+"Manter registros de estoque",
+"Manter registros de envio e recebimento",
+"Selar, separar e distribuir a correspondência de uma organização"
+],
+"twivi": [
+"Esta pessoa acredita que se deve sempre mostrar respeito aos pais e às pessoas mais velhas. Para ela é importante ser obediente.",
+"A fé religiosa é importante para esta pessoa. Ela se esforça muito para fazer o que sua religião exige.",
+"É muito importante para esta pessoa ajudar as pessoas ao seu redor. Ela quer cuidar do bem-estar delas.",
+"Esta pessoa acha importante que todas as pessoas do mundo sejam tratadas com igualdade. Ela acredita que todos deveriam ter oportunidades iguais na vida.",
+"Esta pessoa acha importante se interessar pelas coisas. Ela gosta de ser curiosa e de tentar entender todo tipo de coisa.",
+"Esta pessoa gosta de correr riscos. Ela está sempre em busca de aventuras.",
+"Esta pessoa aproveita todas as oportunidades de se divertir. É importante para ela fazer coisas que lhe dão prazer.",
+"Progredir na vida é importante para esta pessoa. Ela se esforça para se sair melhor que os outros.",
+"Esta pessoa sempre quer ser quem toma as decisões. Ela gosta de ser quem lidera.",
+"É importante para esta pessoa que as coisas estejam organizadas e limpas. Ela realmente não gosta de bagunça.",
+"É importante para esta pessoa sempre se comportar adequadamente. Ela quer evitar fazer qualquer coisa que as pessoas diriam que é errada.",
+"Esta pessoa acha melhor fazer as coisas de maneira tradicional. É importante para ela manter os costumes que aprendeu.",
+"É importante para esta pessoa atender às necessidades dos outros. Ela tenta apoiar as pessoas que conhece.",
+"Esta pessoa acredita que todos os povos do mundo deveriam viver em harmonia. Promover a paz entre todos os grupos do mundo é importante para ela.",
+"Ter ideias novas e ser criativa é importante para esta pessoa. Ela gosta de fazer as coisas do seu próprio jeito, de forma original.",
+"Esta pessoa acha importante fazer muitas coisas diferentes na vida. Ela está sempre procurando coisas novas para experimentar.",
+"Esta pessoa quer realmente aproveitar a vida. Divertir-se é muito importante para ela.",
+"Ter muito sucesso é importante para esta pessoa. Ela gosta de impressionar os outros.",
+"É importante para esta pessoa estar no comando e dizer aos outros o que fazer. Ela quer que as pessoas façam o que ela diz.",
+"Ter um governo estável é importante para esta pessoa. Ela se preocupa em que a ordem social seja protegida."
+],
+"vali": {
+"CO": [
+"Conformidade",
+"Conter ações que possam aborrecer ou prejudicar os outros ou quebrar expectativas sociais."
+],
+"TR": [
+"Tradição",
+"Respeito e compromisso com os costumes e as ideias da sua cultura ou religião."
+],
+"BE": [
+"Benevolência",
+"Cuidar do bem-estar das pessoas próximas a você."
+],
+"UN": [
+"Universalismo",
+"Compreensão, tolerância e proteção do bem-estar de todas as pessoas e da natureza."
+],
+"SD": [
+"Autodeterminação",
+"Pensamento e ação independentes: escolher, criar, explorar."
+],
+"ST": [
+"Estimulação",
+"Emoção, novidade e desafio na vida."
+],
+"HE": [
+"Hedonismo",
+"Prazer e aproveitar a vida."
+],
+"AC": [
+"Realização",
+"Sucesso pessoal demonstrando competência."
+],
+"PO": [
+"Poder",
+"Status, controle e influência sobre pessoas e recursos."
+],
+"SE": [
+"Segurança",
+"Segurança, harmonia e estabilidade da sociedade, dos relacionamentos e de si mesmo."
+]
+},
+"scales": {
+"pvq": [
+"Nada parecida comigo",
+"Não se parece comigo",
+"Um pouco parecida comigo",
+"Mais ou menos parecida comigo",
+"Parecida comigo",
+"Muito parecida comigo"
+],
+"mrs": [
+"0 – não se aplica de forma alguma",
+"1",
+"2",
+"3",
+"4",
+"5 – aplica-se totalmente"
+]
+},
+"mbxI": [
+[
+"Aberto/a",
+"Reservado/a"
+],
+[
+"Entusiasmado/a",
+"Sério/a"
+],
+[
+"Agito pela sala toda",
+"Fico calmo/a"
+],
+[
+"Amigável",
+"Distante"
+],
+[
+"Interessado/a em realidades",
+"Interessado/a em possibilidades"
+],
+[
+"Prático/a",
+"Sonhador/a"
+],
+[
+"Literal",
+"Poético/a"
+],
+[
+"Realista",
+"Imaginativo/a"
+],
+[
+"Diria «estas são as coisas que eu fiz»",
+"Diria «estas são as coisas que eu projetei»"
+],
+[
+"Convencional",
+"Alternativo/a"
+],
+[
+"Uso a razão",
+"Uso o instinto"
+],
+[
+"Importo-me se algo é verdadeiro ou falso",
+"Importo-me se algo é bom ou ruim"
+],
+[
+"Científico/a",
+"Artístico/a"
+],
+[
+"Sisudo/a",
+"Sentimental"
+],
+[
+"Busco clareza",
+"Busco harmonia"
+],
+[
+"Programado/a",
+"Espontâneo/a"
+],
+[
+"Sigo o plano",
+"Adapto o plano no caminho"
+],
+[
+"Decido",
+"Chuto"
+],
+[
+"Preciso de certeza",
+"Preciso de flexibilidade"
+],
+[
+"Confiro meu trabalho duas vezes",
+"Espero pelo melhor"
+]
+],
+"mrsI": [
+"Minha família vem antes de tudo na minha vida.",
+"Acho muito importante economizar dinheiro.",
+"Gosto muito de pensar em como certos processos podem estar relacionados.",
+"Mesmo quando cozinho só para mim, eu me dedico totalmente.",
+"Eu me sentiria muito desconfortável se quebrasse um acordo.",
+"Aproveito toda oportunidade para fazer novos contatos.",
+"Acho terrível que haja pessoas em desvantagem.",
+"Gosto de controlar o meu ambiente.",
+"Ordem e limpeza são muito importantes para mim.",
+"Exercitar-me regularmente é essencial para eu me sentir bem no dia a dia.",
+"Criar ordem e estrutura está entre os meus passatempos favoritos.",
+"Sentir que tenho controle sobre a minha vida é fundamental para mim.",
+"Tento constantemente não cometer nenhum erro.",
+"Eu me esforço para adquirir conhecimento e fazer descobertas.",
+"Preciso de uma posição social elevada para ser feliz.",
+"Tento evitar desperdícios.",
+"Meu objetivo de vida mais importante é agir de forma totalmente ética.",
+"Acho importante ser sempre extremamente cuidadoso/a em situações desconhecidas.",
+"Gosto muito de passar meu tempo com outras pessoas.",
+"Tento constantemente evitar todos os riscos possíveis.",
+"Adoro minhas refeições diárias.",
+"Preciso de uma vida familiar harmoniosa para ser feliz.",
+"Gosto quando os outros fazem o que eu digo.",
+"Antes de fazer qualquer coisa, sempre me pergunto se os outros podem me rejeitar.",
+"Fico feliz quando posso fazer parte de uma comunidade.",
+"Acho horrível ser criticado/a por alguém.",
+"Evito basear minhas decisões em outras pessoas.",
+"Meu objetivo de vida mais importante é ter uma vida calma e segura.",
+"Gosto muito de quebrar a cabeça com questões complexas.",
+"Penso muitas vezes no que posso fazer para tornar o mundo um pouco mais justo.",
+"A boa forma física é um dos meus objetivos de vida mais importantes.",
+"Gosto quando os outros me admiram.",
+"É muito importante para mim defender os outros.",
+"Adoro ser a pessoa do grupo que toma as decisões.",
+"Gosto de ficar fisicamente exausto/a e gastar toda a minha energia.",
+"Acho horrível quando as pessoas tentam influenciar as minhas ações.",
+"É ótimo sentir que minha família conta comigo.",
+"Tento melhorar minha posição social.",
+"Eu me esforço muito para usar meus recursos com moderação.",
+"É muito importante para mim agir com senso de dever.",
+"Boa comida é muito importante para mim.",
+"Sempre coloco as coisas de volta no lugar."
+]
 }

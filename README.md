@@ -154,3 +154,10 @@ Not a clinical or diagnostic tool.
 - Everything added since v2.9 (likely/certain tiers, comparison questions for motivation colours and interests, narrated single-test reports, values test, 16mrs motive test with follow-up, more Big Five / type / interest follow-up questions, probabilistic cross-method verdicts) is now available in French, German, Spanish, Italian, Portuguese, Russian, Chinese, Indonesian, Swahili, Arabic and Hindi (`i18n/xx8.js`, generated from `tests/translations/xx.json` by `tests/translations/gen.js`, which checks completeness and placeholders).
 - Item translations were made for this app and are **not psychometrically validated**, which is stated in each test's source note. German keeps the validated original 16mrs items.
 - Fix (English): the leader sentence for types now reads "As a leader: …" (it was ungrammatical for half the types).
+
+### v2.20.0 – re-evaluate existing results after an update (all 12 languages)
+- When a new version is installed and a person has results from an earlier version, the home page offers: "New version …: re-evaluate your results with the methods and settings of this version?" (**Re-evaluate now** / **Not now**). "Not now" hides the offer until the next version. The profile page (Me) has a permanent **Re-evaluate results** card.
+- Re-evaluation recalculates every stored result from the saved answers with the current scoring, certainty and follow-up methods. Answers are never changed; nothing has to be answered again.
+- A summary shows what changed (each main result "before → after"), how many results are now certain / likely / open, and what is newly available for more certainty (new tests, follow-up questions, the validated motive test for results from the earlier motive version, whose answers cannot be converted).
+- **Undo** restores the previous scores exactly; tests taken after the re-evaluation are kept.
+- New results are stamped with the version that evaluated them, so the offer only appears for older data.
