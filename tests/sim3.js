@@ -1,6 +1,6 @@
 // Certainty calibration (v2.9): are results the app states as ≥99 % certain really right ≥99 % of the time?
 // Realistic population (IPIP norms), full adaptive procedure using the app's own refine0()/nextAd().
-(opts)=>{const P=window.__PC;const {B5K,MBK,DIM,CK,GRK,MOK,T,itemKey,score,refine0,nextAd,B5X,MBX,MBFLIP,GRP,RIP,MOXK}=P;
+(opts)=>{const P=window.__PC;const {B5K,MBK,DIM,CK,GRK,MOK,T,itemKey,score,refine0,nextAd,B5X,MBX,MBFLIP,GRP,RIP,MOXK,MOT2}=P;
 const N=opts.n||800;let s=(opts.seed||11)>>>0;const rnd=()=>{s+=0x6D2B79F5;let t=s;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296};
 const nrm=()=>{let u=0;while(!u)u=rnd();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*rnd())};const gum=()=>-Math.log(-Math.log(rnd()||1e-9));const clip=x=>Math.max(1,Math.min(5,Math.round(x)));
 const NORM={E:[3.03,.92,.89],A:[3.87,.71,.83],C:[3.37,.73,.81],N:[3.08,.86,.87],O:[3.91,.62,.80]};
@@ -21,7 +21,7 @@ for(let i=0;i<N;i++){const z={};for(const k of 'OCEAN')z[k]=nrm();
  const gen=(lat,n,id)=>[...Array(n)].map((_,j)=>clip(3+.9*lat[itemKey(id,j)]+.85*nrm()+acq));
  const R=[];const add=(test,ans,base)=>{const r={id:test+i,test,ts:1,ans,scores:score(test,ans)};if(base)r.base=base;R.push(r);return r};
  const b5=add('big5',B5K.map(([k,sg])=>lik(k,sg)));const mbt=add('mbti',MBK.map(([l0])=>{const d=DIM[l0];return mbi(d,l0===d[0])}));const col=add('colour',[...Array(20)].map(fr));
- const g=add('graves',gen(gr,T.graves.n,'graves')),ria=add('riasec',gen(ri,T.riasec.n,'riasec')),mot=add('motive',gen(mo,T.motive.n,'motive'));
+ const g=add('graves',gen(gr,T.graves.n,'graves')),ria=add('riasec',gen(ri,T.riasec.n,'riasec')),mot=opts.mv2?(()=>{const a=MOT2.map(([k])=>Math.max(0,Math.min(5,Math.round(2.5+1.1*mo[k]+1.0*nrm()+acq)))+1);const r={id:'motive'+i,test:'motive',ts:1,ans:a,mv:2,scores:score('motive2',a)};R.push(r);return r})():add('motive',gen(mo,64,'motive'));
  const u={results:R};
  const evalB5=(key)=>{const B=refine0(u,b5);for(const k of 'OCEAN'){const p=B.post[k],tr=tb(z[k]);st[key].tot++;if(p.cert){st[key].claims++;if(p.cert===tr)st[key].right++}const a=ord.indexOf(p.rng[0]),b=ord.indexOf(p.rng[1]);if(ord.indexOf(tr)>=a&&ord.indexOf(tr)<=b)st[key].rngRight++}};
  const evalMB=(key)=>{const J=refine0(u,mbt);for(const d of ['EI','SN','TF','JP']){st[key].tot++;if(J.post[d].cert){st[key].claims++;if((J.type[['EI','SN','TF','JP'].indexOf(d)]===d[0])===(mb[d]>=0))st[key].right++}}};
