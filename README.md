@@ -82,3 +82,10 @@ Not a clinical or diagnostic tool.
 
 ### v2.9.1 – downloads inside the Claude viewer
 - Word report, HTML report, text and backup files can now be saved when the app is opened on its claude.ai page (the viewer asks you to confirm each save). The GitHub-hosted and installed app keep the normal download.
+
+### v2.9.2 – report review: gaps and inconsistencies fixed
+- **Lead-in sentences** such as "Where effort is most likely to pay off for you:" are now followed directly by their text; the chart comes after it (previously the colon led into a chart, and the growth chapter repeated itself).
+- **Uncertain results are no longer stated as fact anywhere:** the type portrait adds a tendency note when letters are uncertain; motivation colour, colour/DISC style, RIASEC and motives show the alternatives; "clearest Big Five features" lists only settled traits; the cross-method chapter only reports contradictions when both sides are clear, and no longer claims agreement when unclear results were left out.
+- **Certainty table:** uncertain type letters show both options ("T or F"), uncertain motives show "between average and high", and the total of borderline results is given once.
+- **Corrections:** motive test text now says four statements per desire (was three); the Big Five note names the right source of extra answers (follow-up questions or aspects test); Growth note says 18 challenges in 6 levels; the occupations heading is no longer duplicated; colour labels give the DISC letter for both alternatives; the priority chart shows the same numbers as the list.
+- **Language consistency:** German now uses "du" throughout, Chinese 你 throughout, and Portuguese the Brazilian variant throughout; English uses "average" consistently for the middle band.

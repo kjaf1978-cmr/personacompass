@@ -88,7 +88,7 @@ textarea{min-height:120px}
 <script src="i18n/en.js"></script><script src="i18n/en2.js"></script><script src="i18n/en3.js"></script><script src="i18n/en4.js"></script><script src="i18n/en5.js"></script><script src="i18n/en6.js"></script><script src="i18n/fr.js"></script><script src="i18n/fr2.js"></script><script src="i18n/fr3.js"></script><script src="i18n/fr4.js"></script><script src="i18n/fr5.js"></script><script src="i18n/fr6.js"></script><script src="i18n/de.js"></script><script src="i18n/de2.js"></script><script src="i18n/de3.js"></script><script src="i18n/de4.js"></script><script src="i18n/de5.js"></script><script src="i18n/de6.js"></script><script src="i18n/zh.js"></script><script src="i18n/zh2.js"></script><script src="i18n/zh3.js"></script><script src="i18n/zh4.js"></script><script src="i18n/zh5.js"></script><script src="i18n/zh6.js"></script><script src="i18n/es.js"></script><script src="i18n/es2.js"></script><script src="i18n/es3.js"></script><script src="i18n/es4.js"></script><script src="i18n/es5.js"></script><script src="i18n/es6.js"></script><script src="i18n/it.js"></script><script src="i18n/it2.js"></script><script src="i18n/it3.js"></script><script src="i18n/it4.js"></script><script src="i18n/it5.js"></script><script src="i18n/it6.js"></script><script src="i18n/sw.js"></script><script src="i18n/sw2.js"></script><script src="i18n/sw3.js"></script><script src="i18n/sw4.js"></script><script src="i18n/sw5.js"></script><script src="i18n/sw6.js"></script><script src="i18n/ar.js"></script><script src="i18n/ar2.js"></script><script src="i18n/ar3.js"></script><script src="i18n/ar4.js"></script><script src="i18n/ar5.js"></script><script src="i18n/ar6.js"></script><script src="i18n/ru.js"></script><script src="i18n/ru2.js"></script><script src="i18n/ru3.js"></script><script src="i18n/ru4.js"></script><script src="i18n/ru5.js"></script><script src="i18n/ru6.js"></script><script src="i18n/pt.js"></script><script src="i18n/pt2.js"></script><script src="i18n/pt3.js"></script><script src="i18n/pt4.js"></script><script src="i18n/pt5.js"></script><script src="i18n/pt6.js"></script><script src="i18n/id.js"></script><script src="i18n/id2.js"></script><script src="i18n/id3.js"></script><script src="i18n/id4.js"></script><script src="i18n/id5.js"></script><script src="i18n/id6.js"></script><script src="i18n/hi.js"></script><script src="i18n/hi2.js"></script><script src="i18n/hi3.js"></script><script src="i18n/hi4.js"></script><script src="i18n/hi5.js"></script><script src="i18n/hi6.js"></script>
 <script>
 {
-const VERSION='2.9.1',KEY='personacompass.v1';
+const VERSION='2.9.2',KEY='personacompass.v1';
 let DB={users:[],cur:null,lang:null};
 try{const s=localStorage.getItem(KEY);if(s){const d=JSON.parse(s);if(d&&Array.isArray(d.users))DB=d}}catch(e){}
 const LANGS=['en','fr','de','zh','es','it','pt','id','sw','ar','ru','hi'];
@@ -141,7 +141,7 @@ T.b5x={kind:'lik',n:40,scale:'lik',min:4,stars:3,ad:'big5'};T.mbx={kind:'bip',n:
    within-person interest profile with the occupation code (letter weights 3-2-1). */
 const OCC=[['dev','ICR'],['data','ICR'],['netadmin','CIR'],['itsupport','RCI'],['civileng','RIC'],['mecheng','RIC'],['enveng','IRC'],['electronics','RIC'],['solar','RIC'],['electrician','RCI'],['mechanic','RCI'],['plumber','RCI'],['carpenter','RCI'],['sitemgr','ERC'],['farmer','REC'],['baker','RCE'],['chef','ERA'],['tailor','RAC'],['pilot','RIC'],['police','RSE'],['firefighter','RSE'],['doctor','ISR'],['dentist','IRS'],['nurse','SIC'],['midwife','SIR'],['pharmacist','ICS'],['physio','SIR'],['psychologist','ISA'],['biologist','IRA'],['chemist','IRC'],['labtech','IRC'],['vet','IRS'],['economist','ICE'],['teacher','SAE'],['earlyteacher','SAC'],['socialworker','SIE'],['counsellor','SAI'],['trainer','SEA'],['ngo','SEC'],['customer','SCE'],['hr','ECS'],['sales','ECS'],['entrepreneur','ECA'],['marketing','EAC'],['projectmgr','ECI'],['lawyer','EIS'],['hotelmgr','ECS'],['eventmgr','EAS'],['accountant','CEI'],['finanalyst','CIE'],['banker','CES'],['admin','CES'],['logistics','CER'],['quality','CRI'],['librarian','CSA'],['architect','AIR'],['graphic','AER'],['ux','AIE'],['journalist','AEI'],['musician','AES'],['photographer','ARE'],['translator','ASC'],['hairdresser','ASR']];
 function careerMatches(R){if(!R)return [];const rel=relScores(R,[...'RIASEC']);return OCC.map(([k,c])=>({k,c,p:Math.round((3*rel[c[0]]+2*rel[c[1]]+rel[c[2]])/6)})).sort((a,b)=>b.p-a.p)}
-function careersHTML(R,n=10){const M=careerMatches(R);if(!M.length||!L.occ)return '';const row=m=>({k:'oc'+m.k,l:(L.occ[m.k]||m.k)+' ('+m.c+')',v:m.p,c:'var(--band)'});return `<h3>${t('careersT')}</h3>${bars(M.slice(0,n).map(row))}<details><summary>${t('careersAll')}</summary>${bars(M.slice(n).map(row))}</details><p class="mut">${t('careersNote')}</p>`}const ORDER=['big5','aspects','mbti','colour','graves','motive','riasec'],CORE=['big5','mbti','colour','graves','motive','riasec'];
+function careersHTML(R,n=10,head=true){const M=careerMatches(R);if(!M.length||!L.occ)return '';const row=m=>({k:'oc'+m.k,l:(L.occ[m.k]||m.k)+' ('+m.c+')',v:m.p,c:'var(--band)'});return `${head?`<h3>${t('careersT')}</h3>`:''}${bars(M.slice(0,n).map(row))}<details><summary>${t('careersAll')}</summary>${bars(M.slice(n).map(row))}</details><p class="mut">${t('careersNote')}</p>`}const ORDER=['big5','aspects','mbti','colour','graves','motive','riasec'],CORE=['big5','mbti','colour','graves','motive','riasec'];
 const TN=id=>L.tests[id].name;
 function itemText(id,i){if(id==='big5')return L.b5items[i];if(id==='b5x')return L.b5x[i];if(id==='aspects'){const [k,j]=ASP[i];return L.asp[k].items[j]}if(id==='graves'){const [k,j]=GRV[i];return L.graves[k][j]}if(id==='motive'){const [k,j]=MOT[i];return L.motive[k][j]}if(id==='riasec'){const [k,j]=RIA[i];return L.riasec[k][j]}return ''}
 const itemKey=(id,i)=>id==='graves'?GRV[i][0]:id==='motive'?MOT[i][0]:RIA[i][0];
@@ -200,7 +200,7 @@ function refineScores(u,r){if(!r||!u)return r?.scores;const dep=x=>latestRaw(u,x
 function refine0(u,r){const s=r.scores;
  if(r.test==='big5'){if(!s.m)return s;const X=latestRaw(u,'b5x'),ap=latestRaw(u,'aspects'),o={...s,post:{},refined:false,extra:0};
   for(const k of 'OCEAN'){let sm=s.m[k]*s.n[k],n=s.n[k];if(X&&X.base===r.id&&X.scores.n[k]){sm+=X.scores.m[k]*X.scores.n[k];n+=X.scores.n[k];o.extra+=X.scores.n[k];o.refined=true}
-   if(ap&&Math.abs((ap.ts||0)-(r.ts||0))<=365*864e5){const ks=Object.keys(ASPD).filter(x=>ASPD[x]===k);const za=ks.reduce((a,x)=>a+zP(ap.scores[x]),0)/ks.length;sm+=(B5N[k][0]+B5N[k][1]*za*.92)*6.8;n+=6.8;o.refined=true}
+   if(ap&&Math.abs((ap.ts||0)-(r.ts||0))<=365*864e5){const ks=Object.keys(ASPD).filter(x=>ASPD[x]===k);const za=ks.reduce((a,x)=>a+zP(ap.scores[x]),0)/ks.length;sm+=(B5N[k][0]+B5N[k][1]*za*.92)*6.8;n+=6.8;o.refined=true;o.fromAsp=true}
    const P=b5Posterior(k,sm/n,n);o[k]=P.pct;o.post[k]=P}return o}
  if(r.test==='aspects'){if(!s.raw)return s;const o={...s,post:{}};for(const k in ASPK){const n=B5N[ASPD[k]];/* 4-item aspect scale, α ≈ .70 → equivalent 10-item α .854, SD .906·σ4 */o.post[k]=b5Posterior(k,1+s.raw[k]/100*4,4,[n[0],n[1]*1.12*.906,.854])}return o}
  if(r.test==='mbti'){if(!s.pts)return s;const X=latestRaw(u,'mbx'),Bp=refineScores(u,latestRaw(u,'big5')),o={...s,post:{},itemType:s.type};let ty='',code='',tp=1;
@@ -313,6 +313,8 @@ const pp=x=>Math.round(x*100);
 const typeLbl=(J,B)=>J&&J.post&&L.ui.certAny?(J.code===J.type?J.type+(J.atCert?J.at:''):J.code):typeOf(J,B)+atOf(B);
 const colLbl=C=>C&&C.post&&L.ui.orAlt?(C.post.cert?L.col[C.pri].n:t('orAlt',{a:L.col[C.pri].n,b:L.col[C.post.alt].n})):L.col[C.pri].n;
 const topLbl=(S,names)=>S&&S.post&&L.ui.orAlt?(S.post.pos[0]>=CERT?names(S.post.order[0]):t('orAlt',{a:names(S.post.order[0]),b:names(S.post.order[1])})):names(S.post?S.post.order[0]:S.pri);
+const grv=G=>{const o=G.post&&G.post.order?G.post.order:[G.pri,G.sec],a=o[0],cert=!G.post||!L.ui.orAlt||G.post.pos[0]>=CERT,alt=cert?null:o[1],s=o.find(k=>k!==a&&k!==alt)||G.sec,n=k=>L.gri[k].n,tt=k=>L.gri[k].t;return {a,alt,s,cert,n:cert?n(a):t('orAlt',{a:n(a),b:n(alt)}),t:cert?tt(a):t('orAlt',{a:tt(a),b:tt(alt)})}};
+const colD=C=>{const p=C.pri,cert=!C.post||!L.ui.orAlt||C.post.cert,alt=cert?null:C.post.alt,ord=C.post&&C.post.P?[...CK].sort((x,y)=>C.post.P[y]-C.post.P[x]):[C.pri,C.sec],s=(C.sec!==alt?C.sec:ord.find(k=>k!==p&&k!==alt))||C.sec;return {p:cert?L.col[p].n:t('orAlt',{a:L.col[p].n,b:L.col[alt].n}),d:cert?L.col[p].d:L.col[p].d+' / '+L.col[alt].d,s}};
 const strongMot=M=>{const ks=Object.keys(MOK),Mr=relScores(M,ks),hi=ks.filter(k=>Mr[k]>=67).sort((a,b)=>Mr[b]-Mr[a]);if(!M.post)return {sure:hi,prob:[]};return {sure:hi.filter(k=>M.post.above[k]>=CERT),prob:hi.filter(k=>M.post.above[k]<CERT)}};
 /* ---------- SYNTHESIS ---------- */
 function synth(u){const B=latest(u,'big5')?.scores,J=latest(u,'mbti')?.scores,C=latest(u,'colour')?.scores,G=latest(u,'graves')?.scores,M=latest(u,'motive')?.scores,R=latest(u,'riasec')?.scores;const Y=L.syn;
@@ -325,10 +327,10 @@ function synth(u){const B=latest(u,'big5')?.scores,J=latest(u,'mbti')?.scores,C=
   if(b('A')==='hi'){add('en',Y.aHi_en,sb);add('tr',Y.aHi_tr,sb)}if(b('A')==='lo'){add('en',Y.aLo_en,sb);add('dr',Y.aLo_dr,sb)}
   if(b('N')==='hi'){add('tr',Y.nHi_tr,sb);add('en',Y.nHi_en,sb)}if(b('N')==='lo')add('en',Y.nLo_en,sb)}
  if(J){const T2=typeOf(J,B),ty=L.types[T2];S.sum.push(sub(Y.sumMB,{t:typeLbl(J,B),n:ty[0],d:ty[1]})+(J.post&&J.code!==J.type&&L.ui.typeMost?' '+t('typeMost',{t:J.type,p:pp(J.tp)}):''));if(J.JP>=60)add('tr',Y.jJ_tr,Y.srcMB);if(J.JP<=40)add('dr',Y.jP_dr,Y.srcMB)}
- if(C){const p=L.col[C.pri];S.sum.push(sub(Y.sumCol,{p:colLbl(C),d:p.d,s:L.col[C.sec].n,c:p.core}));add('en',p.en,Y.srcCol);add('dr',p.dr,Y.srcCol);add('tr',p.tr,Y.srcCol)}
- if(G){const p=L.gri[G.pri],q=L.gri[G.sec];S.sum.push(sub(Y.sumGr,{p:topLbl(G,k=>L.gri[k].n),t:p.t,s:q.n,st:q.t,c:p.core}));add('en',p.en,Y.srcGr);add('dr',p.dr,Y.srcGr)}
+ if(C){const p=L.col[C.pri],cd=colD(C);S.sum.push(sub(Y.sumCol,{p:cd.p,d:cd.d,s:L.col[cd.s].n,c:p.core}));add('en',p.en,Y.srcCol);add('dr',p.dr,Y.srcCol);add('tr',p.tr,Y.srcCol)}
+ if(G){const g=grv(G),p=L.gri[g.a],q=L.gri[g.s];S.sum.push(sub(Y.sumGr,{p:g.n,t:g.t,s:q.n,st:q.t,c:p.core}));add('en',p.en,Y.srcGr);add('dr',p.dr,Y.srcGr)}
  if(M){const ks=Object.keys(MOK),Mr=relScores(M,ks),hi=ks.filter(k=>Mr[k]>=67).sort((a,b)=>Mr[b]-Mr[a]),lo=ks.filter(k=>Mr[k]<=33);
-  {const sm=strongMot(M);if(sm.sure.length)S.sum.push(sub(Y.sumMot,{x:sm.sure.slice(0,4).map(k=>L.moti[k][0]).join(', ')}));if(sm.prob.length&&L.ui.motProb)S.sum.push(t('motProb',{x:sm.prob.slice(0,4).map(k=>L.moti[k][0]).join(', ')}))}hi.slice(0,5).forEach(k=>{add('en',L.moti[k][1],Y.srcMot);add('tr',L.moti[k][2],Y.srcMot)});lo.slice(0,3).forEach(k=>add('dr',sub(Y.motLo,{x:L.moti[k][0]}),Y.srcMot))}
+  {const sm=strongMot(M);if(sm.sure.length)S.sum.push(sub(Y.sumMot,{x:sm.sure.slice(0,4).map(k=>L.moti[k][0]).join(', ')}));if(sm.prob.length&&L.ui.motProb)S.sum.push(t(sm.sure.length||!L.ui.motProb0?'motProb':'motProb0',{x:sm.prob.slice(0,4).map(k=>L.moti[k][0]).join(', ')}))}hi.slice(0,5).forEach(k=>{add('en',L.moti[k][1],Y.srcMot);add('tr',L.moti[k][2],Y.srcMot)});lo.slice(0,3).forEach(k=>add('dr',sub(Y.motLo,{x:L.moti[k][0]}),Y.srcMot))}
  if(R)S.sum.push(sub(Y.sumRia,{c:R.code,x:R.code.split('').map(k=>L.riai[k][0]).join(', ')})+(R.post&&L.ui.riaCert?' '+t('riaCert',{a:pp(R.post.pos[0]),b:pp(R.post.pos[1]),c:pp(R.post.pos[2])}):''));
  S.cons=agreement(B,J,C,M).filter(x=>x.a.length>1).map(x=>({...x,n:x.n,msg:x.cat==='ok'?Y.consOk:x.cat==='part'?Y.consPart:Y.consMix}));
  return S}
@@ -353,7 +355,7 @@ function typeChart(J,B){const W=640,rh=50,H=4*rh+16,xm=W/2,half=150;const dims=[
  return `<svg viewBox="0 0 ${W} ${H}" role="img" dir="ltr" style="color:var(--ink);width:100%;height:auto">${g}</svg>`}
 /* Horizontal coloured bars (0–100) for value / motive / interest profiles */
 function colBars(rows){const W=640,rh=34,H=rows.length*rh+10,x0=Math.min(230,Math.max(110,Math.max(...rows.map(r=>String(r.l).length))*7.8+14)),x1=W-46,X=v=>x0+(x1-x0)*v/100;let g='';
- rows.forEach((r,i)=>{const y=6+i*rh+rh/2;g+=`<text x="${x0-10}" y="${y+5}" text-anchor="end" style="font-size:14px">${esc(r.l)}</text><rect x="${x0}" y="${y-8}" width="${x1-x0}" height="16" rx="4" fill="currentColor" fill-opacity=".07"/><rect x="${x0}" y="${y-8}" width="${Math.max(3,X(r.v)-x0)}" height="16" rx="4" fill="${r.c}"/><text x="${x1+8}" y="${y+5}" style="font-size:14px;font-weight:700">${r.v}</text>`});
+ rows.forEach((r,i)=>{const y=6+i*rh+rh/2;g+=`<text x="${x0-10}" y="${y+5}" text-anchor="end" style="font-size:14px">${esc(r.l)}</text><rect x="${x0}" y="${y-8}" width="${x1-x0}" height="16" rx="4" fill="currentColor" fill-opacity=".07"/><rect x="${x0}" y="${y-8}" width="${Math.max(3,X(r.v)-x0)}" height="16" rx="4" fill="${r.c}"/><text x="${x1+8}" y="${y+5}" style="font-size:14px;font-weight:700">${r.t!=null?r.t:r.v}</text>`});
  return `<svg viewBox="0 0 ${W} ${H}" role="img" dir="ltr" style="color:var(--ink);width:100%;height:auto">${g}</svg>`}
 function portraitFigs(u){const B=latest(u,'big5')?.scores,J=latest(u,'mbti')?.scores,C=latest(u,'colour')?.scores,G=latest(u,'graves')?.scores,M=latest(u,'motive')?.scores,Ri=latest(u,'riasec')?.scores,F={};const X=L.ui;
  if(B)F.intro=fig(pctChart([...'OCEAN'].map(k=>({l:L.b5i[k].s,v:B[k],c:`var(--${k})`,ci:pctCI(B[k],B5N[k][2])}))),X.chB5);
@@ -363,20 +365,20 @@ function portraitFigs(u){const B=latest(u,'big5')?.scores,J=latest(u,'mbti')?.sc
  {let d='';if(G){const ks=Object.keys(GRK).sort((a,b)=>G[b]-G[a]);d+=fig(colBars(ks.map(k=>({l:L.gri[k].n+' · '+L.gri[k].t,v:G[k],c:GRC[k]}))),X.chGr)}
   if(M){const ks=Object.keys(MOK),Mr=relScores(M,ks),o=ks.sort((a,b)=>Mr[b]-Mr[a]),sel=[...o.slice(0,5),...o.slice(-3)];d+=fig(colBars(sel.map((k,i)=>({l:L.moti[k][0],v:Mr[k],c:i<5?'var(--ok)':'var(--mut)'}))),X.chMot)}if(d)F.drive=d}
  if(B){const ap=latest(u,'aspects')?.scores;if(ap)F.press=fig(pctChart(['VOL','WIT'].map(k=>({l:L.asp[k].n,v:ap[k],c:'var(--N)',ci:pctCI(ap[k],.70)}))),X.chN)}
- {const pr=priorities(u).slice(0,5);if(pr.length&&B)F.next=fig(colBars(pr.map((q,i)=>({l:L.quests[q.k].n,v:Math.min(100,q.p),c:i===0?'var(--acc)':'var(--band)'}))),X.chPrio)}
+ {const pr=priorities(u).slice(0,5);if(pr.length&&B)F.next=fig(colBars(pr.map((q,i)=>({l:L.quests[q.k].n,v:Math.min(100,q.p/Math.max(100,pr[0].p)*100),t:Math.round(q.p),c:i===0?'var(--acc)':'var(--band)'}))),X.chPrio)}
  return F}
 /* ---------- PERSONAL PORTRAIT (narrative) ---------- */
 const lj=a=>{a=a.filter(Boolean);try{return new Intl.ListFormat(LG,{type:'conjunction'}).format(a)}catch(e){return a.join(', ')}};
 function b5Paras(B,A,N2){const N=L.nar,out={};const AP={O:['INTL','AEST'],C:['INDU','ORDL'],E:['ENTH','ASSR'],A:['COMP','POL'],N:['VOL','WIT']};
- for(const k of 'OCEAN'){const po=B.post&&B.post[k],N3=L.nar3;const ps=[(N2?sub(N2.pctLead,{t:L.b5i[k].n,p:B[k]})+' ':'')+(po&&!po.cert&&N3?sub(N3.hedge,{r:bandLbl(po)})+' ':'')+N.b5[k][band(B[k])]];if(A){const [x,y]=AP[k];if(A[x]-A[y]>=15)ps.push(N.asp[k][0]);else if(A[y]-A[x]>=15)ps.push(N.asp[k][1])}out[k]=ps.join(' ')}return out}
+ for(const k of 'OCEAN'){const po=B.post&&B.post[k],N3=L.nar3;const ps=[(N2?sub(N2.pctLead,{t:L.b5i[k].n,p:B[k]})+' ':'')+(po&&!po.cert&&N3?((po.rng[0]==='lo'&&po.rng[1]==='hi'&&L.ui.hedgeAny)?t('hedgeAny'):sub(N3.hedge,{r:bandLbl(po)}))+' ':'')+N.b5[k][band(B[k])]];if(A){const [x,y]=AP[k];if(A[x]-A[y]>=15)ps.push(N.asp[k][0]);else if(A[y]-A[x]>=15)ps.push(N.asp[k][1])}out[k]=ps.join(' ')}return out}
 function portrait(u){const N=L.nar;if(!N)return [];const B=latest(u,'big5')?.scores,A=latest(u,'aspects')?.scores,J=latest(u,'mbti')?.scores,C=latest(u,'colour')?.scores,G=latest(u,'graves')?.scores,M=latest(u,'motive')?.scores,Ri=latest(u,'riasec')?.scores;
  const ch={intro:[],think:[],people:[],work:[],drive:[],press:[],fit:[],next:[]};const N2=L.nar2;const bp=B?b5Paras(B,A,N2):null;
  let W=null;if(C){const k0=wheelKey(C);if(k0){const k=k0==='BAL'?(ADJ[C.pri+C.sec]||C.pri):k0;W=L.wt[k]}}
  // intro
  if(W){ch.intro.push(sub(N.introCol,{w:W.n,tag:W.tag})+' '+W.over)}
- if(J){const T2=typeOf(J,B),ty=L.types[T2];ch.intro.push(sub(N.introMB,{nick:ty[0],ty:T2+atOf(B),d:ty[1]}));if(N2){if(T2!==J.type)ch.intro.push(sub(N2.typeComb,{t:T2,o:J.type}));if(B&&b5Type(B)!==T2)ch.intro.push(sub(N2.typeDiff,{t:b5Type(B)+atOf(B)}))}}
- if(G)ch.intro.push(sub(N.introGr,{t:L.gri[G.pri].t,p:L.gri[G.pri].n,t2:L.gri[G.sec].t}));
- if(B){const f=[...'OCEAN'].filter(k=>band(B[k])!=='mid').map(k=>N.b5w[k][band(B[k])]);ch.intro.push(f.length?sub(N.introB5,{x:lj(f)}):N.introB5mid)}
+ if(J){const T2=typeOf(J,B),ty=L.types[T2];ch.intro.push(sub(N.introMB,{nick:ty[0],ty:T2+atOf(B),d:ty[1]}));if(J.code&&J.code!==J.type&&L.ui.typeTend)ch.intro.push(t('typeTend',{p:pp(J.tp),c:J.code}));if(N2){if(T2!==J.type)ch.intro.push(sub(N2.typeComb,{t:T2,o:J.type}));if(B&&b5Type(B)!==T2)ch.intro.push(sub(N2.typeDiff,{t:b5Type(B)+atOf(B)}))}}
+ if(G){const g=grv(G);ch.intro.push(sub(N.introGr,{t:g.t,p:g.n,t2:L.gri[g.s].t}))}
+ if(B){const sure=k=>!B.post||!!B.post[k].cert,f=[...'OCEAN'].filter(k=>band(B[k])!=='mid'&&sure(k)).map(k=>N.b5w[k][band(B[k])]);if(f.length)ch.intro.push(sub(N.introB5,{x:lj(f)}));else if([...'OCEAN'].every(k=>band(B[k])==='mid'&&sure(k)))ch.intro.push(N.introB5mid)}
  // think
  if(bp)ch.think.push(bp.O);
  if(J){const sl=['EI','SN','TF','JP'].filter(dm=>Math.abs(J[dm]-50)<=6);if(sl.length)ch.intro.push(t('mbSlight',{x:sl.map(dm=>dm[0]+'/'+dm[1]).join(', ')}))}
@@ -389,7 +391,7 @@ function portrait(u){const N=L.nar;if(!N)return [];const B=latest(u,'big5')?.sco
  if(J&&(J.JP>=60||J.JP<=40))ch.work.push(N.jp[J.JP>=60?'J':'P']);
  if(Ri){const c=Ri.code;ch.work.push(sub(N.ria,{c,a1:L.riai[c[0]][1],a2:L.riai[c[1]][1],j:L.riai[c[0]][2]}));if(L.occ&&L.ui.careerPortrait)ch.work.push(t('careerPortrait',{x:lj(careerMatches(Ri).slice(0,5).map(m=>L.occ[m.k]))}))}
  // drive
- if(G){const p=L.gri[G.pri],q=L.gri[G.sec];ch.drive.push(sub(N.gr,{p:p.n,t:p.t,core:p.core,en:p.en,dr:p.dr}));ch.drive.push(sub(N.grSec,{p:q.n,t:q.t,core:q.core}))}
+ if(G){const g=grv(G),p=L.gri[g.a],q=L.gri[g.s];ch.drive.push(sub(N.gr,{p:g.n,t:g.t,core:p.core,en:p.en,dr:p.dr}));ch.drive.push(sub(N.grSec,{p:q.n,t:q.t,core:q.core}))}
  if(M){const ks=Object.keys(MOK),Mr=relScores(M,ks),sm=strongMot(M),hi=sm.sure.slice(0,4),lo=ks.filter(k=>Mr[k]<=33).sort((a,b)=>Mr[a]-Mr[b]).slice(0,3);
   if(hi.length)ch.drive.push(sub(N.motHi,{x:lj(hi.map(k=>L.moti[k][0])),y:hi.map(k=>L.moti[k][1]).join('; ')}));if(lo.length)ch.drive.push(sub(N.motLo,{x:lj(lo.map(k=>L.moti[k][0]))}))}
  if(!G&&!M){const S=synth(u);if(S.en.length)ch.drive.push(sub(N.enTxt,{x:S.en.slice(0,4).map(x=>x.t).join('; ')}));if(S.dr.length)ch.drive.push(sub(N.drTxt,{x:S.dr.slice(0,4).map(x=>x.t).join('; ')}))}
@@ -398,19 +400,21 @@ function portrait(u){const N=L.nar;if(!N)return [];const B=latest(u,'big5')?.sco
  if(W&&W.press)ch.press.push(W.press);
  if(J){const st=stack(typeOf(J,B));ch.press.push(sub(N.inf,{f:L.fn[st[3]][0]}))}
  // fit
- const F=N.fit,fit=[];if(B&&C){const e=band(B.E),cn=L.col[C.pri].n;if(e==='hi'&&'GB'.includes(C.pri))fit.push(sub(F.eHiCalm,{c:cn}));if(e==='lo'&&'RY'.includes(C.pri))fit.push(sub(F.eLoLoud,{c:cn}));
-  if(band(B.A)==='hi'&&C.pri==='R')fit.push(F.aRed);if(band(B.A)==='lo'&&'YG'.includes(C.pri))fit.push(F.aLoWarm)}
- if(B&&J){const e=band(B.E);if((J.EI>=55&&e==='lo')||(J.EI<=45&&e==='hi'))fit.push(F.mbEI);if(band(B.C)==='hi'&&J.JP<=45)fit.push(F.cP);if(band(B.C)==='lo'&&J.JP>=55)fit.push(F.cJ);if(band(B.O)==='hi'&&J.SN>=55)fit.push(F.oS);if(band(B.O)==='lo'&&J.SN<=45)fit.push(F.oN)}
- if(C&&J){const cn=L.col[C.pri].n;if('RY'.includes(C.pri)&&J.EI<=45)fit.push(sub(F.colEx,{c:cn}));if('GB'.includes(C.pri)&&J.EI>=55)fit.push(sub(F.colIn,{c:cn}));if('YG'.includes(C.pri)&&J.TF>=60)fit.push(sub(F.colT,{c:cn}));if('RB'.includes(C.pri)&&J.TF<=40)fit.push(sub(F.colF,{c:cn}))}
- const nm=[B,J,C,G,M,Ri].filter(Boolean).length;if(nm>=2){ch.fit.push(N.fitIntro);ch.fit.push(...(fit.length?fit:[N.fitAgree]))}
+ const fitL=strict=>{ const bOK=(k,b)=>!!B&&band(B[k])===b&&(!strict||!B.post||B.post[k].P[b]>=.8),jOK=(d,i)=>!!J&&(!strict||!J.post||(i?1-J.post[d].p1:J.post[d].p1)>=.9),cOK=!!C&&(!strict||!C.post||C.post.pmax>=.8);
+ const F=N.fit,fit=[];if(B&&C&&cOK){const cn=L.col[C.pri].n;if(bOK('E','hi')&&'GB'.includes(C.pri))fit.push(sub(F.eHiCalm,{c:cn}));if(bOK('E','lo')&&'RY'.includes(C.pri))fit.push(sub(F.eLoLoud,{c:cn}));
+  if(bOK('A','hi')&&C.pri==='R')fit.push(F.aRed);if(bOK('A','lo')&&'YG'.includes(C.pri))fit.push(F.aLoWarm)}
+ if(B&&J){if((J.EI>=55&&jOK('EI',0)&&bOK('E','lo'))||(J.EI<=45&&jOK('EI',1)&&bOK('E','hi')))fit.push(F.mbEI);if(bOK('C','hi')&&J.JP<=45&&jOK('JP',1))fit.push(F.cP);if(bOK('C','lo')&&J.JP>=55&&jOK('JP',0))fit.push(F.cJ);if(bOK('O','hi')&&J.SN>=55&&jOK('SN',0))fit.push(F.oS);if(bOK('O','lo')&&J.SN<=45&&jOK('SN',1))fit.push(F.oN)}
+ if(C&&J&&cOK){const cn=L.col[C.pri].n;if('RY'.includes(C.pri)&&J.EI<=45&&jOK('EI',1))fit.push(sub(F.colEx,{c:cn}));if('GB'.includes(C.pri)&&J.EI>=55&&jOK('EI',0))fit.push(sub(F.colIn,{c:cn}));if('YG'.includes(C.pri)&&J.TF>=60&&jOK('TF',0))fit.push(sub(F.colT,{c:cn}));if('RB'.includes(C.pri)&&J.TF<=40&&jOK('TF',1))fit.push(sub(F.colF,{c:cn}))}
+ return fit};const F=N.fit,fit=fitL(true),fitRaw=fitL(false).length;
+ const nm=[B,J,C,G,M,Ri].filter(Boolean).length;if(nm>=2&&(fit.length||!fitRaw)){ch.fit.push(N.fitIntro);ch.fit.push(...(fit.length?fit:[N.fitAgree]))}
  // next
  if(N2&&W){if(W.dec)ch.think.push(sub(N2.dec,{x:W.dec}));if(W.comm)ch.people.push(sub(N2.comm,{x:W.comm}));if(W.env)ch.work.push(sub(N2.env,{x:W.env}));if(W.team)ch.work.push(sub(N2.team,{x:W.team}))}
  if(N2){const ns=[];const strs=[];if(W)strs.push(...W.str.slice(0,2));if(J&&L.mbx[typeOf(J,B)])strs.push(L.mbx[typeOf(J,B)].str[0]);if(strs.length)ns.push(sub(N2.nsStr,{x:lj(strs.map(x=>N2.lc===false?x:x.charAt(0).toLowerCase()+x.slice(1)))}));
-  if(G)ns.push(sub(N2.nsDrive,{x:L.gri[G.pri].t}));if(Ri&&L.occ)ns.push(sub(N2.nsWork,{x:lj(careerMatches(Ri).slice(0,3).map(m=>L.occ[m.k]))}));if(ns.length)ch.intro.unshift(((N2.nsHead||'')+' '+ns.join(' ')).trim())}
+  if(G)ns.push(sub(N2.nsDrive,{x:grv(G).t}));if(Ri&&L.occ)ns.push(sub(N2.nsWork,{x:lj(careerMatches(Ri).slice(0,3).map(m=>L.occ[m.k]))}));if(ns.length)ch.intro.unshift(((N2.nsHead||'')+' '+ns.join(' ')).trim())}
  const pr=priorities(u);if(pr.length){const Q=L.quests[pr[0].k];ch.next.push(sub(N.next,{q:Q.n,why:Q.why}));if(W&&W.dev)ch.next.push(sub(N.nextDev,{x:W.dev.join('; ')}));ch.next.push(sub(N.nextStart,{c:Q.ch[0]}));ch.next.push(N.nextClose)}
- if(N2&&N2.lead)for(const k in ch)if(ch[k].length&&N2.lead[k]&&k!=='intro')ch[k].unshift(N2.lead[k]);
+ if(N2&&N2.lead)for(const k in ch)if(ch[k].length&&N2.lead[k]&&k!=='intro'&&k!=='next')ch[k].unshift(N2.lead[k]);
  return Object.keys(ch).filter(k=>ch[k].length).map(k=>[k,ch[k]])}
-function portraitHTML(u){const P=portrait(u);if(!P.length)return '';const F=L.ui.chB5?portraitFigs(u):{};return `<p class="mut">${t('portraitNote')}</p>${P.map(([k,ps])=>`<h3 style="margin-top:18px">${esc(L.nar.ch[k])}</h3>${ps.map((x,i)=>`<p>${esc(x)}</p>${i===0&&F[k]?F[k]:''}`).join('')}`).join('')}`}
+function portraitHTML(u){const P=portrait(u);if(!P.length)return '';const F=L.ui.chB5?portraitFigs(u):{};return `<p class="mut">${t('portraitNote')}</p>${P.map(([k,ps])=>`<h3 style="margin-top:18px">${esc(L.nar.ch[k])}</h3>${((fp)=>ps.map((x,i)=>`<p>${esc(x)}</p>${i===fp&&F[k]?F[k]:''}`).join(''))(ps.length>1&&L.nar2&&L.nar2.lead&&ps[0]===L.nar2.lead[k]?1:0)}`).join('')}`}
 
 /* ---------- SCENARIOS (structure) ---------- */
 const SCK=[['R',2,'Y',1,'G',2,'B',3],['R',1,'Y',1,'G',2,'B',3],['R',1,'Y',1,'G',3,'B',2],['R',2,'Y',2,'G',2,'B',3],['R',2,'Y',1,'G',1,'B',3],['R',2,'Y',2,'G',3,'B',2],['R',2,'Y',1,'G',1,'B',3],['R',2,'Y',2,'G',1,'B',3]];
@@ -495,19 +499,19 @@ function viewTests(u){return `<h1>${t('tests')}</h1>
  <p class="mut">${t('starsNote',{link:`<a href="#about">${t('aboutLinkShort')}</a>`})}</p>`}
 
 function startTests(queue,battery){const u=U();const d={queue,qi:0,i:0,ans:{},battery,pick:null};if(T[queue[0]]&&T[queue[0]].ad){const f=nextAd(u,queue[0],{order:[],ans:{}});if(f==null){toast(t('settledAll'));return}d.order=[f];d.ans[queue[0]]=[]}u.draft=d;save();go('run')}
-function certFoot(u,id){const xid=XOF[id];if(!xid||!L.ui.xBtn)return '';const base=latestRaw(u,id);if(!base)return '';const S=refineScores(u,base);if(!S||!S.post)return '';let unc=0;
+function certInfo(u,id){const xid=XOF[id];if(!xid||!L.ui.xBtn)return null;const base=latestRaw(u,id);if(!base)return null;const S=refineScores(u,base);if(!S||!S.post)return null;let unc=0;
  if(id==='big5')unc=[...'OCEAN'].filter(k=>!S.post[k].cert).length;if(id==='mbti')unc=['EI','SN','TF','JP'].filter(d=>!S.post[d].cert).length;if(id==='colour')unc=S.post.cert?0:1;
- const X=latestRaw(u,xid),done=X&&X.base===base.id;
- return `<p class="mut">${unc?esc(t('nUnsettled',{n:unc})):esc(t('settledAll'))}</p>${unc&&!done?`<p><button class="acc" data-startq="${xid}">${t('xBtn')}</button></p>`:''}`}
-function certHTML(u){const B=latest(u,'big5')?.scores,J=latest(u,'mbti')?.scores,C=latest(u,'colour')?.scores,G=latest(u,'graves')?.scores,R=latest(u,'riasec')?.scores,M=latest(u,'motive')?.scores;const rows=[];
- const row=(l,v,p)=>rows.push(`<tr><td><b>${esc(l)}</b><br><span class="mut" style="font-size:13px">${p}</span></td><td style="text-align:end">${esc(v)}</td></tr>`);const ok=x=>x>=CERT?`<span style="color:var(--ok)">✓ ${pp(x)} %</span>`:`${pp(x)} %`;
- if(B&&B.post)for(const k of 'OCEAN'){const p=B.post[k];row(L.b5i[k].s,b5Lbl(B,k),`${ok(p.pmax)} · ${esc(t('ci99',{a:p.ci[0],b:p.ci[1]}))}`)}
- if(J&&J.post){row(TN('mbti'),typeLbl(J,B),ok(J.tp));['EI','SN','TF','JP'].forEach((d,i)=>row('  '+L.mbi[d][0].split(' (')[0]+' / '+L.mbi[d][1].split(' (')[0],J.type[i],ok(J.post[d].pl)))}
- if(C&&C.post)row(TN('colour'),colLbl(C),ok(C.post.pmax));
- if(G&&G.post)row(TN('graves'),topLbl(G,k=>L.gri[k].n),ok(G.post.pos[0]));
- if(R&&R.post)row(TN('riasec'),L.riai[R.post.order[0]][0],ok(R.post.pos[0]));
- if(M&&M.post){const sm=strongMot(M);[...sm.sure,...sm.prob].slice(0,5).forEach(k=>row(L.moti[k][0],t('hi'),ok(M.post.above[k])))}
- if(!rows.length)return '';return `<p class="mut">${t('certNote')}</p><table class="ctab"><tbody>${rows.join('')}</tbody></table>${['big5','mbti','colour'].map(x=>latestRaw(u,x)?certFoot(u,x):'').join('')}`}
+ const X=latestRaw(u,xid),done=X&&X.base===base.id;return {id,xid,unc,done}}
+function certFoot(u,id){const c=certInfo(u,id);if(!c)return '';return `<p class="mut">${c.unc?esc(t('nUnsettled',{n:c.unc})):esc(t('settledAll'))}</p>${c.unc&&!c.done?`<p><button class="acc" data-startq="${c.xid}">${t('xBtn')}</button></p>`:''}`}
+function certHTML(u){const B=latest(u,'big5')?.scores,J=latest(u,'mbti')?.scores,C=latest(u,'colour')?.scores,G=latest(u,'graves')?.scores,R=latest(u,'riasec')?.scores,M=latest(u,'motive')?.scores;const rows=[];let unc=0;
+ const row=(l,v,p,x)=>(x!=null&&x<CERT&&unc++,rows.push(`<tr><td><b>${esc(l)}</b><br><span class="mut" style="font-size:13px">${p}</span></td><td style="text-align:end">${esc(v)}</td></tr>`));const ok=x=>x>=CERT?`<span style="color:var(--ok)">✓ ${pp(x)} %</span>`:`${pp(x)} %`;
+ if(B&&B.post)for(const k of 'OCEAN'){const p=B.post[k];row(L.b5i[k].s,b5Lbl(B,k),`${ok(p.pmax)} · ${esc(t('ci99',{a:p.ci[0],b:p.ci[1]}))}`,p.pmax)}
+ if(J&&J.post){row(TN('mbti'),typeLbl(J,B),ok(J.tp));['EI','SN','TF','JP'].forEach((d,i)=>row('  '+L.mbi[d][0].split(' (')[0]+' / '+L.mbi[d][1].split(' (')[0],J.post[d].cert?J.type[i]:t('orAlt',{a:J.type[i],b:d.replace(J.type[i],'')}),ok(J.post[d].pl),J.post[d].pl))}
+ if(C&&C.post)row(TN('colour'),colLbl(C),ok(C.post.pmax),C.post.pmax);
+ if(G&&G.post)row(TN('graves'),topLbl(G,k=>L.gri[k].n),ok(G.post.pos[0]),G.post.pos[0]);
+ if(R&&R.post)row(TN('riasec'),R.post.pos[0]>=CERT?L.riai[R.post.order[0]][0]:t('orAlt',{a:L.riai[R.post.order[0]][0],b:L.riai[R.post.order[1]][0]}),ok(R.post.pos[0]),R.post.pos[0]);
+ if(M&&M.post){const sm=strongMot(M);[...sm.sure,...sm.prob].slice(0,5).forEach(k=>row(L.moti[k][0],M.post.above[k]>=CERT?t('hi'):t('certRange',{a:t('mid'),b:t('hi')}),ok(M.post.above[k]),M.post.above[k]))}
+ if(!rows.length)return '';return `<p class="mut">${t('certNote')}</p><table class="ctab"><tbody>${rows.join('')}</tbody></table><p class="mut">${unc?esc(t('nUnsettled',{n:unc})):esc(t('settledAll'))}</p>${['big5','mbti','colour'].map(x=>certInfo(u,x)).filter(c=>c&&c.unc&&!c.done).map(c=>`<p><button class="acc" data-startq="${c.xid}">${esc(t('xBtn')+' · '+TN(c.id))}</button></p>`).join('')}`}
 function viewRun(u){const d=u.draft;if(!d)return viewHome(u);const id=d.queue[d.qi],n=T[id].n,a=d.ans[id]||(d.ans[id]=[]),i=d.i,ii=curIdx(d);
  const head=`<div class="prog"><i style="width:${Math.round(i/n*100)}%"></i></div><p class="mut" style="margin-top:8px">${esc(TN(id))} · ${T[id].ad?esc(t('xProg',{i:i+1})):`${i+1} / ${n}`}${d.queue.length>1?' · '+t('moduleOf',{i:d.qi+1,n:d.queue.length}):''}</p>${i===0?`<p class="ex">${esc(L.tests[id].instr)}</p>`:''}`;
  const foot=`<div class="row" style="margin-top:18px"><button data-act="prev"${i===0&&d.pick==null?' disabled':''}>${t('back')}</button><button data-act="pause">${t('pause')}</button></div>`;
@@ -538,7 +542,7 @@ function explainBox(id,s,k){
 
 function resultBody(u,r){const id=r.test,s=latestRaw(u,r.test)?.id===r.id?refineScores(u,r):r.scores;let h='';const DL={R:'D',Y:'I',G:'S',B:'C'};
  if(id==='big5'){h+=radar([...'OCEAN'],[...'OCEAN'].map(k=>s[k]),[...'OCEAN'].map(k=>L.b5i[k].r),[...'OCEAN'].map(k=>`var(--${k})`));
-  h+=bars([...'OCEAN'].map(k=>({k,l:L.b5i[k].s,v:s[k],c:`var(--${k})`,ci:s.post?s.post[k].ci:pctCI(s[k],B5N[k][2])})))+`<p class="mut">${s.post&&L.ui.semNote3?t('semNote3'):t('semNote2')}${s.refined&&L.ui.b5Refined?' '+t('b5Refined'):''}</p>`;
+  h+=bars([...'OCEAN'].map(k=>({k,l:L.b5i[k].s,v:s[k],c:`var(--${k})`,ci:s.post?s.post[k].ci:pctCI(s[k],B5N[k][2])})))+`<p class="mut">${s.post&&L.ui.semNote3?t('semNote3'):t('semNote2')}${s.fromAsp&&L.ui.b5Refined?' '+t('b5Refined'):''}${s.extra&&L.ui.b5RefX?' '+t('b5RefX',{n:s.extra}):''}</p>`;
   if(!latest(u,'aspects'))h+=`<p><button data-start="aspects">${esc(L.tests.aspects.name)}</button></p>`;
   h+=`<p class="mut">${t('b5How2')}</p><h3>${t('whatMeans')}</h3><ul class="tight">${[...'OCEAN'].map(k=>`<li><b>${esc(L.b5i[k].n)}</b> (${esc(b5Lbl(s,k))}${s.post&&L.ui.ci99?' · '+esc(t('ci99',{a:s.post[k].ci[0],b:s.post[k].ci[1]})):''}): ${esc(L.b5i[k][band(s[k])])}</li>`).join('')}</ul>${certFoot(u,'big5')}`;if(L.nar){const bp=b5Paras(s,latest(u,'aspects')?.scores);h+=`<div class="rep-skip"><h3>${t('plainT')}</h3>${[...'OCEAN'].map(k=>`<p><b>${esc(L.b5i[k].s)}.</b> ${esc(bp[k])}</p>`).join('')}</div>`}}
  if(id==='aspects')h+=aspHTML(s);
@@ -550,10 +554,10 @@ function resultBody(u,r){const id=r.test,s=latestRaw(u,r.test)?.id===r.id?refine
   {const sl=Object.keys(L.mbi).filter(dm=>Math.abs(s[dm]-50)<=6);if(sl.length)h+=`<p class="ex" style="border-color:var(--Y)">${esc(t('mbSlight',{x:sl.map(dm=>dm[0]+'/'+dm[1]).join(', ')}))}</p>`}
   h+=`<p class="mut">${at?t('mbAT',{s:at,n:B.N}):t('mbNoAT')} ${t('mbHow')}</p>`+`<div class="rep-skip">${mbxHTML(typeOf(s,B))}</div>`}
  if(id==='colour'){h+=wheel(s);h+=bars([...CK].map(k=>({k,l:L.col[k].n+' / '+DL[k],v:s[k],c:`var(--${k})`})));
-  h+=`<h3>${esc(t('leadCol',{p:colLbl(s),d:L.col[s.pri].d,s:L.col[s.sec].n}))}</h3>${s.post&&L.ui.pSure?`<p class="mut">${esc(L.col[s.pri].n+': '+t('pSure',{p:pp(s.post.pmax)}))}</p>`+certFoot(u,'colour'):''}<p>${esc(L.col[s.pri].core)} ${esc(L.col[s.pri].st)}</p><p class="mut">${t('colHow')}</p>`;
+  h+=`<h3>${esc((cd=>t('leadCol',{p:cd.p,d:cd.d,s:L.col[cd.s].n}))(colD(s)))}</h3>${s.post&&L.ui.pSure?`<p class="mut">${esc(L.col[s.pri].n+': '+t('pSure',{p:pp(s.post.pmax)}))}</p>`+certFoot(u,'colour'):''}<p>${esc(L.col[s.pri].core)} ${esc(L.col[s.pri].st)}</p><p class="mut">${t('colHow')}</p>`;
   h+=`<div class="rep-skip">${wtHTML(s)}<h3>${t('interTitle')}</h3>${[...CK].map(k=>`<div class="ex" style="border-color:var(--${k})"><b>${esc(t('withX',{x:L.col[k].n}))}</b> ${esc(L.inter[s.pri][k][0])}<br><b>${t('tryX')}</b> ${esc(L.inter[s.pri][k][1])}</div>`).join('')}</div>`}
  if(id==='graves'){const ks=Object.keys(GRK);h+=radar(ks,ks.map(k=>s[k]),ks.map(k=>L.gri[k].n),ks.map(k=>GRC[k]));h+=bars(ks.map(k=>({k,l:L.gri[k].n,v:s[k],c:GRC[k]})));
-  h+=`<h3>${esc(t('mainMot',{p:topLbl(s,k=>L.gri[k].n),t:L.gri[s.pri].t}))}</h3>${s.post&&L.ui.pSure?`<p class="mut">${esc(L.gri[s.post.order[0]].n+': '+t('pSure',{p:pp(s.post.pos[0])}))}</p>`:''}<p>${esc(L.gri[s.pri].core)} ${t('supported',{s:esc(L.gri[s.sec].n),t:esc(L.gri[s.sec].t)})}</p><p class="mut">${t('grHow')}</p>
+  const gq=grv(s);h+=`<h3>${esc(t('mainMot',{p:gq.n,t:gq.t}))}</h3>${s.post&&L.ui.pSure?`<p class="mut">${esc(L.gri[s.post.order[0]].n+': '+t('pSure',{p:pp(s.post.pos[0])}))}</p>`:''}<p>${esc(L.gri[gq.a].core)} ${t('supported',{s:esc(L.gri[gq.s].n),t:esc(L.gri[gq.s].t)})}</p><p class="mut">${t('grHow')}</p>
   <h3>${t('motOthers')}</h3>${ks.map(k=>`<p><span class="sw" style="background:${GRC[k]}"></span><b>${esc(L.gri[k].n)}:</b> ${esc(L.gri[k].mot)}</p>`).join('')}`}
  if(id==='motive'){const ks=Object.keys(MOK);h+=ks.sort((a,b)=>s[b]-s[a]).map(k=>`<button class="bar" data-ex="${k}"><span>${esc(L.moti[k][0])}</span><span class="bt"><i style="left:${Math.min(s[k],50)}%;width:${Math.abs(s[k]-50)}%;background:${s[k]>=50?'var(--acc)':'var(--B)'}"></i><b style="left:50%"></b></span><span class="bv">${s[k]}</span></button>`).join('');h+=`<p class="mut">${t('motHow')}</p>`}
  if(id==='riasec'){const ks=[...'RIASEC'];h+=radar(ks,ks.map(k=>s[k]),ks.map(k=>L.riai[k][0]),ks.map(()=>'var(--band)'));{const o=[...'RIASEC'].sort((a,b)=>s[b]-s[a]),cl=[];for(let q=0;q<3;q++)if(s[o[q]]-s[o[q+1]]<6)cl.push(o[q]+'/'+o[q+1]);if(cl.length)h+=`<p class="ex" style="border-color:var(--Y)">${esc(t('riaClose',{x:cl.join(', ')}))}</p>`}h+=`<h3>${t('hollandCode',{c:s.code})}</h3>${s.post&&L.ui.riaCert?`<p class="mut">${esc(t('riaCert',{a:pp(s.post.pos[0]),b:pp(s.post.pos[1]),c:pp(s.post.pos[2])}))}</p>`:''}${s.code.split('').map(k=>`<p><b>${esc(L.riai[k][0])}:</b> ${esc(L.riai[k][1])}. <span class="mut">${t('fieldsC')} ${esc(L.riai[k][2])}</span></p>`).join('')}<p class="mut">${t('riaHow')}</p>`;h+=`<div class="rep-skip">${careersHTML(s)}</div>`}
@@ -575,9 +579,9 @@ function synthHTML(u){const S=synth(u);if(!ORDER.some(x=>latest(u,x)))return '';
  add('fb',t('fbTitle'),(u.feedback||[]).length?fbReport(u):'',(u.feedback||[]).length>0);
  add('energy',t('repEnergy'),`<div class="cols3"><div style="--c:var(--ok)"><b>${t('givesEnergy')}</b>${lst(S.en,t('noEn'))}</div><div style="--c:var(--N)"><b>${t('drains')}</b>${lst(S.dr,t('noDr'))}</div></div>`);
  add('trig',t('triggers'),`${lst(S.tr,t('noTr'))}${C?`<p class="ex">${t('stressPat',{s:esc(L.col[C.pri].st)})}</p>`:''}`);
- add('others',t('meetOthers'),C?`${[...CK].map(k=>`<div class="ex" style="border-color:var(--${k})"><b>${esc(t('peopleX',{x:L.col[k].n,d:L.col[k].d}))}</b> ${esc(L.inter[C.pri][k][0])} <b>${t('adapt')}</b> ${esc(L.inter[C.pri][k][1])}</div>`).join('')}${G?`<p class="mut" style="margin-top:10px">${t('motLens',{t:esc(L.gri[G.pri].t)})}</p>`:''}`:'',!!C);
+ add('others',t('meetOthers'),C?`${[...CK].map(k=>`<div class="ex" style="border-color:var(--${k})"><b>${esc(t('peopleX',{x:L.col[k].n,d:L.col[k].d}))}</b> ${esc(L.inter[C.pri][k][0])} <b>${t('adapt')}</b> ${esc(L.inter[C.pri][k][1])}</div>`).join('')}${G?`<p class="mut" style="margin-top:10px">${t('motLens',{t:esc(grv(G).t)})}</p>`:''}`:'',!!C);
  add('dev',t('devFirst'),`<p class="mut">${t('covey')}</p>${pr.slice(0,3).map((q,i)=>{const Q=L.quests[q.k];return `<h3 style="margin-top:14px">${i+1}. ${esc(Q.n)} <span class="mut">· ${t('priority',{n:q.p})}</span></h3><p class="mut">${esc(Q.why)}</p>${coi(Q)}<p><button data-quest="${q.k}">${t('startQuest')}</button></p>`}).join('')}`);
- {const Ri=latest(u,'riasec')?.scores;add('careers',t('careersT'),Ri?careersHTML(Ri,8):'',!!(Ri&&L.occ))}
+ {const Ri=latest(u,'riasec')?.scores;add('careers',t('careersT'),Ri?careersHTML(Ri,8,false):'',!!(Ri&&L.occ))}
  add('ctx',t('context'),dn.map(x=>`<p>${esc(x)}</p>`).join(''),dn.length>0);
  return `<div class="card" style="border-top:4px solid var(--acc)"><h3>${t('brief')}</h3><ul class="tight">${S.sum.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
  <nav class="jump" aria-label="${esc(t('repJump'))}"><button class="pri" data-act="secall">${t('repOpenAll')}</button>${secs.map(([id,ti])=>`<button data-sec="${id}">${esc(ti)}</button>`).join('')}</nav>
