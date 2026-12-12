@@ -79,3 +79,6 @@ Not a clinical or diagnostic tool.
 - **New "How certain are your results?" table** in the synthesis and the report.
 - **Growth missions are longer:** each mission now has 18 challenges in 6 levels instead of 6. A challenge is mastered after three attempts rated 4 or 5. The next level unlocks when two challenges of the previous level are mastered, and a mission is complete only when all 18 are mastered.
 - See VALIDATION.md, section v2.9.0, for the calibration results.
+
+### v2.9.1 – downloads inside the Claude viewer
+- Word report, HTML report, text and backup files can now be saved when the app is opened on its claude.ai page (the viewer asks you to confirm each save). The GitHub-hosted and installed app keep the normal download.
