@@ -113,3 +113,12 @@ Not a clinical or diagnostic tool.
 - **Growth priority:** when a priority comes from one of your objectives, the report now says so instead of giving a trait-based reason; without Big Five results, priorities are derived from the type results instead of default values.
 - **Printed report:** sections that would only say "take test X to see this" are left out.
 - English only for now; other languages keep the previous single-test portrait until the new texts are translated.
+
+### v2.13.0 – meaningful certainty numbers; comparison questions for interests (English first)
+- **The percentage shown now belongs to the statement shown.** Before, "Yellow or Red" could appear with "28 % sure", which was the chance that Yellow alone leads. Now the app states the smallest set of options it is sure about and shows that set's probability, e.g. "likely Red or Green · 88 %", "Yellow: 99 % sure".
+- **Exact leader probabilities** for motivation colours and interests (numerical integration of the statistical model instead of a pairwise approximation).
+- **Type:** the overall line shows "2 certain · 1 likely · 1 open" letters instead of a multiplied probability; an open letter reads "S or N, leaning S".
+- **Interests (RIASEC):** "How sure each letter belongs in your top three" replaces the exact-position percentages, and there are **new adaptive comparison questions** ("Which would you rather do?", "Which kind of work appeals to you more?", up to 16, about 11 on average).
+- **Big Five ranges** such as "between low and average" show the probability of that range.
+- Simulation (4,000 people, all follow-ups): motivation colours — 30 % certain, 68 % likely, 2 % open; interests — 23 % certain, 77 % likely, 0.5 % open; certain statements correct in 99.3–99.5 %, likely ones in about 90 %.
+- English only for now (other languages keep the previous display and have no interest comparisons yet).

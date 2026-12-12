@@ -1,6 +1,6 @@
 (function(){const X=window.I18N.en;if(!X)return;
 Object.assign(X.ui,{grxQ0:'Which matters more to you?',grxQ1:'Which describes you better?',grxQ2:'Which gives you more energy?',grxQ3:'Which bothers you more?',
-likelyX:'likely {x}',motProb:'Likely also strong (75–99 % certain): {x}.',motProb0:'Likely strong (75–99 % certain): {x}.',
+likelyX:'likely {x}',rixQ0:'Which would you rather do?',rixQ1:'Which kind of work appeals to you more?',leanTo:'{a} or {b}, leaning {a}',letSum:'{a} certain · {b} likely · {c} open',riaCert2:'How sure each letter belongs in your top three: {x}.',motProb:'Likely also strong (75–99 % certain): {x}.',motProb0:'Likely strong (75–99 % certain): {x}.',
 hedgeLikely:'This trait is likely {r} ({p} % probability), so read the following with that in mind:',
 typeMost2:'Most likely type: {t} ({p} % for all four letters together). Each letter shown is at least 75 % likely; a letter shown as x is below 75 %.',
 typeTend2:'This type is likely but not certain ({p} % for all four letters together), so read the type descriptions as a tendency.',
@@ -46,4 +46,5 @@ mbGrow:'Growth tips for this type: {x}',
 colSec:'Your second colour, {n}, adds a second side to this style: {c}.',
 colTr:'Typical triggers for your style: {x}.',
 colStretch:'Your stretch: {x}'};
+X.tests.rix={name:'Career interests – comparison questions',instr:'Each question compares two kinds of work. Move towards the one that appeals to you more; the middle means both equally. Only interests that are still close are compared, and the questions stop as soon as your leading interest is clear.',what:'',src:''};
 X.tests.grx={name:'Motivation colours – comparison questions',instr:'Each question compares two motivations. Move towards the one that fits you better; the middle means both equally. Only colours that are still close are compared, and the questions stop as soon as your leading colour is clear.',what:'',src:''};})();

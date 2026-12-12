@@ -1,6 +1,6 @@
 // Certainty calibration (v2.9): are results the app states as ≥99 % certain really right ≥99 % of the time?
 // Realistic population (IPIP norms), full adaptive procedure using the app's own refine0()/nextAd().
-(opts)=>{const P=window.__PC;const {B5K,MBK,DIM,CK,GRK,MOK,T,itemKey,score,refine0,nextAd,B5X,MBX,MBFLIP,GRP}=P;
+(opts)=>{const P=window.__PC;const {B5K,MBK,DIM,CK,GRK,MOK,T,itemKey,score,refine0,nextAd,B5X,MBX,MBFLIP,GRP,RIP}=P;
 const N=opts.n||800;let s=(opts.seed||11)>>>0;const rnd=()=>{s+=0x6D2B79F5;let t=s;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296};
 const nrm=()=>{let u=0;while(!u)u=rnd();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*rnd())};const gum=()=>-Math.log(-Math.log(rnd()||1e-9));const clip=x=>Math.max(1,Math.min(5,Math.round(x)));
 const NORM={E:[3.03,.92,.89],A:[3.87,.71,.83],C:[3.37,.73,.81],N:[3.08,.86,.87],O:[3.91,.62,.80]};
@@ -9,7 +9,9 @@ const DISCW={R:{O:.19,E:.34,A:-.39},Y:{O:.16,E:.54},G:{O:-.17,E:-.28,A:.43},B:{O
 const lin=(w,z)=>{let v=0,ss=0;for(const k in w){v+=w[k]*z[k];ss+=w[k]**2}return v+Math.sqrt(Math.max(.05,1-ss))*nrm()};
 const pc=(a,b)=>b?+(a/b*100).toFixed(2):null;
 const st={b5:{claims:0,right:0,tot:0,rngRight:0},b5x:{claims:0,right:0,tot:0,rngRight:0},mb:{claims:0,right:0,tot:0},mbx:{claims:0,right:0,tot:0},col:{claims:0,right:0,tot:0},colx:{claims:0,right:0,tot:0},gr:{claims:0,right:0,tot:0},ria:{claims:0,right:0,tot:0},mot:{claims:0,right:0,tot:0}};
-let xItems={b5x:0,mbx:0,colx:0,grx:0};st.grx={claims:0,right:0,tot:0};const tb=z=>z<-.385?'lo':z>.385?'hi':'mid';const ord=['lo','mid','hi'];
+let xItems={b5x:0,mbx:0,colx:0,grx:0,rix:0};st.grx={claims:0,right:0,tot:0};st.rix={claims:0,right:0,tot:0};
+const LS={};const lead=(key,Rr,truth)=>{const w=Rr.post.w,o=Rr.post.wo;const cum=n=>o.slice(0,n).reduce((x,k)=>x+w[k],0);let n,l;if(cum(1)>=.99){n=1;l='cert'}else if(cum(1)>=.75){n=1;l='lik'}else if(cum(2)>=.99){n=2;l='cert'}else if(cum(2)>=.75){n=2;l='lik'}else{n=3;l=cum(3)>=.99?'cert':cum(3)>=.75?'lik':'open'}
+ const S=LS[key]=LS[key]||{tot:0,single:0,singleRight:0,cert:0,certRight:0,lik:0,likRight:0,open:0,sz:{1:0,2:0,3:0}};S.tot++;S.sz[n]++;const ok=o.slice(0,n).includes(truth);S[l]++;if(l!=='open')S[l+'Right']+=ok;if(n===1&&l==='cert'){S.single++;S.singleRight+=ok}};const tb=z=>z<-.385?'lo':z>.385?'hi':'mid';const ord=['lo','mid','hi'];
 for(let i=0;i<N;i++){const z={};for(const k of 'OCEAN')z[k]=nrm();
  const mb={EI:.74*z.E+.67*nrm(),SN:-(.72*z.O+.69*nrm()),TF:-(.44*z.A+.90*nrm()),JP:.49*z.C+.87*nrm()};const disc={};for(const k in DISCW)disc[k]=lin(DISCW[k],z);
  const gr={};for(const k in GRK)gr[k]=nrm();const ri={};for(const k of 'RIASEC')ri[k]=nrm();const mo={};for(const k in MOK)mo[k]=nrm();const acq=.15*nrm(),ext=.15*nrm();
@@ -26,14 +28,16 @@ for(let i=0;i<N;i++){const z={};for(const k of 'OCEAN')z[k]=nrm();
  const truePri=[...CK].sort((a,b)=>disc[b]-disc[a])[0];
  const evalCol=(key)=>{const C=refine0(u,col);st[key].tot++;if(C.post.cert){st[key].claims++;if(C.post.cert===truePri)st[key].right++}};
  evalB5('b5');evalMB('mb');evalCol('col');
- {const G=refine0(u,g),gt=Object.keys(GRK).sort((a,b)=>gr[b]-gr[a])[0];st.gr.tot++;if(G.post.pos[0]>=.99){st.gr.claims++;if(G.post.order[0]===gt)st.gr.right++}}
- {const Q=refine0(u,ria),rt=[...'RIASEC'].sort((a,b)=>ri[b]-ri[a])[0];st.ria.tot++;if(Q.post.pos[0]>=.99){st.ria.claims++;if(Q.post.order[0]===rt)st.ria.right++}}
+ {const G=refine0(u,g),gt=Object.keys(GRK).sort((a,b)=>gr[b]-gr[a])[0];st.gr.tot++;if(G.post.w[G.post.wo[0]]>=.99){st.gr.claims++;if(G.post.wo[0]===gt)st.gr.right++}lead('gr',G,gt)}
+ {const Q=refine0(u,ria),rt=[...'RIASEC'].sort((a,b)=>ri[b]-ri[a])[0];st.ria.tot++;if(Q.post.w[Q.post.wo[0]]>=.99){st.ria.claims++;if(Q.post.wo[0]===rt)st.ria.right++}lead('ria',Q,rt)}
  {const M=refine0(u,mot);const ks=Object.keys(MOK),av=ks.reduce((x,k)=>x+mo[k],0)/ks.length,rl=P.relScores(M,ks);ks.forEach(k=>{st.mot.tot++;if(M.post.above[k]>=.99&&rl[k]>=67){st.mot.claims++;if(mo[k]>av)st.mot.right++}})}
  // adaptive rounds using the app's own item selection
  if(opts.adaptive!==false){
-  for(const [xid,base] of [['b5x',b5],['mbx',mbt],['colx',col],['grx',g]]){const d={order:[],ans:{[xid]:[]}};let nx=nextAd(u,xid,d);while(nx!=null&&d.order.length<T[xid].n){d.order.push(nx);let v;if(xid==='b5x'){const [k,sg]=B5X[nx];v=lik(k,sg)}else if(xid==='mbx'){const [l0,l1]=MBX[nx];v=mbi(l0+l1,true)}else if(xid==='grx'){const [a,b]=GRP[nx%GRP.length];v=6-clip(3+.9*(gr[a]-gr[b])+.85*nrm())}else v=fr();d.ans[xid][nx]=v;nx=nextAd(u,xid,d)}
+  for(const [xid,base] of [['b5x',b5],['mbx',mbt],['colx',col],['grx',g],['rix',ria]]){const d={order:[],ans:{[xid]:[]}};let nx=nextAd(u,xid,d);while(nx!=null&&d.order.length<T[xid].n){d.order.push(nx);let v;if(xid==='b5x'){const [k,sg]=B5X[nx];v=lik(k,sg)}else if(xid==='mbx'){const [l0,l1]=MBX[nx];v=mbi(l0+l1,true)}else if(xid==='grx'){const [a,b]=GRP[nx%GRP.length];v=6-clip(3+.9*(gr[a]-gr[b])+.85*nrm())}else if(xid==='rix'){const [a,b]=RIP[nx%RIP.length];v=6-clip(3+.9*(ri[a]-ri[b])+.85*nrm())}else v=fr();d.ans[xid][nx]=v;nx=nextAd(u,xid,d)}
    xItems[xid]+=d.order.length;if(d.order.length)add(xid,d.ans[xid],base.id)}
-  evalB5('b5x');evalMB('mbx');evalCol('colx');{const G=refine0(u,g),gt=Object.keys(GRK).sort((a,b)=>gr[b]-gr[a])[0];st.grx.tot++;if(G.post.pos[0]>=.99){st.grx.claims++;if(G.post.order[0]===gt)st.grx.right++}}}}
+  evalB5('b5x');evalMB('mbx');evalCol('colx');{const G=refine0(u,g),gt=Object.keys(GRK).sort((a,b)=>gr[b]-gr[a])[0];st.grx.tot++;if(G.post.w[G.post.wo[0]]>=.99){st.grx.claims++;if(G.post.wo[0]===gt)st.grx.right++}lead('grx',G,gt)}
+  {const Q=refine0(u,ria),rt=[...'RIASEC'].sort((a,b)=>ri[b]-ri[a])[0];st.rix.tot++;if(Q.post.w[Q.post.wo[0]]>=.99){st.rix.claims++;if(Q.post.wo[0]===rt)st.rix.right++}lead('rix',Q,rt)}}}
 const out={n:N,avgExtraItems:Object.fromEntries(Object.entries(xItems).map(([k,v])=>[k,+(v/N).toFixed(1)]))};
 for(const k in st){const x=st[k];out[k]={statedCertainPct:pc(x.claims,x.tot),accuracyOfCertain:pc(x.right,x.claims),...(x.rngRight!=null?{rangeContainsTruth:pc(x.rngRight,x.tot)}:{})}}
+out.lead={};for(const k in LS){const S=LS[k],f=(a,b)=>b?+(a/b*100).toFixed(1):null;out.lead[k]={singleCertainPct:f(S.single,S.tot),singleAcc:f(S.singleRight,S.single),certPct:f(S.cert,S.tot),certAcc:f(S.certRight,S.cert),likPct:f(S.lik,S.tot),likAcc:f(S.likRight,S.lik),openPct:f(S.open,S.tot),setSize:S.sz}}
 return out}

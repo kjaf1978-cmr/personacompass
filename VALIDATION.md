@@ -212,3 +212,15 @@ The simulated answer model for comparisons is an assumption (same noise as an ag
 
 ## v2.11.0 – the "likely" level (75–99 %)
 Accuracy of results in the 75–99 % band, derived from the 75 % and 99 % calibration runs (results ≥ 75 % minus results ≥ 99 %), after the adaptive follow-ups: Big Five band about 81 %, type letters about 85 %, colour about 87 %, motivation colour about 84 %. This is consistent with the stated probabilities (each "likely" result is 75–99 % probable) and is reported to users as "about 8 times in 10".
+
+## v2.13.0 – set statements, exact leader probabilities, interest comparisons (`tests/sim3.js`)
+For "which one leads" results (motivation colours, interests, colours) the app now states the smallest set of leading options whose probability reaches 99 % ("certain") or 75 % ("likely"), up to three options, and shows that set's probability. Leader probabilities are computed by numerical integration (∫ φ_k(x) Π_{j≠k} Φ((x−μ_j)/σ_j) dx) of the same pooled-error model.
+
+| Result (after follow-ups, N = 4,000) | Certain | correct | Likely | correct | Open |
+|---|---|---|---|---|---|
+| Motivation colours (≈ 20 comparisons) | 30.4 % | 99.3 % | 67.9 % | 89.6 % | 1.7 % |
+| Interests (≈ 11 comparisons) | 22.9 % | 99.5 % | 76.5 % | 92.5 % | 0.5 % |
+| Motivation colours, base test only (N = 8,000) | 3.8 % | 99.3 % | 93.7 % | 89.8 % | 2.5 % |
+| Interests, base test only (N = 8,000) | 8.0 % | 100 % | 91.1 % | 90.4 % | 0.9 % |
+
+Single-winner claims at 99 % (N = 8,000, base tests): motivation colours 1.3 % stated, 100 % correct; interests 3.2 %, 100 % correct. Other methods unchanged (Big Five 99.2–99.4 %, type letters 99.7–99.9 %, colours 99.6–99.8 %, motives 99.7 %).
