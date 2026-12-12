@@ -101,3 +101,15 @@ Not a clinical or diagnostic tool.
 - Applies to the summary, the portrait, every result page, the certainty table (with a count of certain / likely / open results) and the Word/PDF report.
 - In simulations, "likely" results were right about 8 times in 10; "certain" results stay above 99 %.
 - **English only for now.** Other languages keep the two-level display (certain or range) until the 8 new texts are translated.
+
+### v2.12.0 – readable reports after a single test (English first)
+- **When only one method has been completed, the portrait is now a narrated report** instead of a few keyword lines:
+  - an opening paragraph on what the method measures, what one method can and cannot say, and which method to take next;
+  - **Motives:** the strongest desire with what energises and frustrates you, the other important desires, the weakest ones and what that means in everyday life, and how to use the profile when choosing tasks;
+  - **Motivation colours:** the leading colour (or the two that are level), the second and the weakest colour, and what motivates you — without repeating the same sentence three times;
+  - **Interests (RIASEC):** the top three interests with their activities, how well they combine on Holland's hexagon, suitable occupations and fields, the least appealing interest and practical advice;
+  - **Type:** strengths, blind spots, team role, work needs, leadership style, typical fields and growth tips;
+  - **Colours:** the second colour, typical triggers and your stretch; **Big Five:** how to read continuous traits and percentiles.
+- **Growth priority:** when a priority comes from one of your objectives, the report now says so instead of giving a trait-based reason; without Big Five results, priorities are derived from the type results instead of default values.
+- **Printed report:** sections that would only say "take test X to see this" are left out.
+- English only for now; other languages keep the previous single-test portrait until the new texts are translated.
