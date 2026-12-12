@@ -169,3 +169,30 @@ The ceiling for Big Five label agreement between two separate sittings of the sa
 6. **Cross-method check.** Every method is converted to a population percentile before comparing, and a combined estimate is shown. A fourth dimension was added (Openness / intuition).
 
 In the original simulation (`tests/sim.js`, neutral item means) Big Five Openness and Agreeableness show lower Pearson recovery after the change. This is a floor effect of that unrealistic set-up: almost everyone falls below the real population mean there. Rank order is unchanged, because a percentile is a monotonic function of the same score.
+
+## v2.9.0 – 99 % certainty calibration (`tests/sim3.js`)
+**Goal.** No questionnaire can place every person correctly with more than 99 % accuracy. People close to a boundary (for example at the 64th percentile when "high" starts at the 65th) can never be classified with certainty, whatever the number of questions. Our simulation of the existing tests gave: 10 items per trait → 77 % correct bands, 18 → 82 %, 86 → 92 %, and even 2,000 items → 98 %. The achievable and honest target is therefore: **every result stated as certain must be correct in at least 99 % of cases; everything else is shown as a range or alternatives.**
+
+**Method.** A Bayesian posterior for every result:
+- Big Five: normal true-score model with the norm means and reliabilities. The 99 % interval is shown on the chart.
+- Type letters: per-letter posterior with a Big Five prior (correlations from published MBTI–Big Five studies).
+- Colour: bootstrap over the word groups.
+- Graves, RIASEC and motives: parametric within-person standard errors.
+
+The certainty is calibrated against simulated true values. Adaptive follow-up items are then given only for uncertain results.
+
+**Results.** "Accuracy of certain claims" is the share of results stated as certain that matched the simulated truth. "Stated certain" is the share of results that reached 99 %.
+
+| Result | Accuracy of certain claims | Stated certain: base tests | Stated certain: after follow-up |
+|---|---|---|---|
+| Big Five band | 99.5–99.7 % | 9.5 % | 19.6 % |
+| Big Five 99 % range contains truth | 99.7 % | – | – |
+| Type letters | 99.7–99.9 % | 43 % | 58.5 % |
+| Colour (primary) | 99.4–99.8 % | 30 % | 43 % |
+| RIASEC order | 100 % | 3 % | – |
+| Motives (strong) | 99.8 % | – | – |
+| Graves top level | 100 % (N = 8,000); 95.7 % on only 23 claims (N = 2,000) | 1.2 % | – |
+
+Simulations used N = 2,000 people for the adaptive procedure and N = 8,000 people for the base tests. On average, the adaptive follow-up added 34 Big Five items, 12 type pairs and 5 colour groups.
+
+**Interpretation.** Certain statements are now right in about 99.5 % of cases or more. The price is honesty: many people really are in between, and the report now says so instead of guessing. Graves levels are rarely stated as certain because the seven levels sit close together for most people.

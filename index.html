@@ -7,6 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
+.ctab{width:100%;border-collapse:collapse;font-size:15px}.ctab td{padding:6px 4px;border-bottom:1px solid var(--line);vertical-align:top}
 #printRoot{display:none}html.printing body>*:not(#printRoot){display:none!important}html.printing #printRoot{display:block;color-scheme:light;padding:0 8px}@media print{html.printing #printRoot{font-size:12.5px;line-height:1.45}html.printing #printRoot .card{break-inside:auto;padding:8px 0;border:0;background:none;box-shadow:none}html.printing #printRoot h1{font-size:24px}html.printing #printRoot h2,html.printing #printRoot h3{break-after:avoid}html.printing #printRoot figure,html.printing #printRoot .fig,html.printing #printRoot .ex{break-inside:avoid}html.printing #printRoot .chart{max-width:150mm;margin:8px auto}html.printing #printRoot .fig{max-width:110mm;margin:auto}html.printing #printRoot p,html.printing #printRoot li{font-size:12.5px}html.printing #printRoot .bar{font-size:12px;padding:2px 0}@page{margin:14mm}}
 .chart{margin:12px 0 16px;padding:10px 10px 6px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}.chart figcaption{font-size:14px;margin-top:6px}.chart .mutt{fill:var(--mut);font-size:13px}
 
@@ -42,7 +43,7 @@ main{max-width:820px;margin:0 auto;padding:18px max(4vw,14px)}
 :root[data-theme=dark] .nav button.on{color:#7fd3df}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .nav button.on{color:#7fd3df}}
 .toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;z-index:9;font-size:14px;max-width:90vw}
 </style>
-<header class="top"><b>PersonaCompass</b><span class="v" id="ver">v2.8.0</span><span class="who" id="who"></span></header>
+<header class="top"><b>PersonaCompass</b><span class="v" id="ver">v2.9.0</span><span class="who" id="who"></span></header>
 
 <style>
 .prog{height:8px;background:var(--line);border-radius:99px;overflow:hidden}.prog i{display:block;height:100%;background:var(--acc);transition:width .25s}
@@ -84,10 +85,10 @@ textarea{min-height:120px}
 <button data-go="home"></button><button data-go="tests"></button><button data-go="path"></button><button data-go="team"></button><button data-go="log"></button><button data-go="me"></button>
 </nav>
 
-<script src="i18n/en.js"></script><script src="i18n/en2.js"></script><script src="i18n/en3.js"></script><script src="i18n/en4.js"></script><script src="i18n/en5.js"></script><script src="i18n/fr.js"></script><script src="i18n/fr2.js"></script><script src="i18n/fr3.js"></script><script src="i18n/fr4.js"></script><script src="i18n/fr5.js"></script><script src="i18n/de.js"></script><script src="i18n/de2.js"></script><script src="i18n/de3.js"></script><script src="i18n/de4.js"></script><script src="i18n/de5.js"></script><script src="i18n/zh.js"></script><script src="i18n/zh2.js"></script><script src="i18n/zh3.js"></script><script src="i18n/zh4.js"></script><script src="i18n/zh5.js"></script><script src="i18n/es.js"></script><script src="i18n/es2.js"></script><script src="i18n/es3.js"></script><script src="i18n/es4.js"></script><script src="i18n/es5.js"></script><script src="i18n/it.js"></script><script src="i18n/it2.js"></script><script src="i18n/it3.js"></script><script src="i18n/it4.js"></script><script src="i18n/it5.js"></script><script src="i18n/sw.js"></script><script src="i18n/sw2.js"></script><script src="i18n/sw3.js"></script><script src="i18n/sw4.js"></script><script src="i18n/sw5.js"></script><script src="i18n/ar.js"></script><script src="i18n/ar2.js"></script><script src="i18n/ar3.js"></script><script src="i18n/ar4.js"></script><script src="i18n/ar5.js"></script><script src="i18n/ru.js"></script><script src="i18n/ru2.js"></script><script src="i18n/ru3.js"></script><script src="i18n/ru4.js"></script><script src="i18n/ru5.js"></script><script src="i18n/pt.js"></script><script src="i18n/pt2.js"></script><script src="i18n/pt3.js"></script><script src="i18n/pt4.js"></script><script src="i18n/pt5.js"></script><script src="i18n/id.js"></script><script src="i18n/id2.js"></script><script src="i18n/id3.js"></script><script src="i18n/id4.js"></script><script src="i18n/id5.js"></script><script src="i18n/hi.js"></script><script src="i18n/hi2.js"></script><script src="i18n/hi3.js"></script><script src="i18n/hi4.js"></script><script src="i18n/hi5.js"></script>
+<script src="i18n/en.js"></script><script src="i18n/en2.js"></script><script src="i18n/en3.js"></script><script src="i18n/en4.js"></script><script src="i18n/en5.js"></script><script src="i18n/en6.js"></script><script src="i18n/fr.js"></script><script src="i18n/fr2.js"></script><script src="i18n/fr3.js"></script><script src="i18n/fr4.js"></script><script src="i18n/fr5.js"></script><script src="i18n/fr6.js"></script><script src="i18n/de.js"></script><script src="i18n/de2.js"></script><script src="i18n/de3.js"></script><script src="i18n/de4.js"></script><script src="i18n/de5.js"></script><script src="i18n/de6.js"></script><script src="i18n/zh.js"></script><script src="i18n/zh2.js"></script><script src="i18n/zh3.js"></script><script src="i18n/zh4.js"></script><script src="i18n/zh5.js"></script><script src="i18n/zh6.js"></script><script src="i18n/es.js"></script><script src="i18n/es2.js"></script><script src="i18n/es3.js"></script><script src="i18n/es4.js"></script><script src="i18n/es5.js"></script><script src="i18n/es6.js"></script><script src="i18n/it.js"></script><script src="i18n/it2.js"></script><script src="i18n/it3.js"></script><script src="i18n/it4.js"></script><script src="i18n/it5.js"></script><script src="i18n/it6.js"></script><script src="i18n/sw.js"></script><script src="i18n/sw2.js"></script><script src="i18n/sw3.js"></script><script src="i18n/sw4.js"></script><script src="i18n/sw5.js"></script><script src="i18n/sw6.js"></script><script src="i18n/ar.js"></script><script src="i18n/ar2.js"></script><script src="i18n/ar3.js"></script><script src="i18n/ar4.js"></script><script src="i18n/ar5.js"></script><script src="i18n/ar6.js"></script><script src="i18n/ru.js"></script><script src="i18n/ru2.js"></script><script src="i18n/ru3.js"></script><script src="i18n/ru4.js"></script><script src="i18n/ru5.js"></script><script src="i18n/ru6.js"></script><script src="i18n/pt.js"></script><script src="i18n/pt2.js"></script><script src="i18n/pt3.js"></script><script src="i18n/pt4.js"></script><script src="i18n/pt5.js"></script><script src="i18n/pt6.js"></script><script src="i18n/id.js"></script><script src="i18n/id2.js"></script><script src="i18n/id3.js"></script><script src="i18n/id4.js"></script><script src="i18n/id5.js"></script><script src="i18n/id6.js"></script><script src="i18n/hi.js"></script><script src="i18n/hi2.js"></script><script src="i18n/hi3.js"></script><script src="i18n/hi4.js"></script><script src="i18n/hi5.js"></script><script src="i18n/hi6.js"></script>
 <script>
 {
-const VERSION='2.8.0',KEY='personacompass.v1';
+const VERSION='2.9.0',KEY='personacompass.v1';
 let DB={users:[],cur:null,lang:null};
 try{const s=localStorage.getItem(KEY);if(s){const d=JSON.parse(s);if(d&&Array.isArray(d.users))DB=d}}catch(e){}
 const LANGS=['en','fr','de','zh','es','it','pt','id','sw','ar','ru','hi'];
@@ -130,13 +131,19 @@ const ASPK={VOL:[1,-1,1,-1],WIT:[1,1,-1,-1],COMP:[1,1,-1,1],POL:[1,1,-1,-1],INDU
 const ASP=inter(Object.fromEntries(Object.keys(ASPK).map(k=>[k,4])));
 T.aspects={kind:'lik',n:40,scale:'lik',min:6,stars:3};
 const QUICK=['big5','colour'];
+/* v2.9 adaptive follow-up pools (asked only while a result is below 99 % certainty).
+   b5x: 40 public-domain IPIP items, 8 per trait (4 positively, 4 negatively keyed). mbx: 24 type pairs, 6 per
+   dimension (first pole = first letter). colx: 8 extra word groups (R,Y,G,B order). */
+const B5X=[...'ECANOECANOECANOECANOECANOECANOECANOECANO'].map((k,i)=>[k,Math.floor(i/5)%2?-1:1]);
+const MBX=['EI','SN','TF','JP'].flatMap(d=>[0,1,2,3,4,5].map(()=>d)).map((d,i)=>[d[0],d[1]]);
+T.b5x={kind:'lik',n:40,scale:'lik',min:4,stars:3,ad:'big5'};T.mbx={kind:'bip',n:24,min:3,stars:1,ad:'mbti'};T.colx={kind:'ips',n:8,min:2,stars:1,ad:'colour'};
 /* Occupations with typical Holland (RIASEC) codes, after O*NET Interest Profiles. Match = congruence of the person's
    within-person interest profile with the occupation code (letter weights 3-2-1). */
 const OCC=[['dev','ICR'],['data','ICR'],['netadmin','CIR'],['itsupport','RCI'],['civileng','RIC'],['mecheng','RIC'],['enveng','IRC'],['electronics','RIC'],['solar','RIC'],['electrician','RCI'],['mechanic','RCI'],['plumber','RCI'],['carpenter','RCI'],['sitemgr','ERC'],['farmer','REC'],['baker','RCE'],['chef','ERA'],['tailor','RAC'],['pilot','RIC'],['police','RSE'],['firefighter','RSE'],['doctor','ISR'],['dentist','IRS'],['nurse','SIC'],['midwife','SIR'],['pharmacist','ICS'],['physio','SIR'],['psychologist','ISA'],['biologist','IRA'],['chemist','IRC'],['labtech','IRC'],['vet','IRS'],['economist','ICE'],['teacher','SAE'],['earlyteacher','SAC'],['socialworker','SIE'],['counsellor','SAI'],['trainer','SEA'],['ngo','SEC'],['customer','SCE'],['hr','ECS'],['sales','ECS'],['entrepreneur','ECA'],['marketing','EAC'],['projectmgr','ECI'],['lawyer','EIS'],['hotelmgr','ECS'],['eventmgr','EAS'],['accountant','CEI'],['finanalyst','CIE'],['banker','CES'],['admin','CES'],['logistics','CER'],['quality','CRI'],['librarian','CSA'],['architect','AIR'],['graphic','AER'],['ux','AIE'],['journalist','AEI'],['musician','AES'],['photographer','ARE'],['translator','ASC'],['hairdresser','ASR']];
 function careerMatches(R){if(!R)return [];const rel=relScores(R,[...'RIASEC']);return OCC.map(([k,c])=>({k,c,p:Math.round((3*rel[c[0]]+2*rel[c[1]]+rel[c[2]])/6)})).sort((a,b)=>b.p-a.p)}
 function careersHTML(R,n=10){const M=careerMatches(R);if(!M.length||!L.occ)return '';const row=m=>({k:'oc'+m.k,l:(L.occ[m.k]||m.k)+' ('+m.c+')',v:m.p,c:'var(--band)'});return `<h3>${t('careersT')}</h3>${bars(M.slice(0,n).map(row))}<details><summary>${t('careersAll')}</summary>${bars(M.slice(n).map(row))}</details><p class="mut">${t('careersNote')}</p>`}const ORDER=['big5','aspects','mbti','colour','graves','motive','riasec'],CORE=['big5','mbti','colour','graves','motive','riasec'];
 const TN=id=>L.tests[id].name;
-function itemText(id,i){if(id==='big5')return L.b5items[i];if(id==='aspects'){const [k,j]=ASP[i];return L.asp[k].items[j]}if(id==='graves'){const [k,j]=GRV[i];return L.graves[k][j]}if(id==='motive'){const [k,j]=MOT[i];return L.motive[k][j]}if(id==='riasec'){const [k,j]=RIA[i];return L.riasec[k][j]}return ''}
+function itemText(id,i){if(id==='big5')return L.b5items[i];if(id==='b5x')return L.b5x[i];if(id==='aspects'){const [k,j]=ASP[i];return L.asp[k].items[j]}if(id==='graves'){const [k,j]=GRV[i];return L.graves[k][j]}if(id==='motive'){const [k,j]=MOT[i];return L.motive[k][j]}if(id==='riasec'){const [k,j]=RIA[i];return L.riasec[k][j]}return ''}
 const itemKey=(id,i)=>id==='graves'?GRV[i][0]:id==='motive'?MOT[i][0]:RIA[i][0];
 const band=v=>v>=65?'hi':v<35?'lo':'mid';
 
@@ -160,9 +167,12 @@ function acqIdx(ans,keys){const by={};keys.forEach(([f,sg],i)=>{const v=ans[i];i
    acquiescence, extreme and midpoint answering styles when deciding what is 'strongest' or 'weakest' for a person. */
 function relScores(S,keys){const v=keys.map(k=>S[k]),m=v.reduce((a,b)=>a+b,0)/v.length,sd=Math.sqrt(v.reduce((a,b)=>a+(b-m)**2,0)/v.length)||1;const r={};keys.forEach(k=>r[k]=Math.round(Math.max(0,Math.min(100,50+(S[k]-m)/sd*20))));return r}
 function score(id,ans){
- if(id==='big5'){const s={},c={},aq=acqIdx(ans,B5K);for(const k of 'OCEAN'){s[k]=0;c[k]=0}B5K.forEach((it,i)=>{let v=ans[i];if(v==null)return;v=Math.max(1,Math.min(5,v-aq));s[it[0]]+=it[1]>0?v:6-v;c[it[0]]++});const r={raw:{}};for(const k of 'OCEAN'){const m=c[k]?s[k]/c[k]:B5N[k][0];r.raw[k]=Math.round((m-1)/4*100);r[k]=pctOf(B5N[k],m)}return r}
+ if(id==='big5'){const s={},c={},aq=acqIdx(ans,B5K);for(const k of 'OCEAN'){s[k]=0;c[k]=0}B5K.forEach((it,i)=>{let v=ans[i];if(v==null)return;v=Math.max(1,Math.min(5,v-aq));s[it[0]]+=it[1]>0?v:6-v;c[it[0]]++});const r={raw:{},m:{},n:{}};for(const k of 'OCEAN'){const m=c[k]?s[k]/c[k]:B5N[k][0];r.m[k]=+m.toFixed(4);r.n[k]=c[k];r.raw[k]=Math.round((m-1)/4*100);r[k]=pctOf(B5N[k],m)}return r}
+ if(id==='b5x'){const s={},c={},aq=acqIdx(ans,B5X);B5X.forEach((it,i)=>{let v=ans[i];if(v==null)return;v=Math.max(1,Math.min(5,v-aq));s[it[0]]=(s[it[0]]||0)+(it[1]>0?v:6-v);c[it[0]]=(c[it[0]]||0)+1});const r={m:{},n:{}};for(const k of 'OCEAN'){r.n[k]=c[k]||0;r.m[k]=c[k]?+(s[k]/c[k]).toFixed(4):null}return r}
+ if(id==='mbx'){const s={EI:0,SN:0,TF:0,JP:0},c={EI:0,SN:0,TF:0,JP:0};MBX.forEach(([l0,l1],i)=>{const v=ans[i];if(v==null)return;const d=l0+l1;s[d]+=5-v;c[d]++});return {pts:s,cnt:c}}
+ if(id==='colx'){const s={R:0,Y:0,G:0,B:0};let n=0;ans.forEach(a=>{if(!a||a.l==null)return;n++;for(let k=0;k<4;k++)s[CK[k]]+=k===a.m?2:k===a.l?0:1});return {pts:s,n}}
  if(id==='aspects'){const s={},c={},aq=acqIdx(ans,ASP.map(([k,j])=>[k,ASPK[k][j]]));ASP.forEach(([k,j],i)=>{let v=ans[i];if(v==null)return;v=Math.max(1,Math.min(5,v-aq));s[k]=(s[k]||0)+(ASPK[k][j]>0?v:6-v);c[k]=(c[k]||0)+1});const r={raw:{}};for(const k in ASPK){const n=B5N[ASPD[k]],m=c[k]?s[k]/c[k]:n[0];r.raw[k]=Math.round((m-1)/4*100);r[k]=pctOf([n[0],n[1]*1.12],m)}return r}
- if(id==='mbti'){const s={EI:0,SN:0,TF:0,JP:0},c={EI:0,SN:0,TF:0,JP:0};MBK.forEach((it,i)=>{const v=ans[i];if(v==null)return;const d=DIM[it[0]];s[d]+=it[0]===d[0]?5-v:v-1;c[d]++});const r={};for(const d in s)r[d]=c[d]?Math.round(s[d]/(4*c[d])*100):50;const tb=d=>{for(let i=MBK.length-1;i>=0;i--){const l0=MBK[i][0];if(DIM[l0]!==d||ans[i]==null||ans[i]===3)continue;const pole=ans[i]<3?l0:d.replace(l0,'');return pole===d[0]}return true};/* exact 50/50 tie: decided by the person's most recent clear answer on that dimension, not by a default letter */
+ if(id==='mbti'){const s={EI:0,SN:0,TF:0,JP:0},c={EI:0,SN:0,TF:0,JP:0};MBK.forEach((it,i)=>{const v=ans[i];if(v==null)return;const d=DIM[it[0]];s[d]+=it[0]===d[0]?5-v:v-1;c[d]++});const r={pts:{...s},cnt:{...c}};for(const d in s)r[d]=c[d]?Math.round(s[d]/(4*c[d])*100):50;const tb=d=>{for(let i=MBK.length-1;i>=0;i--){const l0=MBK[i][0];if(DIM[l0]!==d||ans[i]==null||ans[i]===3)continue;const pole=ans[i]<3?l0:d.replace(l0,'');return pole===d[0]}return true};/* exact 50/50 tie: decided by the person's most recent clear answer on that dimension, not by a default letter */
  const L1=d=>r[d]>50||(r[d]===50&&tb(d));r.type=(L1('EI')?'E':'I')+(L1('SN')?'S':'N')+(L1('TF')?'T':'F')+(L1('JP')?'J':'P');return r}
  if(id==='colour'){const s={R:0,Y:0,G:0,B:0};let n=0;for(let i=0;i<ans.length;i++){const a=ans[i];if(!a||a.l==null)continue;n++;for(let k=0;k<4;k++)s[CK[k]]+=k===a.m?2:k===a.l?0:1}const r={};for(const k in s)r[k]=n?Math.round(s[k]/(2*n)*100):25;const o=Object.keys(s).sort((a,b)=>r[b]-r[a]);r.pri=o[0];r.sec=o[1];r.ext=Math.round((r.R+r.Y-r.G-r.B)/2);r.feel=Math.round((r.Y+r.G-r.R-r.B)/2);return r}
  const s={},c={};ans.forEach((v,i)=>{if(v==null)return;const k=itemKey(id,i);s[k]=(s[k]||0)+v;c[k]=(c[k]||0)+1});const r={};for(const k in s)r[k]=Math.round((s[k]/c[k]-1)/4*100);
@@ -173,12 +183,55 @@ const latestRaw=(u,id)=>{if(!u)return null;const l=u.results.filter(r=>r.test===
    the colour order is nudged by the Big Five profile (published DISC–Big Five correlations; weight tested in
    tests/sim2.js, +0.7 points correct main colour). Stored answers are never changed. */
 const COLPR={R:{O:.19,E:.34,A:-.39},Y:{O:.16,E:.54},G:{O:-.17,E:-.28,A:.43},B:{O:-.20,E:-.62}};
-function refineScores(u,r){if(!r||!u)return r?.scores;const s=r.scores;
- if(r.test==='big5'){const ap=latestRaw(u,'aspects');if(!ap||Math.abs((ap.ts||0)-(r.ts||0))>365*864e5)return s;const A=ap.scores,o={...s,refined:true};
-  for(const k of 'OCEAN'){const ks=Object.keys(ASPD).filter(x=>ASPD[x]===k);const za=ks.reduce((a,x)=>a+zP(A[x]),0)/ks.length;o[k]=pZ((10*zP(s[k])+8*za*0.92)/(10+8*0.92))}return o}
- if(r.test==='colour'){const B=refineScores(u,latestRaw(u,'big5'));if(!B)return s;const sc={};for(const k of CK){let p=0;for(const f in COLPR[k])p+=COLPR[k][f]*zP(B[f]);sc[k]=(s[k]-50)/12+.5*p}const o=[...CK].sort((a,b)=>sc[b]-sc[a]);return {...s,pri:o[0],sec:o[1]}}
+/* ---------- CERTAINTY (v2.9) ----------
+   A result is stated as a fact only when the app is at least 99 % sure of it, given how many and how
+   consistent the answers are; otherwise a range or the alternatives are shown. Big Five and type letters use
+   a normal true-score model (reliabilities from published α / simulation); colour, motivation colours,
+   interests and motives use a bootstrap over the person's own items. Calibration: tests/sim3.js. */
+const CERT=.99,Z99=2.5758,CFG={btf:.70,pinf:1.3,b5inf:1.10,mbinf:.85},MBA=.82,MBS=22,MBR={EI:['E',.74],SN:['O',-.72],TF:['A',-.44],JP:['C',.49]};
+const srng=seed=>{let x=(seed>>>0)||1;return()=>{x^=x<<13;x>>>=0;x^=x>>>17;x^=x<<5;x>>>=0;return x/4294967296}};
+const hsh=v=>{let h=2166136261;for(const ch of String(v))h=Math.imul(h^ch.charCodeAt(0),16777619);return h>>>0};
+function bandRange(P){const o=['lo','mid','hi'];const b=o.reduce((x,y)=>P[y]>P[x]?y:x,'mid');if(P[b]>=CERT)return [b,b];if(b!=='hi'&&P[b]+P[o[o.indexOf(b)+1]]>=CERT)return [b,o[o.indexOf(b)+1]];if(b!=='lo'&&P[b]+P[o[o.indexOf(b)-1]]>=CERT)return [o[o.indexOf(b)-1],b];return ['lo','hi']}
+function b5Posterior(k,m,n,N0){const [mu,s10,a10]=N0||B5N[k],vT=a10*s10*s10,ve=(1-a10)*s10*s10*10,vn=vT+ve/n,mean=Math.sqrt(vT)*(m-mu)/vn,sd=CFG.b5inf*Math.sqrt(ve/n/vn);const c=[PhiInv(.35),PhiInv(.65)];
+ const P={lo:Phi((c[0]-mean)/sd),hi:1-Phi((c[1]-mean)/sd)};P.mid=Math.max(0,1-P.lo-P.hi);const best=['lo','mid','hi'].reduce((x,y)=>P[y]>P[x]?y:x,'mid');
+ return {mean,sd,pct:pZ(mean),ci:[pZ(mean-Z99*sd),pZ(mean+Z99*sd)],P,best,pmax:P[best],cert:P[best]>=CERT?best:null,rng:bandRange(P),items:n}}
+const RC=new Map();
+function refineScores(u,r){if(!r||!u)return r?.scores;const dep=x=>latestRaw(u,x)?.id||'';const key=[r.id,r.test,dep('big5'),dep('aspects'),dep('b5x'),dep('mbx'),dep('colx'),(r.ans||[]).length].join('|');if(r.id!=='tmp'&&RC.has(key))return RC.get(key);const o=refine0(u,r);if(r.id!=='tmp')RC.set(key,o);return o}
+function refine0(u,r){const s=r.scores;
+ if(r.test==='big5'){if(!s.m)return s;const X=latestRaw(u,'b5x'),ap=latestRaw(u,'aspects'),o={...s,post:{},refined:false,extra:0};
+  for(const k of 'OCEAN'){let sm=s.m[k]*s.n[k],n=s.n[k];if(X&&X.base===r.id&&X.scores.n[k]){sm+=X.scores.m[k]*X.scores.n[k];n+=X.scores.n[k];o.extra+=X.scores.n[k];o.refined=true}
+   if(ap&&Math.abs((ap.ts||0)-(r.ts||0))<=365*864e5){const ks=Object.keys(ASPD).filter(x=>ASPD[x]===k);const za=ks.reduce((a,x)=>a+zP(ap.scores[x]),0)/ks.length;sm+=(B5N[k][0]+B5N[k][1]*za*.92)*6.8;n+=6.8;o.refined=true}
+   const P=b5Posterior(k,sm/n,n);o[k]=P.pct;o.post[k]=P}return o}
+ if(r.test==='aspects'){if(!s.raw)return s;const o={...s,post:{}};for(const k in ASPK){const n=B5N[ASPD[k]];/* 4-item aspect scale, α ≈ .70 → equivalent 10-item α .854, SD .906·σ4 */o.post[k]=b5Posterior(k,1+s.raw[k]/100*4,4,[n[0],n[1]*1.12*.906,.854])}return o}
+ if(r.test==='mbti'){if(!s.pts)return s;const X=latestRaw(u,'mbx'),Bp=refineScores(u,latestRaw(u,'big5')),o={...s,post:{},itemType:s.type};let ty='',code='',tp=1;
+  for(const d of ['EI','SN','TF','JP']){let p=s.pts[d],c=s.cnt[d];if(X&&X.base===r.id){p+=X.scores.pts[d];c+=X.scores.cnt[d]}const sc=c?p/(4*c)*100:50;o[d]=Math.round(sc);
+   const vT=MBA*MBS*MBS,ve=(1-MBA)*MBS*MBS*8,t2=c?ve/c/vT:1e6,xT=(sc-50)/Math.sqrt(vT);let m0=0,v0=1;if(Bp&&Bp.post){const [k,rr]=MBR[d],rp=rr;m0=rp*Bp.post[k].mean;v0=1-rp*rp*(1-Bp.post[k].sd**2)}
+   const pr=1/v0+1/t2,mean=(m0/v0+xT/t2)/pr,sd=CFG.mbinf/Math.sqrt(pr),p1=Phi(mean/sd),l=p1>=.5?d[0]:d[1],pl=Math.max(p1,1-p1);ty+=l;code+=pl>=CERT?l:'x';tp*=pl;o.post[d]={p1,pl,cert:pl>=CERT,items:c}}
+  o.type=ty;o.code=code;o.tp=tp;if(Bp&&Bp.post){const pN=Phi(Bp.post.N.mean/Bp.post.N.sd);o.at=pN>=.5?'-T':'-A';o.atCert=Math.max(pN,1-pN)>=CERT}return o}
+ if(r.test==='colour'){const X=latestRaw(u,'colx');const fr=(r.ans||[]).filter(a=>a&&a.l!=null);if(X&&X.base===r.id)fr.push(...(X.ans||[]).filter(a=>a&&a.l!=null));if(!fr.length)return s;
+  const Bp=refineScores(u,latestRaw(u,'big5'));const pred={R:0,Y:0,G:0,B:0};if(Bp&&Bp.post)for(const k of CK)for(const f in COLPR[k])pred[k]+=COLPR[k][f]*Bp.post[f].mean;
+  const sc=list=>{const t={R:0,Y:0,G:0,B:0};list.forEach(a=>{for(let k=0;k<4;k++)t[CK[k]]+=k===a.m?2:k===a.l?0:1});const o={};for(const k of CK)o[k]=t[k]/(2*list.length)*100;return o};
+  const adj=v=>{const o={};for(const k of CK)o[k]=(v[k]-50)/12+.5*pred[k];return o};const top=v=>CK.split('').reduce((x,y)=>v[y]>v[x]?y:x,'R');
+  const pc=sc(fr),A=adj(pc),o={...s};for(const k of CK)o[k]=Math.round(pc[k]);const ord=[...CK].sort((a,b)=>A[b]-A[a]);o.pri=ord[0];o.sec=ord[1];o.ext=Math.round((o.R+o.Y-o.G-o.B)/2);o.feel=Math.round((o.Y+o.G-o.R-o.B)/2);
+  const rnd=srng(hsh(r.id+fr.length)),cnt={R:0,Y:0,G:0,B:0},B=600,m=Math.max(1,Math.round(fr.length*CFG.btf));for(let b=0;b<B;b++){const smp=[];for(let j=0;j<m;j++)smp.push(fr[Math.floor(rnd()*fr.length)]);cnt[top(adj(sc(smp)))]++}
+  const P={};for(const k of CK)P[k]=cnt[k]/B;o.post={P,pmax:P[o.pri],cert:P[o.pri]>=CERT?o.pri:null,alt:[...CK].filter(k=>k!==o.pri).sort((a,b)=>P[b]-P[a])[0],frames:fr.length};return o}
+ if(['graves','riasec','motive'].includes(r.test)&&r.ans&&r.ans.length){const ks=r.test==='graves'?Object.keys(GRK):r.test==='motive'?Object.keys(MOK):[...'RIASEC'];const by={};r.ans.forEach((v,i)=>{if(v==null)return;const k=itemKey(r.test,i);(by[k]=by[k]||[]).push(v)});
+  /* parametric: scale means with a standard error from the person's answer spread pooled over all scales */
+  const o={...s,post:{}},mm={},nn={};let ss=0,df=0;for(const k of ks){const a=by[k]||[3];nn[k]=a.length;mm[k]=a.reduce((x,y)=>x+y,0)/a.length;a.forEach(v=>ss+=(v-mm[k])**2);df+=a.length-1}
+  const v=Math.max(.25,df>0?ss/df:.5),f=CFG.pinf,ord0=[...ks].sort((a,b)=>mm[b]-mm[a]||s[b]-s[a]),pw=(a,b)=>Phi((mm[a]-mm[b])/(f*Math.sqrt(v/nn[a]+v/nn[b])));
+  const pos=[0,1,2].map(q=>{let p=1;ord0.slice(q+1).forEach(k=>p*=pw(ord0[q],k));ord0.slice(0,q).forEach(k=>p*=pw(k,ord0[q]));return p});
+  const av=ks.reduce((x,k)=>x+mm[k],0)/ks.length;const above={};ks.forEach(k=>above[k]=Phi((mm[k]-av)/(f*Math.sqrt(v/nn[k]*(1-1/ks.length)))));
+  o.post={pos,above,order:ord0};return o}
  return s}
-const latest=(u,id)=>{const r=latestRaw(u,id);if(!r)return null;if(id!=='big5'&&id!=='colour')return r;return {...r,scores:refineScores(u,r)}};
+const latest=(u,id)=>{const r=latestRaw(u,id);if(!r)return null;if(!['big5','colour','mbti','aspects','graves','riasec','motive'].includes(id))return r;return {...r,scores:refineScores(u,r)}};
+/* adaptive follow-up: next item from the pool for the least certain scale, or null when all are ≥ 99 % */
+const XOF={big5:'b5x',mbti:'mbx',colour:'colx'};
+function nextAd(u,id,d){const base=latestRaw(u,T[id].ad);if(!base)return null;const ans=(d.ans&&d.ans[id])||[];const used=new Set(d.order||[]);
+ const tmp={id:'tmp',test:id,base:base.id,ts:Date.now(),ans:[...ans],scores:score(id,ans)};const uu={...u,results:[...u.results,tmp]};
+ if(id==='b5x'){const B=refine0(uu,base);const unc=[...'OCEAN'].filter(k=>!B.post[k].cert).sort((a,b)=>B.post[a].pmax-B.post[b].pmax);for(const k of unc){const i=B5X.findIndex((it,j)=>it[0]===k&&!used.has(j));if(i>=0)return i}return null}
+ if(id==='mbx'){const J=refine0(uu,base);const unc=['EI','SN','TF','JP'].filter(x=>!J.post[x].cert).sort((a,b)=>J.post[a].pl-J.post[b].pl);for(const x of unc){const i=MBX.findIndex(([l0,l1],j)=>l0+l1===x&&!used.has(j));if(i>=0)return i}return null}
+ if(id==='colx'){const C=refine0(uu,base);if(C.post&&C.post.cert)return null;for(let i=0;i<T.colx.n;i++)if(!used.has(i))return i;return null}
+ return null}
 
 /* ---------- CHARTS ---------- */
 function bars(rows){return rows.map(r=>`<button class="bar" data-ex="${r.k}"><span>${esc(r.l)}</span><span class="bt"><i style="width:${r.v}%;background:${r.c}"></i>${r.ci?`<u style="left:${r.ci[0]}%;width:${r.ci[1]-r.ci[0]}%"></u>`:r.e?`<u style="left:${Math.max(0,r.v-r.e)}%;width:${Math.min(100,r.v+r.e)-Math.max(0,r.v-r.e)}%"></u>`:''}<b style="left:35%"></b><b style="left:65%"></b></span><span class="bv">${r.v}</span></button>`).join('')}
@@ -218,6 +271,13 @@ function demoNotes(u){const n=[],D=L.demo;const a=+u.age;
  if(u.comm&&D[u.comm])n.push(D[u.comm]);n.push(...cultNotes(u.cult));return n}
 
 /* ---------- QUESTS ---------- */
+/* v2.9 growth: 18 challenges per mission in 6 levels of 3. A challenge is mastered after 3 attempts rated 4–5;
+   a level unlocks when 2 challenges of the previous level are mastered; a mission is complete at 18/18. */
+const QPL=3,QMS=3;
+function qState(u,k){const Q=L.quests[k];const Lg=(u.log||[]).filter(l=>l.type==='challenge'&&l.quest===k);const n=Q?Q.ch.length:6;
+ const good=[...Array(n)].map((_,i)=>Lg.filter(l=>l.ci===i&&(l.rating||0)>=4).length),tries=[...Array(n)].map((_,i)=>Lg.filter(l=>l.ci===i).length),mast=good.map(g=>g>=QMS);
+ const lv=Math.ceil(n/QPL),open=[true];for(let L2=1;L2<lv;L2++){const prev=mast.slice((L2-1)*QPL,L2*QPL).filter(Boolean).length;open.push(open[L2-1]&&prev>=2)}
+ return {n,good,tries,mast,open,done:mast.filter(Boolean).length}}
 const QK=['calm','assert','follow','open','empathy','flex','connect','energy','strength'];
 function priorities(u){const B=latest(u,'big5')?.scores,C=latest(u,'colour')?.scores,M=latest(u,'motive')?.scores;const p={};const v=(x,d=50)=>x==null?d:x;
  const Mr=M?relScores(M,Object.keys(MOK)):null;p.calm=v(B?.N)+(Mr&&Mr.ACC>66?8:0)+(Mr&&Mr.TRA>66?5:0);p.assert=B?((100-B.E)+B.A)/2:50;p.follow=B?100-B.C:50;p.open=B?100-B.O:45;p.empathy=B?100-B.A:50;p.flex=B?(B.C+B.N)/2:45;p.connect=B?100-B.E:45;p.energy=52;p.strength=54;
@@ -243,25 +303,33 @@ function agreement(B,J,C,M,ord){const Y=L.syn,D=[];const Mo=ord!=null?(ord-50)/2
    preference on both scores given published MBTI–Big Five correlations (.74 E, .72 O, .44 A, .49 C;
    McCrae & Costa 1989) and the scores' reliabilities. In practice this only flips near-ties. */
 const MBW={EI:['E',.25],SN:['O',-.25],TF:['A',-.10],JP:['C',.11]};
-function typeOf(J,B){if(!J)return null;if(!B)return J.type;let ty='';for(const d of ['EI','SN','TF','JP']){const [k,w]=MBW[d];const z=(J[d]-50)/MBSD+w*zP(B[k]);ty+=z>0||(z===0&&J.type.includes(d[0]))?d[0]:d[1]}return ty}
+function typeOf(J,B){if(!J)return null;if(J.post)return J.type;if(!B)return J.type;let ty='';for(const d of ['EI','SN','TF','JP']){const [k,w]=MBW[d];const z=(J[d]-50)/MBSD+w*zP(B[k]);ty+=z>0||(z===0&&J.type.includes(d[0]))?d[0]:d[1]}return ty}
 const b5Type=B=>(B.E>=50?'E':'I')+(B.O>=50?'N':'S')+(B.A>=50?'F':'T')+(B.C>=50?'J':'P');
 const atOf=B=>B?(B.N>=50?'-T':'-A'):'';
+/* ---------- CERTAINTY LABELS ---------- */
+const bandLbl=p=>!p?'':p.cert?t(p.cert):p.rng[0]===p.rng[1]?t(p.rng[0]):(p.rng[0]==='lo'&&p.rng[1]==='hi')?t('certAny'):t('certRange',{a:t(p.rng[0]),b:t(p.rng[1])});
+const b5Lbl=(B,k)=>B&&B.post&&L.ui.certAny?bandLbl(B.post[k]):t(band(B[k]));
+const pp=x=>Math.round(x*100);
+const typeLbl=(J,B)=>J&&J.post&&L.ui.certAny?(J.code===J.type?J.type+(J.atCert?J.at:''):J.code):typeOf(J,B)+atOf(B);
+const colLbl=C=>C&&C.post&&L.ui.orAlt?(C.post.cert?L.col[C.pri].n:t('orAlt',{a:L.col[C.pri].n,b:L.col[C.post.alt].n})):L.col[C.pri].n;
+const topLbl=(S,names)=>S&&S.post&&L.ui.orAlt?(S.post.pos[0]>=CERT?names(S.post.order[0]):t('orAlt',{a:names(S.post.order[0]),b:names(S.post.order[1])})):names(S.post?S.post.order[0]:S.pri);
+const strongMot=M=>{const ks=Object.keys(MOK),Mr=relScores(M,ks),hi=ks.filter(k=>Mr[k]>=67).sort((a,b)=>Mr[b]-Mr[a]);if(!M.post)return {sure:hi,prob:[]};return {sure:hi.filter(k=>M.post.above[k]>=CERT),prob:hi.filter(k=>M.post.above[k]<CERT)}};
 /* ---------- SYNTHESIS ---------- */
 function synth(u){const B=latest(u,'big5')?.scores,J=latest(u,'mbti')?.scores,C=latest(u,'colour')?.scores,G=latest(u,'graves')?.scores,M=latest(u,'motive')?.scores,R=latest(u,'riasec')?.scores;const Y=L.syn;
  const S={en:[],dr:[],tr:[],sum:[],cons:[]};const add=(a,x,src)=>{if(!S[a].some(z=>z.t===x))S[a].push({t:x,src})};
  if(B){const b=k=>band(B[k]),sb=Y.srcB5;
-  S.sum.push(sub(Y.sumB5,{x:[...'OCEAN'].map(k=>L.b5i[k].s+' '+t(b(k))).join(', ')}));
+  S.sum.push(sub(Y.sumB5,{x:[...'OCEAN'].map(k=>L.b5i[k].s+' '+b5Lbl(B,k)).join(', ')}));
   if(b('E')==='hi'){add('en',Y.eHi_en,sb);add('dr',Y.eHi_dr,sb)}if(b('E')==='lo'){add('en',Y.eLo_en,sb);add('dr',Y.eLo_dr,sb)}
   if(b('O')==='hi'){add('en',Y.oHi_en,sb);add('dr',Y.oHi_dr,sb)}if(b('O')==='lo'){add('en',Y.oLo_en,sb);add('dr',Y.oLo_dr,sb)}
   if(b('C')==='hi'){add('en',Y.cHi_en,sb);add('tr',Y.cHi_tr,sb)}if(b('C')==='lo'){add('en',Y.cLo_en,sb);add('dr',Y.cLo_dr,sb)}
   if(b('A')==='hi'){add('en',Y.aHi_en,sb);add('tr',Y.aHi_tr,sb)}if(b('A')==='lo'){add('en',Y.aLo_en,sb);add('dr',Y.aLo_dr,sb)}
   if(b('N')==='hi'){add('tr',Y.nHi_tr,sb);add('en',Y.nHi_en,sb)}if(b('N')==='lo')add('en',Y.nLo_en,sb)}
- if(J){const T2=typeOf(J,B),ty=L.types[T2];S.sum.push(sub(Y.sumMB,{t:T2+atOf(B),n:ty[0],d:ty[1]}));if(J.JP>=60)add('tr',Y.jJ_tr,Y.srcMB);if(J.JP<=40)add('dr',Y.jP_dr,Y.srcMB)}
- if(C){const p=L.col[C.pri];S.sum.push(sub(Y.sumCol,{p:p.n,d:p.d,s:L.col[C.sec].n,c:p.core}));add('en',p.en,Y.srcCol);add('dr',p.dr,Y.srcCol);add('tr',p.tr,Y.srcCol)}
- if(G){const p=L.gri[G.pri],q=L.gri[G.sec];S.sum.push(sub(Y.sumGr,{p:p.n,t:p.t,s:q.n,st:q.t,c:p.core}));add('en',p.en,Y.srcGr);add('dr',p.dr,Y.srcGr)}
+ if(J){const T2=typeOf(J,B),ty=L.types[T2];S.sum.push(sub(Y.sumMB,{t:typeLbl(J,B),n:ty[0],d:ty[1]})+(J.post&&J.code!==J.type&&L.ui.typeMost?' '+t('typeMost',{t:J.type,p:pp(J.tp)}):''));if(J.JP>=60)add('tr',Y.jJ_tr,Y.srcMB);if(J.JP<=40)add('dr',Y.jP_dr,Y.srcMB)}
+ if(C){const p=L.col[C.pri];S.sum.push(sub(Y.sumCol,{p:colLbl(C),d:p.d,s:L.col[C.sec].n,c:p.core}));add('en',p.en,Y.srcCol);add('dr',p.dr,Y.srcCol);add('tr',p.tr,Y.srcCol)}
+ if(G){const p=L.gri[G.pri],q=L.gri[G.sec];S.sum.push(sub(Y.sumGr,{p:topLbl(G,k=>L.gri[k].n),t:p.t,s:q.n,st:q.t,c:p.core}));add('en',p.en,Y.srcGr);add('dr',p.dr,Y.srcGr)}
  if(M){const ks=Object.keys(MOK),Mr=relScores(M,ks),hi=ks.filter(k=>Mr[k]>=67).sort((a,b)=>Mr[b]-Mr[a]),lo=ks.filter(k=>Mr[k]<=33);
-  if(hi.length)S.sum.push(sub(Y.sumMot,{x:hi.slice(0,4).map(k=>L.moti[k][0]).join(', ')}));hi.slice(0,5).forEach(k=>{add('en',L.moti[k][1],Y.srcMot);add('tr',L.moti[k][2],Y.srcMot)});lo.slice(0,3).forEach(k=>add('dr',sub(Y.motLo,{x:L.moti[k][0]}),Y.srcMot))}
- if(R)S.sum.push(sub(Y.sumRia,{c:R.code,x:R.code.split('').map(k=>L.riai[k][0]).join(', ')}));
+  {const sm=strongMot(M);if(sm.sure.length)S.sum.push(sub(Y.sumMot,{x:sm.sure.slice(0,4).map(k=>L.moti[k][0]).join(', ')}));if(sm.prob.length&&L.ui.motProb)S.sum.push(t('motProb',{x:sm.prob.slice(0,4).map(k=>L.moti[k][0]).join(', ')}))}hi.slice(0,5).forEach(k=>{add('en',L.moti[k][1],Y.srcMot);add('tr',L.moti[k][2],Y.srcMot)});lo.slice(0,3).forEach(k=>add('dr',sub(Y.motLo,{x:L.moti[k][0]}),Y.srcMot))}
+ if(R)S.sum.push(sub(Y.sumRia,{c:R.code,x:R.code.split('').map(k=>L.riai[k][0]).join(', ')})+(R.post&&L.ui.riaCert?' '+t('riaCert',{a:pp(R.post.pos[0]),b:pp(R.post.pos[1]),c:pp(R.post.pos[2])}):''));
  S.cons=agreement(B,J,C,M).filter(x=>x.a.length>1).map(x=>({...x,n:x.n,msg:x.cat==='ok'?Y.consOk:x.cat==='part'?Y.consPart:Y.consMix}));
  return S}
 
@@ -300,7 +368,7 @@ function portraitFigs(u){const B=latest(u,'big5')?.scores,J=latest(u,'mbti')?.sc
 /* ---------- PERSONAL PORTRAIT (narrative) ---------- */
 const lj=a=>{a=a.filter(Boolean);try{return new Intl.ListFormat(LG,{type:'conjunction'}).format(a)}catch(e){return a.join(', ')}};
 function b5Paras(B,A,N2){const N=L.nar,out={};const AP={O:['INTL','AEST'],C:['INDU','ORDL'],E:['ENTH','ASSR'],A:['COMP','POL'],N:['VOL','WIT']};
- for(const k of 'OCEAN'){const ps=[(N2?sub(N2.pctLead,{t:L.b5i[k].n,p:B[k]})+' ':'')+N.b5[k][band(B[k])]];if(A){const [x,y]=AP[k];if(A[x]-A[y]>=15)ps.push(N.asp[k][0]);else if(A[y]-A[x]>=15)ps.push(N.asp[k][1])}out[k]=ps.join(' ')}return out}
+ for(const k of 'OCEAN'){const po=B.post&&B.post[k],N3=L.nar3;const ps=[(N2?sub(N2.pctLead,{t:L.b5i[k].n,p:B[k]})+' ':'')+(po&&!po.cert&&N3?sub(N3.hedge,{r:bandLbl(po)})+' ':'')+N.b5[k][band(B[k])]];if(A){const [x,y]=AP[k];if(A[x]-A[y]>=15)ps.push(N.asp[k][0]);else if(A[y]-A[x]>=15)ps.push(N.asp[k][1])}out[k]=ps.join(' ')}return out}
 function portrait(u){const N=L.nar;if(!N)return [];const B=latest(u,'big5')?.scores,A=latest(u,'aspects')?.scores,J=latest(u,'mbti')?.scores,C=latest(u,'colour')?.scores,G=latest(u,'graves')?.scores,M=latest(u,'motive')?.scores,Ri=latest(u,'riasec')?.scores;
  const ch={intro:[],think:[],people:[],work:[],drive:[],press:[],fit:[],next:[]};const N2=L.nar2;const bp=B?b5Paras(B,A,N2):null;
  let W=null;if(C){const k0=wheelKey(C);if(k0){const k=k0==='BAL'?(ADJ[C.pri+C.sec]||C.pri):k0;W=L.wt[k]}}
@@ -322,7 +390,7 @@ function portrait(u){const N=L.nar;if(!N)return [];const B=latest(u,'big5')?.sco
  if(Ri){const c=Ri.code;ch.work.push(sub(N.ria,{c,a1:L.riai[c[0]][1],a2:L.riai[c[1]][1],j:L.riai[c[0]][2]}));if(L.occ&&L.ui.careerPortrait)ch.work.push(t('careerPortrait',{x:lj(careerMatches(Ri).slice(0,5).map(m=>L.occ[m.k]))}))}
  // drive
  if(G){const p=L.gri[G.pri],q=L.gri[G.sec];ch.drive.push(sub(N.gr,{p:p.n,t:p.t,core:p.core,en:p.en,dr:p.dr}));ch.drive.push(sub(N.grSec,{p:q.n,t:q.t,core:q.core}))}
- if(M){const ks=Object.keys(MOK),Mr=relScores(M,ks),hi=ks.filter(k=>Mr[k]>=67).sort((a,b)=>Mr[b]-Mr[a]).slice(0,4),lo=ks.filter(k=>Mr[k]<=33).sort((a,b)=>Mr[a]-Mr[b]).slice(0,3);
+ if(M){const ks=Object.keys(MOK),Mr=relScores(M,ks),sm=strongMot(M),hi=sm.sure.slice(0,4),lo=ks.filter(k=>Mr[k]<=33).sort((a,b)=>Mr[a]-Mr[b]).slice(0,3);
   if(hi.length)ch.drive.push(sub(N.motHi,{x:lj(hi.map(k=>L.moti[k][0])),y:hi.map(k=>L.moti[k][1]).join('; ')}));if(lo.length)ch.drive.push(sub(N.motLo,{x:lj(lo.map(k=>L.moti[k][0]))}))}
  if(!G&&!M){const S=synth(u);if(S.en.length)ch.drive.push(sub(N.enTxt,{x:S.en.slice(0,4).map(x=>x.t).join('; ')}));if(S.dr.length)ch.drive.push(sub(N.drTxt,{x:S.dr.slice(0,4).map(x=>x.t).join('; ')}))}
  // pressure
@@ -353,7 +421,7 @@ const scnOpt=(si,oi,g)=>{const S=scnSet(g),K=g==='L'?SCKL:SCK;return {txt:S[si].
 /* ---------- XP / BADGES ---------- */
 function act(u,type,data,xp){u.log=u.log||[];u.log.push({ts:Date.now(),date:today(),type,...data});u.xp=(u.xp||0)+xp;save()}
 function streak(u){const days=new Set((u.log||[]).map(l=>l.date));let n=0;const d=new Date();if(!days.has(ymd(d)))d.setDate(d.getDate()-1);while(days.has(ymd(d))){n++;d.setDate(d.getDate()-1)}return n}
-function badges(u){const Lg=u.log||[],R=u.results;const ids=new Set(R.map(r=>r.test));const qd=QK.some(q=>new Set(Lg.filter(l=>l.type==='challenge'&&l.quest===q).map(l=>l.ci)).size>=6);const st=streak(u);
+function badges(u){const Lg=u.log||[],R=u.results;const ids=new Set(R.map(r=>r.test));const qd=QK.some(q=>L.quests[q]&&qState(u,q).done>=L.quests[q].ch.length);const st=streak(u);
  return [R.length>0,CORE.every(x=>ids.has(x)),Lg.some(l=>l.type==='battery'),ORDER.some(x=>R.filter(r=>r.test===x).length>1),st>=3,st>=7,qd,Lg.filter(l=>l.type==='scenario').length>=5,(u.objectives||[]).length>0].map((on,i)=>[L.badges[i],on])}
 
 /* ---------- ROUTER ---------- */
@@ -414,7 +482,7 @@ function viewHome(u){const pr=priorities(u).slice(0,3);const d=u.draft;const ids
  ${!(u.cult&&u.cult.confirmed)?`<div class="card" style="border-top:4px solid var(--acc)"><h3>${t('culPromptT')}</h3><p>${t('culPromptX')}</p><button class="acc" data-go="culture">${t('start')}</button></div>`:''}
  ${d?`<div class="card"><h3>${t('contTitle')}</h3><p class="mut">${esc(t('contInfo',{t:TN(d.queue[d.qi]),i:d.i+1,n:T[d.queue[d.qi]].n}))}</p><button class="acc" data-act="resume">${t('resume')}</button> <button data-act="dropdraft">${t('discard')}</button></div>`:''}
  <div class="card"><div class="row" style="justify-content:space-between"><h3 style="margin:0">${t('level',{n:lv})}</h3><span class="chip">${t('streak',{n:st})}</span></div><div class="prog" style="margin:10px 0"><i style="width:${xpin}%"></i></div><p class="mut">${t('xpInfo',{xp:u.xp||0,r:100-xpin,n:lv+1})}</p></div>
- <div class="card"><h3>${t('glance')}</h3>${ids.size?`<div class="row" dir="ltr">${B?`<span class="chip">OCEAN ${[...'OCEAN'].map(k=>k+B[k]).join(' ')}</span>`:''}${J?`<span class="chip">${J.type}${B?(B.N>=50?'-T':'-A'):''}</span>`:''}${C?`<span class="chip" style="border-color:var(--${C.pri})">${esc(L.col[C.pri].n)} / ${DL[C.pri]}</span>`:''}${G?`<span class="chip" style="border-color:${GRC[G.pri]}">${esc(t('chipMot',{x:L.gri[G.pri].n}))}</span>`:''}${R?`<span class="chip">${t('chipHol',{c:R.code})}</span>`:''}</div><p style="margin-top:12px"><button class="pri" data-go="synthesis">${t('openSynth')}</button></p>`:`<p>${t('quickTxt')}</p><p><button class="acc" data-startq="${QUICK.join(',')}">${t('quickBtn')}</button></p><p class="mut">${t('noTests')}</p><div class="row"><button data-start="battery">${t('startBattery')}</button><button data-go="tests">${t('chooseModule')}</button></div>`}</div>
+ <div class="card"><h3>${t('glance')}</h3>${ids.size?`<div class="row" dir="ltr">${B?`<span class="chip">OCEAN ${[...'OCEAN'].map(k=>k+B[k]).join(' ')}</span>`:''}${J?`<span class="chip">${typeLbl(J,B)}</span>`:''}${C?`<span class="chip" style="border-color:var(--${C.pri})">${esc(L.col[C.pri].n)} / ${DL[C.pri]}</span>`:''}${G?`<span class="chip" style="border-color:${GRC[G.pri]}">${esc(t('chipMot',{x:L.gri[G.pri].n}))}</span>`:''}${R?`<span class="chip">${t('chipHol',{c:R.code})}</span>`:''}</div><p style="margin-top:12px"><button class="pri" data-go="synthesis">${t('openSynth')}</button></p>`:`<p>${t('quickTxt')}</p><p><button class="acc" data-startq="${QUICK.join(',')}">${t('quickBtn')}</button></p><p class="mut">${t('noTests')}</p><div class="row"><button data-start="battery">${t('startBattery')}</button><button data-go="tests">${t('chooseModule')}</button></div>`}</div>
  <div class="card"><h3>${t('recQuests')}</h3>${pr.map(q=>`<p><button data-quest="${q.k}" style="width:100%;text-align:start">${esc(L.quests[q.k].n)} <span class="mut">· ${t('priority',{n:q.p})}</span></button></p>`).join('')}<p class="mut">${t('prioNote')}</p></div>
  <div class="card"><h3>${t('practise')}</h3><p>${t('practiseTxt')}</p><button data-go="scenarios">${t('openScen')}</button></div>`}
 
@@ -426,24 +494,41 @@ function viewTests(u){return `<h1>${t('tests')}</h1>
  ${ORDER.map(x=>{const D=L.tests[x],l=latest(u,x);return `<div class="card"><h3>${esc(D.name)}</h3><p>${esc(D.what)}</p><p class="mut">${t(T[x].kind==='ips'?'nGroups':'nQuestions',{n:T[x].n})} · ${t('aboutMin',{n:T[x].min})} · ${t('support')} <span class="stars">${stars(T[x].stars)}</span>${l?' · '+t('lastTaken',{d:fmtDate(l.date)}):''}</p><div class="row"><button class="pri" data-start="${x}">${t(l?'retake':'start')}</button>${l?`<button data-res="${l.id}">${t('viewResult')}</button>`:''}</div></div>`}).join('')}
  <p class="mut">${t('starsNote',{link:`<a href="#about">${t('aboutLinkShort')}</a>`})}</p>`}
 
-function startTests(queue,battery){const u=U();u.draft={queue,qi:0,i:0,ans:{},battery,pick:null};save();go('run')}
-function viewRun(u){const d=u.draft;if(!d)return viewHome(u);const id=d.queue[d.qi],n=T[id].n,a=d.ans[id]||(d.ans[id]=[]),i=d.i;
- const head=`<div class="prog"><i style="width:${Math.round(i/n*100)}%"></i></div><p class="mut" style="margin-top:8px">${esc(TN(id))} · ${i+1} / ${n}${d.queue.length>1?' · '+t('moduleOf',{i:d.qi+1,n:d.queue.length}):''}</p>${i===0?`<p class="ex">${esc(L.tests[id].instr)}</p>`:''}`;
+function startTests(queue,battery){const u=U();const d={queue,qi:0,i:0,ans:{},battery,pick:null};if(T[queue[0]]&&T[queue[0]].ad){const f=nextAd(u,queue[0],{order:[],ans:{}});if(f==null){toast(t('settledAll'));return}d.order=[f];d.ans[queue[0]]=[]}u.draft=d;save();go('run')}
+function certFoot(u,id){const xid=XOF[id];if(!xid||!L.ui.xBtn)return '';const base=latestRaw(u,id);if(!base)return '';const S=refineScores(u,base);if(!S||!S.post)return '';let unc=0;
+ if(id==='big5')unc=[...'OCEAN'].filter(k=>!S.post[k].cert).length;if(id==='mbti')unc=['EI','SN','TF','JP'].filter(d=>!S.post[d].cert).length;if(id==='colour')unc=S.post.cert?0:1;
+ const X=latestRaw(u,xid),done=X&&X.base===base.id;
+ return `<p class="mut">${unc?esc(t('nUnsettled',{n:unc})):esc(t('settledAll'))}</p>${unc&&!done?`<p><button class="acc" data-startq="${xid}">${t('xBtn')}</button></p>`:''}`}
+function certHTML(u){const B=latest(u,'big5')?.scores,J=latest(u,'mbti')?.scores,C=latest(u,'colour')?.scores,G=latest(u,'graves')?.scores,R=latest(u,'riasec')?.scores,M=latest(u,'motive')?.scores;const rows=[];
+ const row=(l,v,p)=>rows.push(`<tr><td><b>${esc(l)}</b><br><span class="mut" style="font-size:13px">${p}</span></td><td style="text-align:end">${esc(v)}</td></tr>`);const ok=x=>x>=CERT?`<span style="color:var(--ok)">✓ ${pp(x)} %</span>`:`${pp(x)} %`;
+ if(B&&B.post)for(const k of 'OCEAN'){const p=B.post[k];row(L.b5i[k].s,b5Lbl(B,k),`${ok(p.pmax)} · ${esc(t('ci99',{a:p.ci[0],b:p.ci[1]}))}`)}
+ if(J&&J.post){row(TN('mbti'),typeLbl(J,B),ok(J.tp));['EI','SN','TF','JP'].forEach((d,i)=>row('  '+L.mbi[d][0].split(' (')[0]+' / '+L.mbi[d][1].split(' (')[0],J.type[i],ok(J.post[d].pl)))}
+ if(C&&C.post)row(TN('colour'),colLbl(C),ok(C.post.pmax));
+ if(G&&G.post)row(TN('graves'),topLbl(G,k=>L.gri[k].n),ok(G.post.pos[0]));
+ if(R&&R.post)row(TN('riasec'),L.riai[R.post.order[0]][0],ok(R.post.pos[0]));
+ if(M&&M.post){const sm=strongMot(M);[...sm.sure,...sm.prob].slice(0,5).forEach(k=>row(L.moti[k][0],t('hi'),ok(M.post.above[k])))}
+ if(!rows.length)return '';return `<p class="mut">${t('certNote')}</p><table class="ctab"><tbody>${rows.join('')}</tbody></table>${['big5','mbti','colour'].map(x=>latestRaw(u,x)?certFoot(u,x):'').join('')}`}
+function viewRun(u){const d=u.draft;if(!d)return viewHome(u);const id=d.queue[d.qi],n=T[id].n,a=d.ans[id]||(d.ans[id]=[]),i=d.i,ii=curIdx(d);
+ const head=`<div class="prog"><i style="width:${Math.round(i/n*100)}%"></i></div><p class="mut" style="margin-top:8px">${esc(TN(id))} · ${T[id].ad?esc(t('xProg',{i:i+1})):`${i+1} / ${n}`}${d.queue.length>1?' · '+t('moduleOf',{i:d.qi+1,n:d.queue.length}):''}</p>${i===0?`<p class="ex">${esc(L.tests[id].instr)}</p>`:''}`;
  const foot=`<div class="row" style="margin-top:18px"><button data-act="prev"${i===0&&d.pick==null?' disabled':''}>${t('back')}</button><button data-act="pause">${t('pause')}</button></div>`;
- if(T[id].kind==='lik')return head+`<p class="q">${esc(itemText(id,i))}</p><div class="opts">${L.scales[T[id].scale].map((l,k)=>`<button data-ans="${k+1}" class="${a[i]===k+1?'sel':''}">${esc(l)}</button>`).join('')}</div>`+foot;
- if(T[id].kind==='bip'){const fl=MBFLIP.includes(i),it0=L.mbItems[i],it=fl?[it0[1],it0[0]]:it0,v=a[i]?(fl?6-a[i]:a[i]):3,sz=[34,24,16,24,34];return head+`<p class="mut" style="text-align:center">${t('slHint')}</p><div class="bip" dir="ltr"><div style="border-inline-start:5px solid var(--band)">${esc(it[0])}</div><div style="text-align:end;border-inline-end:5px solid var(--acc)">${esc(it[1])}</div></div>
+ if(T[id].kind==='lik')return head+`<p class="q">${esc(itemText(id,ii))}</p><div class="opts">${L.scales[T[id].scale].map((l,k)=>`<button data-ans="${k+1}" class="${a[ii]===k+1?'sel':''}">${esc(l)}</button>`).join('')}</div>`+foot;
+ if(T[id].kind==='bip'){const fl=flipAt(id,ii),it0=id==='mbx'?L.mbxI[ii]:L.mbItems[ii],it=fl?[it0[1],it0[0]]:it0,v=a[ii]?(fl?6-a[ii]:a[ii]):3,sz=[34,24,16,24,34];return head+`<p class="mut" style="text-align:center">${t('slHint')}</p><div class="bip" dir="ltr"><div style="border-inline-start:5px solid var(--band)">${esc(it[0])}</div><div style="text-align:end;border-inline-end:5px solid var(--acc)">${esc(it[1])}</div></div>
  <div class="sld" dir="ltr"><input type="range" id="sl" min="1" max="5" step="1" value="${v}" aria-label="${esc(it[0]+' — '+it[1])}"><div class="ticks">${[1,2,3,4,5].map(k=>`<button type="button" data-tick="${k}" class="${k===v?'on':''}" aria-label="${esc(L.scales.bip[k-1])}"><i style="width:${sz[k-1]}px;height:${sz[k-1]}px"></i></button>`).join('')}</div></div>
  <p id="slcap" style="text-align:center;font-weight:700">${esc(L.scales.bip[v-1])}</p><p style="text-align:center"><button class="acc" data-slnext="1" style="min-width:160px">${t('next')}</button></p>`+foot}
- const set=L.colWords[i],ord=[0,1,2,3].map(k=>(k+i)%4);if(i%2)ord.reverse();const cur=a[i]||{};const stage=d.pick==null?'m':'l';
+ const set=id==='colx'?L.colxW[ii]:L.colWords[ii],ord=[0,1,2,3].map(k=>(k+i)%4);if(i%2)ord.reverse();const cur=a[ii]||{};const stage=d.pick==null?'m':'l';
  return head+`<p class="q">${t(stage==='m'?'most':'least')}</p><div class="opts">${ord.map(k=>`<button data-ips="${k}" class="${(stage==='m'?cur.m:cur.l)===k?'sel':''}"${stage==='l'&&k===d.pick?' disabled':''}>${esc(set[k])}</button>`).join('')}</div>`+foot}
-function answer(v){const u=U(),d=u.draft,id=d.queue[d.qi];d.ans[id][d.i]=v;advance(u)}
-function advance(u){const d=u.draft,id=d.queue[d.qi];const now=Date.now();d.tm=d.tm||{};(d.tm[id]=d.tm[id]||[])[d.i]=d.last?Math.min(now-d.last,600000):null;d.last=now;d.i++;if(d.i>=T[id].n){finishTest(u);return}save();render();scrollTo(0,0)}
-function finishTest(u){const d=u.draft,id=d.queue[d.qi];const r={id:uid(),test:id,date:today(),ts:Date.now(),scores:score(id,d.ans[id]),sv:3,ans:d.ans[id],tm:(d.tm&&d.tm[id])||[],lang:LG};u.results.push(r);act(u,'test',{test:id,rid:r.id},30);
- if(d.qi<d.queue.length-1){d.qi++;d.i=0;d.pick=null;save();$('app').innerHTML=`<h1>${esc(t('testDone',{t:TN(id)}))}</h1><p>${t('nextInfo',{t:esc(TN(d.queue[d.qi])),n:T[d.queue[d.qi]].n})}</p><div class="row"><button class="acc" data-act="resume">${t('cont')}</button><button data-res="${r.id}">${t('peek')}</button><button data-act="pausehome">${t('pauseHere')}</button></div>`;scrollTo(0,0);return}
- const bat=d.battery&&d.queue.length>1;u.draft=null;if(bat)act(u,'battery',{},50);save();if(bat)go('synthesis');else go('result',r.id)}
+const curIdx=d=>{const id=d.queue[d.qi];return T[id].ad?(d.order||[])[d.i]:d.i};const flipAt=(id,ii)=>id==='mbx'?ii%2===1:MBFLIP.includes(ii);
+function answer(v){const u=U(),d=u.draft,id=d.queue[d.qi];(d.ans[id]=d.ans[id]||[])[curIdx(d)]=v;advance(u)}
+function advance(u){const d=u.draft,id=d.queue[d.qi];const now=Date.now();d.tm=d.tm||{};(d.tm[id]=d.tm[id]||[])[d.i]=d.last?Math.min(now-d.last,600000):null;d.last=now;d.i++;if(T[id].ad){if(d.i>=d.order.length){const nx=d.order.length>=T[id].n?null:nextAd(u,id,d);if(nx==null){finishTest(u);return}d.order.push(nx)}}else if(d.i>=T[id].n){finishTest(u);return}save();render();scrollTo(0,0)}
+function finishTest(u){const d=u.draft,id=d.queue[d.qi];const r={id:uid(),test:id,date:today(),ts:Date.now(),scores:score(id,d.ans[id]||[]),sv:4,ans:d.ans[id]||[],tm:(d.tm&&d.tm[id])||[],lang:LG};if(T[id].ad)r.base=latestRaw(u,T[id].ad)?.id;u.results.push(r);
+ {const xid=XOF[id];if(xid&&!d.queue.includes(xid)){const f=nextAd(u,xid,{order:[],ans:{}});if(f!=null)d.queue.splice(d.qi+1,0,xid)}}
+ const prepNext=()=>{const nid=d.queue[d.qi];if(T[nid].ad){d.order=[];const f=nextAd(u,nid,{order:[],ans:{}});if(f==null)return false;d.order=[f]}return true};act(u,'test',{test:id,rid:r.id},30);
+ while(d.qi<d.queue.length-1){d.qi++;d.i=0;d.pick=null;d.ans[d.queue[d.qi]]=d.ans[d.queue[d.qi]]||[];if(prepNext())break;d.queue.splice(d.qi,1);d.qi--;if(d.qi>=d.queue.length-1)break}
+ if(d.qi<d.queue.length&&d.queue[d.qi]!==id){const nid=d.queue[d.qi];save();$('app').innerHTML=`<h1>${esc(t('testDone',{t:TN(id)}))}</h1><p>${T[nid].ad?esc(t('xIntro',{x:TN(T[nid].ad)})):t('nextInfo',{t:esc(TN(nid)),n:T[nid].n})}</p><div class="row"><button class="acc" data-act="resume">${t('cont')}</button><button data-res="${r.id}">${t('peek')}</button><button data-act="pausehome">${t('pauseHere')}</button></div>`;scrollTo(0,0);return}
+ const bat=d.battery&&d.queue.filter(x=>!T[x].ad).length>1;u.draft=null;if(bat)act(u,'battery',{},50);save();if(bat)go('synthesis');else go('result',T[id].ad?(r.base||r.id):r.id)}
 
 function explainBox(id,s,k){
- if(id==='big5'){const i=L.b5i[k];if(!i)return'';const b=band(s[k]);return `<b>${esc(i.n)}: ${esc(t('pctShort',{p:s[k]}))} (${t(b)})</b><br>${esc(t('pctOf',{p:s[k]}))}<br>${esc(i[b])}<br><span class="mut">${t('highC')} ${esc(i.hi)} ${t('lowC')} ${esc(i.lo)}</span>`}
+ if(id==='big5'){const i=L.b5i[k];if(!i)return'';const b=band(s[k]);return `<b>${esc(i.n)}: ${esc(t('pctShort',{p:s[k]}))} (${esc(b5Lbl(s,k))})</b>${s.post&&L.ui.ci99?'<br>'+esc(t('ci99',{a:s.post[k].ci[0],b:s.post[k].ci[1]})):''}<br>${esc(t('pctOf',{p:s[k]}))}<br>${esc(i[b])}<br><span class="mut">${t('highC')} ${esc(i.hi)} ${t('lowC')} ${esc(i.lo)}</span>`}
  if(id==='colour'){const c=L.col[k];if(!c)return'';return `<b>${esc(c.n)} — ${esc(c.d)}: ${s[k]}%</b><br>${esc(c.core)}<br>${t('energises')} ${esc(c.en)}.<br>${esc(c.st)}`}
  if(id==='graves'){const g=L.gri[k];if(!g)return'';return `<b>${esc(g.n)} — ${esc(g.t)}: ${s[k]}</b><br>${esc(g.core)}<br>${t('energises')} ${esc(g.en)}. ${t('drainsC')} ${esc(g.dr)}.<br>${t('motivateC')} ${esc(g.mot)}`}
  if(id==='motive'){const m=L.moti[k];if(!m)return'';const b=band(s[k]);return `<b>${esc(m[0])}: ${s[k]} (${t(b)})</b><br>${b==='hi'?t('strongDesire')+' '+esc(m[1])+'. '+t('frustrated')+' '+esc(m[2])+'.':b==='lo'?esc(m[3])+'.':t('avgDesire')}`}
@@ -453,25 +538,25 @@ function explainBox(id,s,k){
 
 function resultBody(u,r){const id=r.test,s=latestRaw(u,r.test)?.id===r.id?refineScores(u,r):r.scores;let h='';const DL={R:'D',Y:'I',G:'S',B:'C'};
  if(id==='big5'){h+=radar([...'OCEAN'],[...'OCEAN'].map(k=>s[k]),[...'OCEAN'].map(k=>L.b5i[k].r),[...'OCEAN'].map(k=>`var(--${k})`));
-  h+=bars([...'OCEAN'].map(k=>({k,l:L.b5i[k].s,v:s[k],c:`var(--${k})`,ci:pctCI(s[k],s.refined?.91:B5N[k][2])})))+`<p class="mut">${t('semNote2')}${s.refined&&L.ui.b5Refined?' '+t('b5Refined'):''}</p>`;
+  h+=bars([...'OCEAN'].map(k=>({k,l:L.b5i[k].s,v:s[k],c:`var(--${k})`,ci:s.post?s.post[k].ci:pctCI(s[k],B5N[k][2])})))+`<p class="mut">${s.post&&L.ui.semNote3?t('semNote3'):t('semNote2')}${s.refined&&L.ui.b5Refined?' '+t('b5Refined'):''}</p>`;
   if(!latest(u,'aspects'))h+=`<p><button data-start="aspects">${esc(L.tests.aspects.name)}</button></p>`;
-  h+=`<p class="mut">${t('b5How2')}</p><h3>${t('whatMeans')}</h3><ul class="tight">${[...'OCEAN'].map(k=>`<li><b>${esc(L.b5i[k].n)}</b> (${t(band(s[k]))}): ${esc(L.b5i[k][band(s[k])])}</li>`).join('')}</ul>`;if(L.nar){const bp=b5Paras(s,latest(u,'aspects')?.scores);h+=`<div class="rep-skip"><h3>${t('plainT')}</h3>${[...'OCEAN'].map(k=>`<p><b>${esc(L.b5i[k].s)}.</b> ${esc(bp[k])}</p>`).join('')}</div>`}}
+  h+=`<p class="mut">${t('b5How2')}</p><h3>${t('whatMeans')}</h3><ul class="tight">${[...'OCEAN'].map(k=>`<li><b>${esc(L.b5i[k].n)}</b> (${esc(b5Lbl(s,k))}${s.post&&L.ui.ci99?' · '+esc(t('ci99',{a:s.post[k].ci[0],b:s.post[k].ci[1]})):''}): ${esc(L.b5i[k][band(s[k])])}</li>`).join('')}</ul>${certFoot(u,'big5')}`;if(L.nar){const bp=b5Paras(s,latest(u,'aspects')?.scores);h+=`<div class="rep-skip"><h3>${t('plainT')}</h3>${[...'OCEAN'].map(k=>`<p><b>${esc(L.b5i[k].s)}.</b> ${esc(bp[k])}</p>`).join('')}</div>`}}
  if(id==='aspects')h+=aspHTML(s);
  if(id==='mbti'){const B=latest(u,'big5')?.scores;const at=atOf(B);const T2=typeOf(s,B);const ty=L.types[T2];
-  h+=`<p dir="ltr" style="font-size:clamp(40px,10vw,64px);font-weight:800;margin:6px 0;letter-spacing:2px">${T2}${at}</p><h3>${esc(ty[0])}</h3><p>${esc(ty[1])} <span class="mut">${t('watchOut')} ${esc(ty[2])}</span></p>`;
-  if(B&&L.ui.mbItemsOnly){h+=`<div class="ex">${T2!==s.type?esc(t('mbItemsOnly',{t:s.type}))+'<br>':''}${esc(t('mbB5Est',{t:b5Type(B)+at}))}<br><span class="mut">${esc(t('mbCombNote'))}</span></div>`}
+  h+=`<p dir="ltr" style="font-size:clamp(40px,10vw,64px);font-weight:800;margin:6px 0;letter-spacing:2px">${s.post&&L.ui.certAny?typeLbl(s,B):T2+at}</p>${s.post&&s.code!==s.type&&L.ui.typeMost?`<p class="ex" style="border-color:var(--Y)">${esc(t('typeMost',{t:T2,p:pp(s.tp)}))}</p>`:''}<h3>${esc(ty[0])}</h3><p>${esc(ty[1])} <span class="mut">${t('watchOut')} ${esc(ty[2])}</span></p>`;
+  if(B&&L.ui.mbItemsOnly){h+=`<div class="ex">${s.itemType&&T2!==s.itemType?esc(t('mbItemsOnly',{t:s.itemType}))+'<br>':''}${esc(t('mbB5Est',{t:b5Type(B)+at}))}<br><span class="mut">${esc(t('mbCombNote'))}</span></div>`}
   if(L.ui.chType)h+=fig(typeChart(s,B),B?L.ui.chType2:L.ui.chType);
-  h+=Object.keys(L.mbi).map(dm=>{const v=s[dm],M=L.mbi[dm];const cl=Math.abs(v-50)*2;return `<button class="bar" data-ex="${dm}" style="grid-template-columns:minmax(0,6.5em) minmax(0,1fr) minmax(0,6.5em)"><span>${esc(M[0])}</span><span class="bt"><i style="width:100%;background:linear-gradient(90deg,var(--band) ${v}%,var(--line) ${v}%)"></i><b style="left:50%"></b></span><span style="text-align:end">${esc(M[1])}</span></button><p class="mut" style="margin:-4px 0 8px">${esc(t('prefInfo',{l:v>=50?dm[0]:dm[1],p:Math.max(v,100-v),c:L.ui.clar[cl<20?0:cl<50?1:cl<80?2:3]}))}</p>`}).join('');
+  h+=Object.keys(L.mbi).map(dm=>{const v=s[dm],M=L.mbi[dm];const cl=Math.abs(v-50)*2;return `<button class="bar" data-ex="${dm}" style="grid-template-columns:minmax(0,6.5em) minmax(0,1fr) minmax(0,6.5em)"><span>${esc(M[0])}</span><span class="bt"><i style="width:100%;background:linear-gradient(90deg,var(--band) ${v}%,var(--line) ${v}%)"></i><b style="left:50%"></b></span><span style="text-align:end">${esc(M[1])}</span></button><p class="mut" style="margin:-4px 0 8px">${esc(t('prefInfo',{l:v>=50?dm[0]:dm[1],p:Math.max(v,100-v),c:L.ui.clar[cl<20?0:cl<50?1:cl<80?2:3]}))}${s.post&&L.ui.pSure?' · '+esc(s.type[['EI','SN','TF','JP'].indexOf(dm)]+': '+t('pSure',{p:pp(s.post[dm].pl)})):''}</p>`}).join('')+certFoot(u,'mbti');
   {const sl=Object.keys(L.mbi).filter(dm=>Math.abs(s[dm]-50)<=6);if(sl.length)h+=`<p class="ex" style="border-color:var(--Y)">${esc(t('mbSlight',{x:sl.map(dm=>dm[0]+'/'+dm[1]).join(', ')}))}</p>`}
   h+=`<p class="mut">${at?t('mbAT',{s:at,n:B.N}):t('mbNoAT')} ${t('mbHow')}</p>`+`<div class="rep-skip">${mbxHTML(typeOf(s,B))}</div>`}
  if(id==='colour'){h+=wheel(s);h+=bars([...CK].map(k=>({k,l:L.col[k].n+' / '+DL[k],v:s[k],c:`var(--${k})`})));
-  h+=`<h3>${esc(t('leadCol',{p:L.col[s.pri].n,d:L.col[s.pri].d,s:L.col[s.sec].n}))}</h3><p>${esc(L.col[s.pri].core)} ${esc(L.col[s.pri].st)}</p><p class="mut">${t('colHow')}</p>`;
+  h+=`<h3>${esc(t('leadCol',{p:colLbl(s),d:L.col[s.pri].d,s:L.col[s.sec].n}))}</h3>${s.post&&L.ui.pSure?`<p class="mut">${esc(L.col[s.pri].n+': '+t('pSure',{p:pp(s.post.pmax)}))}</p>`+certFoot(u,'colour'):''}<p>${esc(L.col[s.pri].core)} ${esc(L.col[s.pri].st)}</p><p class="mut">${t('colHow')}</p>`;
   h+=`<div class="rep-skip">${wtHTML(s)}<h3>${t('interTitle')}</h3>${[...CK].map(k=>`<div class="ex" style="border-color:var(--${k})"><b>${esc(t('withX',{x:L.col[k].n}))}</b> ${esc(L.inter[s.pri][k][0])}<br><b>${t('tryX')}</b> ${esc(L.inter[s.pri][k][1])}</div>`).join('')}</div>`}
  if(id==='graves'){const ks=Object.keys(GRK);h+=radar(ks,ks.map(k=>s[k]),ks.map(k=>L.gri[k].n),ks.map(k=>GRC[k]));h+=bars(ks.map(k=>({k,l:L.gri[k].n,v:s[k],c:GRC[k]})));
-  h+=`<h3>${esc(t('mainMot',{p:L.gri[s.pri].n,t:L.gri[s.pri].t}))}</h3><p>${esc(L.gri[s.pri].core)} ${t('supported',{s:esc(L.gri[s.sec].n),t:esc(L.gri[s.sec].t)})}</p><p class="mut">${t('grHow')}</p>
+  h+=`<h3>${esc(t('mainMot',{p:topLbl(s,k=>L.gri[k].n),t:L.gri[s.pri].t}))}</h3>${s.post&&L.ui.pSure?`<p class="mut">${esc(L.gri[s.post.order[0]].n+': '+t('pSure',{p:pp(s.post.pos[0])}))}</p>`:''}<p>${esc(L.gri[s.pri].core)} ${t('supported',{s:esc(L.gri[s.sec].n),t:esc(L.gri[s.sec].t)})}</p><p class="mut">${t('grHow')}</p>
   <h3>${t('motOthers')}</h3>${ks.map(k=>`<p><span class="sw" style="background:${GRC[k]}"></span><b>${esc(L.gri[k].n)}:</b> ${esc(L.gri[k].mot)}</p>`).join('')}`}
  if(id==='motive'){const ks=Object.keys(MOK);h+=ks.sort((a,b)=>s[b]-s[a]).map(k=>`<button class="bar" data-ex="${k}"><span>${esc(L.moti[k][0])}</span><span class="bt"><i style="left:${Math.min(s[k],50)}%;width:${Math.abs(s[k]-50)}%;background:${s[k]>=50?'var(--acc)':'var(--B)'}"></i><b style="left:50%"></b></span><span class="bv">${s[k]}</span></button>`).join('');h+=`<p class="mut">${t('motHow')}</p>`}
- if(id==='riasec'){const ks=[...'RIASEC'];h+=radar(ks,ks.map(k=>s[k]),ks.map(k=>L.riai[k][0]),ks.map(()=>'var(--band)'));{const o=[...'RIASEC'].sort((a,b)=>s[b]-s[a]),cl=[];for(let q=0;q<3;q++)if(s[o[q]]-s[o[q+1]]<6)cl.push(o[q]+'/'+o[q+1]);if(cl.length)h+=`<p class="ex" style="border-color:var(--Y)">${esc(t('riaClose',{x:cl.join(', ')}))}</p>`}h+=`<h3>${t('hollandCode',{c:s.code})}</h3>${s.code.split('').map(k=>`<p><b>${esc(L.riai[k][0])}:</b> ${esc(L.riai[k][1])}. <span class="mut">${t('fieldsC')} ${esc(L.riai[k][2])}</span></p>`).join('')}<p class="mut">${t('riaHow')}</p>`;h+=`<div class="rep-skip">${careersHTML(s)}</div>`}
+ if(id==='riasec'){const ks=[...'RIASEC'];h+=radar(ks,ks.map(k=>s[k]),ks.map(k=>L.riai[k][0]),ks.map(()=>'var(--band)'));{const o=[...'RIASEC'].sort((a,b)=>s[b]-s[a]),cl=[];for(let q=0;q<3;q++)if(s[o[q]]-s[o[q+1]]<6)cl.push(o[q]+'/'+o[q+1]);if(cl.length)h+=`<p class="ex" style="border-color:var(--Y)">${esc(t('riaClose',{x:cl.join(', ')}))}</p>`}h+=`<h3>${t('hollandCode',{c:s.code})}</h3>${s.post&&L.ui.riaCert?`<p class="mut">${esc(t('riaCert',{a:pp(s.post.pos[0]),b:pp(s.post.pos[1]),c:pp(s.post.pos[2])}))}</p>`:''}${s.code.split('').map(k=>`<p><b>${esc(L.riai[k][0])}:</b> ${esc(L.riai[k][1])}. <span class="mut">${t('fieldsC')} ${esc(L.riai[k][2])}</span></p>`).join('')}<p class="mut">${t('riaHow')}</p>`;h+=`<div class="rep-skip">${careersHTML(s)}</div>`}
  return h}
 
 function viewResult(u){const r=u.results.find(x=>x.id===V.arg);if(!r)return viewTests(u);const D=L.tests[r.test];
@@ -484,6 +569,7 @@ function synthHTML(u){const S=synth(u);if(!ORDER.some(x=>latest(u,x)))return '';
  const secs=[];const add=(id,title,body,cond=true)=>{if(cond)secs.push([id,title,body])};
  add('portrait',t('portraitT'),portraitHTML(u),!!L.nar&&portrait(u).length>0);
  add('agree',t('agree'),`<p class="mut">${t('agreeHow')}</p>`+S.cons.map(c=>`<p style="margin-bottom:2px"><b>${esc(c.n)}</b> · ${esc(t('combP',{p:c.comb}))}</p>${bars(c.a.map(([l,v],i)=>({k:'c'+i,l,v,c:'var(--band)'})))}<p class="mut">${esc(c.msg)}</p>`).join(''),S.cons.length>0);
+ if(L.ui.certT){const ch=certHTML(u);add('cert',t('certT'),ch,!!ch)}
  add('type',t('repType'),C?wtHTML(C):'',!!(C&&wtHTML(C)));
  add('lead',t('leadTitle'),`${leadHTML(u,false)}<p><button data-go="leadership">${t('openLead')}</button></p>`);
  add('fb',t('fbTitle'),(u.feedback||[]).length?fbReport(u):'',(u.feedback||[]).length>0);
@@ -523,13 +609,13 @@ function viewPath(u){const pr=priorities(u);const Lg=u.log||[];
  ${reflHTML(u)}
  <div class="card"><h3>${t('remTitle')}</h3><p class="mut">${t('remNote')}</p><button class="pri" data-act="ics">${t('remBtn')}</button></div>
  <h2>${t('questsH')}</h2><p class="mut">${t('questsNote')}</p>
- ${pr.map(q=>{const Q=L.quests[q.k],dn=new Set(Lg.filter(l=>l.type==='challenge'&&l.quest===q.k).map(l=>l.ci)).size;return `<button class="card" data-quest="${q.k}" style="display:block;width:100%;text-align:start;border:0"><b>${esc(Q.n)}</b> <span class="mut">· ${t('priority',{n:q.p})}</span><div class="prog" style="margin:8px 0"><i style="width:${dn/6*100}%"></i></div><span class="mut">${t('triedOf',{n:dn})} · ${esc(Q.why)}</span></button>`}).join('')}
+ ${pr.map(q=>{const Q=L.quests[q.k],qs=qState(u,q.k),dn=qs.done;return `<button class="card" data-quest="${q.k}" style="display:block;width:100%;text-align:start;border:0"><b>${esc(Q.n)}</b> <span class="mut">· ${t('priority',{n:q.p})}</span><div class="prog" style="margin:8px 0"><i style="width:${dn/qs.n*100}%"></i></div><span class="mut">${L.ui.masteredOf?t('masteredOf',{n:dn,m:qs.n}):t('triedOf',{n:dn})} · ${esc(Q.why)}</span></button>`}).join('')}
  <div class="card"><h3>${t('scenTraining')}</h3><button class="pri" data-go="scenarios">${t('openScen')}</button></div>
  <div class="card"><h3>${t('fbTitle')}</h3><p class="mut">${t('nx_feedback')}</p><button data-go="team">${t('nav_team')}</button></div>`}
 
 function viewQuest(u){const k=V.arg,Q=L.quests[k];if(!Q)return viewPath(u);const Lg=(u.log||[]).filter(l=>l.type==='challenge'&&l.quest===k);const vals=Lg.map(l=>l.rating);
  return `<p><button data-go="path">${t('backGrowth')}</button></p><h1>${esc(Q.n)}</h1><p>${esc(Q.why)}</p><p class="mut">${t('evidenceC')} ${esc(Q.sci)}</p>${coi(Q)}
- <div class="card"><h3>${t('challenges')}</h3>${Q.ch.map((c,i)=>{const n=Lg.filter(l=>l.ci===i).length;return `<div class="ex"><b>${t('levelN',{n:Math.floor(i/2)+1})}</b> · ${esc(c)} ${n?`<span class="chip">${t('doneX',{n})}</span>`:''}<br><button data-logc="${i}" style="margin-top:6px">${t('logTry')}</button><div id="lc${i}"></div></div>`}).join('')}</div>
+ <div class="card"><h3>${t('challenges')}</h3>${(()=>{const qs=qState(u,k);return `<div class="prog" style="margin:4px 0 6px"><i style="width:${qs.done/qs.n*100}%"></i></div><p class="mut">${L.ui.masteredOf?esc(t('masteredOf',{n:qs.done,m:qs.n}))+' · '+esc(t('masteryNote')):''}</p>`+Q.ch.map((c,i)=>{const lv=Math.floor(i/QPL),op=qs.open[lv],n=qs.tries[i];return `${i%QPL===0?`<h3 style="margin:14px 0 4px">${t('levelN',{n:lv+1})}${op?'':' 🔒'}</h3>${op||!L.ui.lockedL?'':`<p class="mut">${esc(t('lockedL',{n:lv}))}</p>`}`:''}${op?`<div class="ex"${qs.mast[i]?' style="border-color:var(--ok)"':''}>${qs.mast[i]?'✓ ':''}${esc(c)} ${n?`<span class="chip">${t('doneX',{n})} · ${qs.good[i]}/${QMS} ★</span>`:''}<br><button data-logc="${i}" style="margin-top:6px">${t('logTry')}</button><div id="lc${i}"></div></div>`:''}`}).join('')})()}</div>
  <div class="card"><h3>${t('working')}</h3>${vals.length?line([{n:t('serWell'),c:'var(--acc)',v:Lg.map(l=>(l.rating-1)*25)},{n:t('serEn'),c:'var(--band)',v:Lg.map(l=>(l.energy-1)*25)}],Lg.map(l=>l.date.slice(5)),180)+`<p><b>${esc(trendMsg(vals,5))}</b></p>`:`<p class="mut">${t('firstLog')}</p>`}
  ${''}${Lg.slice(-5).reverse().map(l=>`<p class="mut">${esc(t('logLine',{d:fmtDate(l.date),c:l.ci+1,r:l.rating,e:l.energy}))}${l.note?' · '+esc(l.note):''}</p>`).join('')}</div>${growHTML()}`}
 function logForm(i){const r5=nm=>[1,2,3,4,5].map(n=>`<label style="margin:0"><input type="radio" name="${nm}" value="${n}" required style="min-height:0;width:auto"> ${n}</label>`).join('');
@@ -590,7 +676,7 @@ function qualityBox(r){const q=quality(r);if(!q)return '';return `<div class="ex
 function scaleLabel(id,k){if(id==='big5')return L.b5i[k]?.s;if(id==='aspects')return L.asp[k]?.n;if(id==='mbti')return L.mbi[k]?.[0];if(id==='colour')return L.col[k]?.n;if(id==='graves')return L.gri[k]?.n;if(id==='motive')return L.moti[k]?.[0];if(id==='riasec')return L.riai[k]?.[0];return k}
 function changeBox(u,r){const prev=u.results.filter(x=>x.test===r.test&&x.ts<r.ts).pop();if(!prev)return '';const ks=Object.keys(r.scores).filter(k=>typeof r.scores[k]==='number'&&typeof prev.scores[k]==='number'&&!['ext','feel'].includes(k));
  return `<div class="card"><h3>${esc(t('chgTitle',{d:fmtDate(prev.date)}))}</h3>${ks.map(k=>{const d=r.scores[k]-prev.scores[k],a=Math.abs(d);const cl=a>=15?'chgBig':a>=8?'chgMid':'chgSmall';return `<p style="margin:2px 0"><b>${esc(scaleLabel(r.test,k)||k)}</b> <span dir="ltr">${prev.scores[k]} → ${r.scores[k]} (${d>0?'+':''}${d})</span> <span class="chip" style="border-color:${a>=15?'var(--acc)':a>=8?'var(--E)':'var(--line)'}">${t(cl)}</span></p>`}).join('')}<p class="mut">${t('chgNote')}</p></div>`}
-window.__PC=Object.freeze({refineScores,docxBlob,reportBody,agreement,typeOf,b5Type,B5N,pctOf,Phi,PhiInv,MBFLIP,acqIdx,relScores,B5K,ASP,ASPK,MBK,DIM,CK,GRK,MOK,RIK,T,itemKey,score,band,quality,stack:(...a)=>stack(...a)}); /* read-only hook for automated validation tests */
+window.__PC=Object.freeze({CFG,refine0,nextAd,B5X,MBX,b5Posterior,refineScores,docxBlob,reportBody,agreement,typeOf,b5Type,B5N,pctOf,Phi,PhiInv,MBFLIP,acqIdx,relScores,B5K,ASP,ASPK,MBK,DIM,CK,GRK,MOK,RIK,T,itemKey,score,band,quality,stack:(...a)=>stack(...a)}); /* read-only hook for automated validation tests */
 const ADJ={RY:'RY',YR:'RY',YG:'YG',GY:'YG',GB:'GB',BG:'GB',BR:'BR',RB:'BR'};
 function wheelKey(C){if(!C)return null;const v=[...CK].map(k=>C[k]);if(Math.max(...v)-Math.min(...v)<10)return 'BAL';if(C[C.pri]-C[C.sec]<8&&ADJ[C.pri+C.sec])return ADJ[C.pri+C.sec];return C.pri}
 const ul=a=>`<ul class="tight">${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
@@ -803,10 +889,10 @@ document.addEventListener('click',e=>{const el=e.target.closest('[data-share],[d
  if(D.startq){startTests(D.startq.split(','),true);return}
  if(D.ans){answer(+D.ans);return}
  if(D.tick){$('sl').value=D.tick;slUpd();return}
- if(D.slnext){const d=u.draft,v=+$('sl').value;answer(MBFLIP.includes(d.i)&&d.queue[d.qi]==='mbti'?6-v:v);return}
- if(D.ips!=null){const d=u.draft,id=d.queue[d.qi],k=+D.ips;const a=d.ans[id];if(d.pick==null){d.pick=k;a[d.i]={m:k};save();render()}else{a[d.i]={m:d.pick,l:k};d.pick=null;advance(u)}return}
+ if(D.slnext){const d=u.draft,v=+$('sl').value;answer(['mbti','mbx'].includes(d.queue[d.qi])&&flipAt(d.queue[d.qi],curIdx(d))?6-v:v);return}
+ if(D.ips!=null){const d=u.draft,id=d.queue[d.qi],k=+D.ips;const a=d.ans[id]=d.ans[id]||[],ii=curIdx(d);if(d.pick==null){d.pick=k;a[ii]={m:k};save();render()}else{a[ii]={m:d.pick,l:k};d.pick=null;advance(u)}return}
  if(D.res){go('result',D.res);return}
- if(D.ex!=null){const r=V.v==='result'?u.results.find(x=>x.id===V.arg):null;const b=$('expl');if(r&&b){b.innerHTML=explainBox(r.test,r.scores,D.ex)||b.innerHTML;b.scrollIntoView({block:'nearest',behavior:'smooth'})}return}
+ if(D.ex!=null){const r=V.v==='result'?u.results.find(x=>x.id===V.arg):null;const b=$('expl');if(r&&b){b.innerHTML=explainBox(r.test,latestRaw(u,r.test)?.id===r.id?refineScores(u,r):r.scores,D.ex)||b.innerHTML;b.scrollIntoView({block:'nearest',behavior:'smooth'})}return}
  if(D.quest){go('quest',D.quest);return}
  if(D.scn!=null){const [g,i]=String(D.scn).includes(':')?D.scn.split(':'):['E',D.scn];V={v:'scenarios',arg:{i:+i,g}};render();scrollTo(0,0);return}
  if(D.scnlead){V={v:'scenarios'};location.hash='scenarios';render();setTimeout(()=>{const e2=$('sgL');if(e2)e2.scrollIntoView()},50);return}
@@ -875,7 +961,7 @@ document.addEventListener('change',e=>{if(e.target.type==='radio'&&e.target.clos
 document.addEventListener('change',e=>{if(e.target.dataset&&e.target.dataset.fileto&&e.target.files[0]){const r=new FileReader(),to=e.target.dataset.fileto;r.onload=()=>{$(to).value=r.result};r.readAsText(e.target.files[0]);return}if(e.target.id==='bf0'&&e.target.files[0]){const r=new FileReader();r.onload=()=>restoreFrom(r.result);r.readAsText(e.target.files[0]);return}if(e.target.id==='bf'&&e.target.files[0]){const r=new FileReader();r.onload=()=>{$('bk').value=r.result;toast(t('loadedTap'))};r.readAsText(e.target.files[0])}});
 $('ver').textContent='v'+VERSION;
 setLang(DB.lang||detectLang());
-try{let ch=0;for(const uu of DB.users)for(const r of uu.results||[])if((r.test==='big5'||r.test==='aspects'||r.test==='mbti'||r.test==='colour')&&Array.isArray(r.ans)&&r.ans.length&&(r.sv||0)<3){r.scores=score(r.test,r.ans);r.sv=3;ch++}if(ch)save()}catch(e){}
+try{let ch=0;for(const uu of DB.users)for(const r of uu.results||[])if((r.test==='big5'||r.test==='aspects'||r.test==='mbti'||r.test==='colour')&&Array.isArray(r.ans)&&r.ans.length&&(r.sv||0)<4){r.scores=score(r.test,r.ans);r.sv=4;ch++}if(ch)save()}catch(e){}
 const h0=location.hash.slice(1);if(HV.includes(h0)&&h0!=='language')V={v:h0};
 render();
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});

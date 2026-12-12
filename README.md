@@ -72,3 +72,10 @@ Not a clinical or diagnostic tool.
 - **Personal portrait:** a nutshell summary, lead-ins for each chapter, percentiles in the text, decision and communication style, ideal environment and team contribution, and 8 coloured charts with explanations.
 - **Export:** Word (.docx, editable, with all charts) and PDF (print → Save as PDF), both built offline. The report is about 18 pages.
 - See VALIDATION.md, section v2.8.0, for the simulation results.
+
+### v2.9.0 – 99 % certainty, adaptive questions, longer Growth missions
+- **Only results that are at least 99 % certain are stated as fact.** For every result (each Big Five trait, each type letter, colour, Graves level, RIASEC order, strong motives) the app calculates how sure it is, based on how many answers there are and how consistent they are. Anything below 99 % is shown honestly as a range ("between average and high"), as alternatives ("blue or green"), or as an "x" letter with the most likely type named underneath.
+- **Adaptive follow-up questions:** when results are still borderline, the app adds short extra blocks: up to 40 Big Five statements, 24 type pairs and 8 colour word groups. It asks only about the traits that are still uncertain and stops as soon as they are settled. A "Settle uncertain results" button lets you continue later.
+- **New "How certain are your results?" table** in the synthesis and the report.
+- **Growth missions are longer:** each mission now has 18 challenges in 6 levels instead of 6. A challenge is mastered after three attempts rated 4 or 5. The next level unlocks when two challenges of the previous level are mastered, and a mission is complete only when all 18 are mastered.
+- See VALIDATION.md, section v2.9.0, for the calibration results.
