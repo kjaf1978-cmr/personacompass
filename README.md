@@ -95,3 +95,9 @@ Not a clinical or diagnostic tool.
 - **Effect (simulation, 4,000 people):** the leading motivation colour is stated as certain for 23.7 % of people instead of 1.5 %, and 99.7 % of those statements are correct. At lower thresholds: 90 % sure for 52 % of people (before 9 %), 75 % sure for 73 % (before 23 %). About 20 comparison questions are needed on average.
 - The colour scores shown afterwards include the comparison answers; a "settle with extra questions" button appears on the result page and in the certainty table.
 - **Available in English only for now.** In the other languages the motivation colours work as before; the comparison questions will appear once the question texts are translated (4 short sentences plus the test name).
+
+### v2.11.0 – "certain" and "likely" results (English first)
+- Every result now has three levels: **certain** (99 % or more, stated as fact), **likely** (75–99 %, marked "likely", e.g. "likely low", "likely ENTJ", "likely Blue") and **open** (below 75 %, shown as a range or alternatives).
+- Applies to the summary, the portrait, every result page, the certainty table (with a count of certain / likely / open results) and the Word/PDF report.
+- In simulations, "likely" results were right about 8 times in 10; "certain" results stay above 99 %.
+- **English only for now.** Other languages keep the two-level display (certain or range) until the 8 new texts are translated.

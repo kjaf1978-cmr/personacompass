@@ -209,3 +209,6 @@ Simulations used N = 2,000 people for the adaptive procedure and N = 8,000 peopl
 | 75 % | 23.0 % | 72.9 % | 89.4 % | 10.6 |
 
 The simulated answer model for comparisons is an assumption (same noise as an agreement item, applied to the difference between two colours); real-world data may differ, so the weight should be re-checked once real answers are available.
+
+## v2.11.0 – the "likely" level (75–99 %)
+Accuracy of results in the 75–99 % band, derived from the 75 % and 99 % calibration runs (results ≥ 75 % minus results ≥ 99 %), after the adaptive follow-ups: Big Five band about 81 %, type letters about 85 %, colour about 87 %, motivation colour about 84 %. This is consistent with the stated probabilities (each "likely" result is 75–99 % probable) and is reported to users as "about 8 times in 10".
