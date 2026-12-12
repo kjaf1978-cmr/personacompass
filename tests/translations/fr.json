@@ -50,7 +50,9 @@
 "evUndo": "Annuler la réévaluation",
 "evUndone": "Réévaluation annulée.",
 "evLast": "Dernière réévaluation : version {v}, {d}.",
-"evOk": "OK"
+"evOk": "OK",
+"evNoRes": "Aucun résultat n’est encore enregistré pour cette personne sur cet appareil. Les résultats sont enregistrés par appareil et par adresse web ; si vous avez passé les tests ailleurs, restaurez d’abord votre sauvegarde ici (carte Sauvegarde ci-dessous). Ceci est la version {v}.",
+"evState": "{n} résultat(s) sur {m} ont été évalués avec une version antérieure."
 },
 "solo": {
 "intro": "Ce rapport repose sur une seule méthode, le {m}. {w} Une méthode donne un angle de vue sur vous ; chaque méthode supplémentaire en ajoute un nouveau, et le rapport les compare ensuite. Une bonne étape suivante est le {n} : {y}",

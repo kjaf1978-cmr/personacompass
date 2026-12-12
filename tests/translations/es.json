@@ -50,7 +50,9 @@
 "evUndo": "Deshacer la reevaluación",
 "evUndone": "Reevaluación deshecha.",
 "evLast": "Última reevaluación: versión {v}, {d}.",
-"evOk": "OK"
+"evOk": "OK",
+"evNoRes": "Todavía no hay resultados guardados para esta persona en este dispositivo. Los resultados se guardan por dispositivo y por dirección web; si hiciste las pruebas en otro lugar, restaura primero aquí tu copia de seguridad (tarjeta Copia de seguridad, más abajo). Esta es la versión {v}.",
+"evState": "{n} de {m} resultados se evaluaron con una versión anterior."
 },
 "solo": {
 "intro": "Este informe se basa en un solo método, el {m}. {w} Un método da un ángulo sobre ti; cada método adicional aporta uno nuevo, y el informe los compara. Un buen siguiente paso es el {n}: {y}",

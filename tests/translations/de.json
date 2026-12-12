@@ -50,7 +50,9 @@
 "evUndo": "Neuauswertung rückgängig machen",
 "evUndone": "Neuauswertung rückgängig gemacht.",
 "evLast": "Letzte Neuauswertung: Version {v}, {d}.",
-"evOk": "OK"
+"evOk": "OK",
+"evNoRes": "Für diese Person sind auf diesem Gerät noch keine Ergebnisse gespeichert. Ergebnisse werden pro Gerät und pro Webadresse gespeichert; wenn du die Tests woanders gemacht hast, stelle hier zuerst deine Sicherung wieder her (Karte „Sicherung“ unten). Dies ist Version {v}.",
+"evState": "{n} von {m} Ergebnissen wurden mit einer früheren Version ausgewertet."
 },
 "solo": {
 "intro": "Dieser Bericht beruht auf einer Methode, dem {m}. {w} Eine Methode zeigt einen Blickwinkel auf dich; jede weitere Methode fügt einen neuen hinzu, und der Bericht vergleicht sie dann. Ein guter nächster Schritt ist der {n}: {y}",

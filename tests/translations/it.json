@@ -50,7 +50,9 @@
 "evUndo": "Annulla la rivalutazione",
 "evUndone": "Rivalutazione annullata.",
 "evLast": "Ultima rivalutazione: versione {v}, {d}.",
-"evOk": "OK"
+"evOk": "OK",
+"evNoRes": "Non ci sono ancora risultati salvati per questa persona su questo dispositivo. I risultati sono salvati per dispositivo e per indirizzo web; se hai fatto i test altrove, ripristina prima qui il tuo backup (scheda Backup qui sotto). Questa è la versione {v}.",
+"evState": "{n} risultati su {m} sono stati valutati con una versione precedente."
 },
 "solo": {
 "intro": "Questo rapporto si basa su un solo metodo, il {m}. {w} Un metodo offre un punto di vista su di te; ogni metodo in più ne aggiunge uno nuovo, e il rapporto li confronta. Un buon passo successivo è il {n}: {y}",

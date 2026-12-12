@@ -50,7 +50,9 @@
 "evUndo": "Batalkan penilaian ulang",
 "evUndone": "Penilaian ulang dibatalkan.",
 "evLast": "Penilaian ulang terakhir: versi {v}, {d}.",
-"evOk": "OK"
+"evOk": "OK",
+"evNoRes": "Belum ada hasil tersimpan untuk orang ini di perangkat ini. Hasil disimpan per perangkat dan per alamat web; jika Anda mengerjakan tes di tempat lain, pulihkan cadangan Anda di sini terlebih dahulu (kartu Cadangan di bawah). Ini versi {v}.",
+"evState": "{n} dari {m} hasil dinilai dengan versi sebelumnya."
 },
 "solo": {
 "intro": "Laporan ini didasarkan pada satu metode, yaitu {m}. {w} Satu metode memberi satu sudut pandang tentang Anda; setiap metode tambahan memberi sudut pandang baru, lalu laporan membandingkannya. Langkah berikutnya yang baik adalah {n}: {y}",

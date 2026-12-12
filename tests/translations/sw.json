@@ -50,7 +50,9 @@
 "evUndo": "Tendua tathmini upya",
 "evUndone": "Tathmini upya imetenduliwa.",
 "evLast": "Tathmini upya ya mwisho: toleo {v}, {d}.",
-"evOk": "Sawa"
+"evOk": "Sawa",
+"evNoRes": "Bado hakuna matokeo yaliyohifadhiwa ya mtu huyu kwenye kifaa hiki. Matokeo huhifadhiwa kwa kila kifaa na kila anwani ya wavuti; kama ulifanya majaribio mahali pengine, rejesha nakala yako hapa kwanza (kadi ya Nakala hapa chini). Hili ni toleo {v}.",
+"evState": "Matokeo {n} kati ya {m} yalitathminiwa kwa toleo la awali."
 },
 "solo": {
 "intro": "Ripoti hii inategemea mbinu moja, {m}. {w} Mbinu moja inatoa mtazamo mmoja juu yako; kila mbinu ya ziada inaongeza mtazamo mpya, kisha ripoti inazilinganisha. Hatua nzuri inayofuata ni {n}: {y}",

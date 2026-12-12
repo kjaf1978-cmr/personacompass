@@ -50,7 +50,9 @@
 "evUndo": "Desfazer a reavaliação",
 "evUndone": "Reavaliação desfeita.",
 "evLast": "Última reavaliação: versão {v}, {d}.",
-"evOk": "OK"
+"evOk": "OK",
+"evNoRes": "Ainda não há resultados salvos para esta pessoa neste dispositivo. Os resultados são salvos por dispositivo e por endereço web; se você fez os testes em outro lugar, restaure primeiro aqui o seu backup (cartão Backup abaixo). Esta é a versão {v}.",
+"evState": "{n} de {m} resultados foram avaliados com uma versão anterior."
 },
 "solo": {
 "intro": "Este relatório se baseia em um único método, o {m}. {w} Um método dá um ângulo sobre você; cada método adicional acrescenta um novo, e o relatório então os compara. Um bom próximo passo é o {n}: {y}",

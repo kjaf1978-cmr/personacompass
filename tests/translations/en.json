@@ -50,7 +50,9 @@
   "evUndo": "Undo re-evaluation",
   "evUndone": "Re-evaluation undone.",
   "evLast": "Last re-evaluation: version {v}, {d}.",
-  "evOk": "OK"
+  "evOk": "OK",
+  "evNoRes": "There are no stored results for this person on this device yet. Results are saved per device and per web address; if you took the tests elsewhere, restore your backup here first (Backup card below). This is version {v}.",
+  "evState": "{n} of {m} results were evaluated with an earlier version."
  },
  "solo": {
   "intro": "This report is based on one method, the {m}. {w} One method gives one angle on you; each further method adds a new one, and the report then compares them. A good next step is the {n}: {y}",

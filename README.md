@@ -161,3 +161,7 @@ Not a clinical or diagnostic tool.
 - A summary shows what changed (each main result "before → after"), how many results are now certain / likely / open, and what is newly available for more certainty (new tests, follow-up questions, the validated motive test for results from the earlier motive version, whose answers cannot be converted).
 - **Undo** restores the previous scores exactly; tests taken after the re-evaluation are kept.
 - New results are stamped with the version that evaluated them, so the offer only appears for older data.
+
+### v2.20.1 – updates arrive immediately; re-evaluation card always visible
+- The installed app now loads a new version on the first opening after an update (it reloads itself once when the new version has downloaded), instead of showing the old cached version until the next opening.
+- The **Re-evaluate results** card on the profile page (Me) is always shown: with the number of results from earlier versions, or, when this device has no results, a note that results are stored per device and web address and can be moved with a backup.
