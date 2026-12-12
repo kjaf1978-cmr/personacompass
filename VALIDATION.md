@@ -224,3 +224,15 @@ For "which one leads" results (motivation colours, interests, colours) the app n
 | Interests, base test only (N = 8,000) | 8.0 % | 100 % | 91.1 % | 90.4 % | 0.9 % |
 
 Single-winner claims at 99 % (N = 8,000, base tests): motivation colours 1.3 % stated, 100 % correct; interests 3.2 %, 100 % correct. Other methods unchanged (Big Five 99.2–99.4 %, type letters 99.7–99.9 %, colours 99.6–99.8 %, motives 99.7 %).
+
+## v2.14.0 – validated follow-up item pools
+Sources: IPIP-NEO-120 item table (Johnson 2014, J. Res. Pers. 51, 78–89; 116 of 120 items, facet O6 omitted; 34 already in the app, 82 added) and the O*NET Interest Profiler Short Form (60 items, 10 per RIASEC area).
+Item selection for the Big Five follow-up was re-tuned because a larger pool exposed a weakness: asking about the least certain trait first spent all questions on people who sit on a band boundary. Results (N = 1,500 each, cap 40 questions): least-certain-first, 8 per trait 19.5 % certain; closest-to-certain-first, 8 per trait 19.1 %; 12 per trait 22.8 % (99.3 % correct); 16 per trait 24.8 % but only 98.5 % correct (rejected).
+
+| Result (N = 4,000, all follow-ups) | Certain | correct | Likely | correct | Open |
+|---|---|---|---|---|---|
+| Big Five band (per trait) | 22.7 % | 99.2 % | – | – | – |
+| Interests (O*NET follow-up, ≈ 15 items) | 17.1 % | 99.4 % | 82.3 % | 92.7 % | 0.5 % |
+| Motivation colours (≈ 20 comparisons) | 32.3 % | 99.6 % | 65.8 % | 89.2 % | 1.9 % |
+
+Limitation: the simulation treats the new items like the existing ones. Item difficulty differs between the O*NET activities and the app's own interest items, so real-world calibration should be checked with collected answers.
