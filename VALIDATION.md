@@ -196,3 +196,16 @@ The certainty is calibrated against simulated true values. Adaptive follow-up it
 Simulations used N = 2,000 people for the adaptive procedure and N = 8,000 people for the base tests. On average, the adaptive follow-up added 34 Big Five items, 12 type pairs and 5 colour groups.
 
 **Interpretation.** Certain statements are now right in about 99.5 % of cases or more. The price is honesty: many people really are in between, and the report now says so instead of guessing. Graves levels are rarely stated as certain because the seven levels sit close together for most people.
+
+## v2.10.0 – motivation colours: adaptive comparison questions (`tests/sim3.js`)
+**Problem.** With 4 statements per colour, the leading motivation colour reached 99 % certainty for only 1–2 % of people: the top two of seven colours are usually close, and a 1–5 agreement scale produces many ties. Simulations showed that adding more agreement statements helps slowly (40 statements per colour would still give only 30 %), while direct comparisons between the leading colours are about twice as efficient.
+
+**Method.** Up to 24 forced-choice comparisons (5-point slider) between the current top contenders, chosen adaptively (leader vs. second, leader vs. third, …; each pair asked in up to four wordings). Each answer adds evidence to both colours (±0.85 per step from the middle) in the same pooled-error model. The weight was chosen by calibration: 1.0 gave 25.2 % stated at 99.6 % accuracy, 0.85 gave 23.7 % at 99.7 %; 0.85 keeps a safety margin.
+
+| Threshold | Stated (agreement statements only) | Stated (with comparisons) | Accuracy of stated results | Average comparisons |
+|---|---|---|---|---|
+| 99 % | 1.5 % | 23.7 % | 99.7 % | 19.8 |
+| 90 % | 9.1 % | 52.5 % | 97.2 % | 14.9 |
+| 75 % | 23.0 % | 72.9 % | 89.4 % | 10.6 |
+
+The simulated answer model for comparisons is an assumption (same noise as an agreement item, applied to the difference between two colours); real-world data may differ, so the weight should be re-checked once real answers are available.
